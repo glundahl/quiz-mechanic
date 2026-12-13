@@ -614,7 +614,7 @@ let answers    = {};     // { questionId: true|false }
 let activeSection = 'all';
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-12b';
+const APP_BUILD = '2026-12-12c';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -648,21 +648,6 @@ function wireUpdateBar() {
     btn.addEventListener('click', () => forceReloadLatest(btn));
   });
 }
-
-// ── Boot ───────────────────────────────────────────────────────────────────
-(async function init() {
-  wireUpdateBar();
-
-  const params   = new URLSearchParams(location.search);
-  const filename = params.get('quiz');
-
-  if (!filename) {
-    await showPicker();
-    return;
-  }
-
-  await loadQuiz(filename);
-})();
 
 // Home page shows these groups (order = card order). Quiz cards live under ?group=.
 // `kids` is a legacy alias for `2026-boys` so old share links keep working.
@@ -1124,6 +1109,21 @@ function titleHTML(title) {
   const last  = words.pop();
   return `${words.join(' ')} <span>${esc(last)}</span>`;
 }
+
+// Boot last — after GROUP_META / showPicker / loadQuiz exist (avoid TDZ on first paint)
+(async function init() {
+  wireUpdateBar();
+
+  const params   = new URLSearchParams(location.search);
+  const filename = params.get('quiz');
+
+  if (!filename) {
+    await showPicker();
+    return;
+  }
+
+  await loadQuiz(filename);
+})();
 </script>
 </body>
 </html>
