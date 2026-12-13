@@ -482,6 +482,41 @@
     font-size: 12px;
     color: var(--text-dim);
   }
+  .update-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    max-width: 760px;
+    margin: 16px auto 0;
+    padding: 0 20px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .update-bar button.reload-latest {
+    border: 1px solid var(--accent);
+    background: var(--surface2);
+    color: var(--accent);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .update-bar button.reload-latest:hover { color: var(--text); border-color: var(--accent2); }
+  .update-bar button.reload-latest:disabled { opacity: .6; cursor: wait; }
+  .update-bar .build-tag {
+    font-size: 11px;
+    color: var(--text-dim);
+    font-variant-numeric: tabular-nums;
+  }
+  .update-bar .hint {
+    flex: 1 1 100%;
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-dim);
+  }
 
   @media(max-width:520px){
     .score-item { min-width: 80px; padding: 10px; }
@@ -502,6 +537,11 @@
     <div class="header-sub" id="picker-sub">Select a quiz to begin.</div>
     <a class="picker-back" id="picker-back" href="./" style="display:none">← All groups</a>
   </div>
+  <div class="update-bar">
+    <button type="button" class="reload-latest" title="Clear cache and fetch the newest site build">Reload latest</button>
+    <span class="build-tag"></span>
+    <div class="hint">Saved to Home Screen? Tap Reload latest after we push new quizzes.</div>
+  </div>
   <div class="picker-wrap">
     <div class="picker-grid" id="picker-grid"></div>
   </div>
@@ -518,6 +558,11 @@
     <span class="pill">Multiple Choice</span>
     <span class="pill">Instant Feedback</span>
   </div>
+</div>
+
+<div class="update-bar">
+  <button type="button" class="reload-latest" title="Clear cache and fetch the newest site build">Reload latest</button>
+  <span class="build-tag"></span>
 </div>
 
 <div class="progress-wrap">
@@ -568,8 +613,46 @@ let questions  = [];     // active question list (filtered or all)
 let answers    = {};     // { questionId: true|false }
 let activeSection = 'all';
 
+// Bump on each deploy so home-screen Safari can confirm Reload latest worked
+const APP_BUILD = '2026-12-12b';
+
+async function clearSiteCaches() {
+  if (!('caches' in window)) return;
+  try {
+    const keys = await caches.keys();
+    await Promise.all(keys.map((k) => caches.delete(k)));
+  } catch (_) { /* ignore */ }
+}
+
+async function forceReloadLatest(btn) {
+  document.querySelectorAll('.reload-latest').forEach((el) => {
+    el.disabled = true;
+    el.textContent = 'Updating…';
+  });
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = 'Updating…';
+  }
+  await clearSiteCaches();
+  const url = new URL(location.href);
+  url.searchParams.set('_', String(Date.now()));
+  url.searchParams.set('build', APP_BUILD);
+  location.replace(url.toString());
+}
+
+function wireUpdateBar() {
+  document.querySelectorAll('.build-tag').forEach((el) => {
+    el.textContent = `build ${APP_BUILD}`;
+  });
+  document.querySelectorAll('.reload-latest').forEach((btn) => {
+    btn.addEventListener('click', () => forceReloadLatest(btn));
+  });
+}
+
 // ── Boot ───────────────────────────────────────────────────────────────────
 (async function init() {
+  wireUpdateBar();
+
   const params   = new URLSearchParams(location.search);
   const filename = params.get('quiz');
 

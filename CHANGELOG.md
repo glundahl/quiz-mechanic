@@ -9,6 +9,7 @@ Most recent changes at the top.
 - New group `2026-boys` (legacy `?group=kids` still aliases here); standout `2026 Fall` titles
 - `?group=all` lists every quiz in one flat view
 - Bust picker/quiz JSON fetch cache (`no-store` + timestamp) so new cards appear without fighting CDN cache
+- **Reload latest** + `APP_BUILD` tag (house-list pattern) for Safari home-screen shortcuts after deploys
 
 ## v0.6 — 2026-09-12
 - Shuffle questions **within each section** on load and Reset (opt out via `disable_question_shuffle`)
