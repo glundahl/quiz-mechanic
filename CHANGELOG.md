@@ -6,6 +6,7 @@ Most recent changes at the top.
 - Chemistry: restated the salt/plants experiment in independent, dependent, and control stems so shuffled items stand alone
 - **Ava 2026 Fall** group + AP Biology Exam 4 Form A (50 circled-answer MCQs)
 - **Drill (until clear)** mode: one question at a time; correct clears; miss returns later; last few cycle; Practice results can **Drill missed only**
+- **2026 Fall Algebra 2** (109 Qs) — midterm study guide step/next-equation + finals + SVG number lines; `boys-2026-fall`
 
 ## v0.7 — 2026-12-12
 - **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet

@@ -1,0 +1,3454 @@
+{
+  "id": "f2026a2",
+  "filename": "2026-fall-algebra-2",
+  "title": "2026 Fall Algebra 2",
+  "subtitle": "Midterm Study Guide · Step & solution practice",
+  "subject": "Algebra 2",
+  "badge": "2026 Fall",
+  "accent_color": "#79c0ff",
+  "disable_option_shuffle": false,
+  "sections": [
+    {
+      "key": "linear-eq",
+      "label": "Linear Equations",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "literal-word",
+      "label": "Literal & Word Problems",
+      "color": "#3fb950"
+    },
+    {
+      "key": "abs-eq",
+      "label": "Absolute Value Equations",
+      "color": "#a371f7"
+    },
+    {
+      "key": "ineq-graph",
+      "label": "Inequalities & Interval Notation",
+      "color": "#e3b341"
+    },
+    {
+      "key": "inequalities",
+      "label": "Multistep & Compound Inequalities",
+      "color": "#f0883e"
+    },
+    {
+      "key": "abs-ineq",
+      "label": "Absolute Value Inequalities",
+      "color": "#ff7b72"
+    },
+    {
+      "key": "standard-form",
+      "label": "Standard Form of a Line",
+      "color": "#79c0ff"
+    },
+    {
+      "key": "lines",
+      "label": "Slope-Intercept & Point-Slope",
+      "color": "#d2a8ff"
+    },
+    {
+      "key": "systems",
+      "label": "Systems of Equations",
+      "color": "#7ee787"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-01a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve 3(5−3x)/(−4) = −15. What is the best next step? (study guide, p.1 / Q1)",
+      "options": [
+        {
+          "text": "Multiply both sides by −4, resulting in: 3(5−3x) = −60",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by −4, resulting in: 3(5−3x) = 60",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply both sides by −4, resulting in: 5−3x = 60",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by −4, resulting in: 3(5−3x) = −19",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Undo the division by −4: (−15)(−4) = +60, so 3(5−3x) = 60.",
+      "source_cite": "(study guide, p.1 / Q1)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q1"
+      ]
+    },
+    {
+      "id": "a2-01b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for x: 3(5−3x)/(−4) = −15 (study guide, p.1 / Q1)",
+      "options": [
+        {
+          "text": "x = 5",
+          "is_correct": false
+        },
+        {
+          "text": "x = −15",
+          "is_correct": false
+        },
+        {
+          "text": "x = 25/3",
+          "is_correct": false
+        },
+        {
+          "text": "x = −5",
+          "is_correct": true
+        }
+      ],
+      "explanation": "3(5−3x) = 60 → 5−3x = 20 → −3x = 15 → x = −5.",
+      "source_cite": "(study guide, p.1 / Q1)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q1"
+      ]
+    },
+    {
+      "id": "a2-02a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve 2(2−7y) − 5 = −29. What is the best next step? (study guide, p.1 / Q2)",
+      "options": [
+        {
+          "text": "Distribute the 2, resulting in: 4 − 7y − 5 = −29",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute the 2, resulting in: 4 + 14y − 5 = −29",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute the 2, resulting in: 4 − 14y − 5 = −29",
+          "is_correct": true
+        },
+        {
+          "text": "Distribute the 2, resulting in: 2 − 14y − 5 = −29",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The 2 multiplies both terms in the parentheses: 2·2 = 4 and 2·(−7y) = −14y.",
+      "source_cite": "(study guide, p.1 / Q2)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q2"
+      ]
+    },
+    {
+      "id": "a2-02b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for y: 2(2−7y) − 5 = −29 (study guide, p.1 / Q2)",
+      "options": [
+        {
+          "text": "y = 2",
+          "is_correct": true
+        },
+        {
+          "text": "y = −2",
+          "is_correct": false
+        },
+        {
+          "text": "y = 4",
+          "is_correct": false
+        },
+        {
+          "text": "y = 15/7",
+          "is_correct": false
+        }
+      ],
+      "explanation": "4 − 14y − 5 = −29 → −14y − 1 = −29 → −14y = −28 → y = 2.",
+      "source_cite": "(study guide, p.1 / Q2)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q2"
+      ]
+    },
+    {
+      "id": "a2-03a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve (5/6)w + 21 = −(1/3)(2w − 9). What is the best next step? (study guide, p.1 / Q3)",
+      "options": [
+        {
+          "text": "Distribute −1/3, resulting in: (5/6)w + 21 = −(2/3)w − 3",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −1/3, resulting in: (5/6)w + 21 = −(1/3)w + 3",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −1/3, resulting in: (5/6)w + 21 = −(2/3)w + 9",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −1/3, resulting in: (5/6)w + 21 = −(2/3)w + 3",
+          "is_correct": true
+        }
+      ],
+      "explanation": "(−1/3)(2w) = −(2/3)w and (−1/3)(−9) = +3.",
+      "source_cite": "(study guide, p.1 / Q3)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q3"
+      ]
+    },
+    {
+      "id": "a2-03b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for w: (5/6)w + 21 = −(1/3)(2w − 9) (study guide, p.1 / Q3)",
+      "options": [
+        {
+          "text": "w = 12",
+          "is_correct": false
+        },
+        {
+          "text": "w = −16",
+          "is_correct": false
+        },
+        {
+          "text": "w = −12",
+          "is_correct": true
+        },
+        {
+          "text": "w = −1/3",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Multiply by 6: 5w + 126 = −4w + 18 → 9w = −108 → w = −12.",
+      "source_cite": "(study guide, p.1 / Q3)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q3"
+      ]
+    },
+    {
+      "id": "a2-04a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve −5(8p + 6) = 5 − 5p. What is the best next step? (study guide, p.1 / Q4)",
+      "options": [
+        {
+          "text": "Distribute −5, resulting in: −40p + 30 = 5 − 5p",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −5, resulting in: −40p − 30 = 5 − 5p",
+          "is_correct": true
+        },
+        {
+          "text": "Distribute −5, resulting in: −40p − 6 = 5 − 5p",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −5, resulting in: 40p − 30 = 5 − 5p",
+          "is_correct": false
+        }
+      ],
+      "explanation": "(−5)(8p) = −40p and (−5)(6) = −30.",
+      "source_cite": "(study guide, p.1 / Q4)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q4"
+      ]
+    },
+    {
+      "id": "a2-04b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for p: −5(8p + 6) = 5 − 5p (study guide, p.1 / Q4)",
+      "options": [
+        {
+          "text": "p = 5/7",
+          "is_correct": false
+        },
+        {
+          "text": "p = −7/9",
+          "is_correct": false
+        },
+        {
+          "text": "p = 1",
+          "is_correct": false
+        },
+        {
+          "text": "p = −1",
+          "is_correct": true
+        }
+      ],
+      "explanation": "−40p − 30 = 5 − 5p → −35p = 35 → p = −1.",
+      "source_cite": "(study guide, p.1 / Q4)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q4"
+      ]
+    },
+    {
+      "id": "a2-05a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve (9/8)(4 − (1/2)a) = 3((1/4)a + 5/2). What is the best next step? (study guide, p.2 / Q5)",
+      "options": [
+        {
+          "text": "Distribute on both sides, resulting in: 9/2 − (1/2)a = (3/4)a + 15/2",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute on both sides, resulting in: 9/2 − (9/16)a = (3/4)a + 5/2",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute on both sides, resulting in: 9/2 − (9/16)a = (3/4)a + 15/2",
+          "is_correct": true
+        },
+        {
+          "text": "Distribute on both sides, resulting in: 9/2 + (9/16)a = (3/4)a + 15/2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "(9/8)(4) = 9/2, (9/8)(−1/2)a = −(9/16)a, 3(1/4)a = (3/4)a, 3(5/2) = 15/2.",
+      "source_cite": "(study guide, p.2 / Q5)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q5"
+      ]
+    },
+    {
+      "id": "a2-05b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for a: (9/8)(4 − (1/2)a) = 3((1/4)a + 5/2) (study guide, p.2 / Q5)",
+      "options": [
+        {
+          "text": "a = −16",
+          "is_correct": false
+        },
+        {
+          "text": "a = 16/7",
+          "is_correct": false
+        },
+        {
+          "text": "a = −7/16",
+          "is_correct": false
+        },
+        {
+          "text": "a = −16/7",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Multiply by 16: 72 − 9a = 12a + 120 → −21a = 48 → a = −16/7.",
+      "source_cite": "(study guide, p.2 / Q5)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q5"
+      ]
+    },
+    {
+      "id": "a2-06",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve 1 + 3c = 5(1 − c) + 8c. Which describes the solution set? (study guide, p.2 / Q6)",
+      "options": [
+        {
+          "text": "All real numbers",
+          "is_correct": false
+        },
+        {
+          "text": "c = 1",
+          "is_correct": false
+        },
+        {
+          "text": "No solution",
+          "is_correct": true
+        },
+        {
+          "text": "c = 0",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Right side: 5 − 5c + 8c = 5 + 3c. So 1 + 3c = 5 + 3c → 1 = 5, which is false, so there is no solution.",
+      "source_cite": "(study guide, p.2 / Q6)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q6"
+      ]
+    },
+    {
+      "id": "a2-07",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve 40 − 8x = −8(x − 5). Which describes the solution set? (study guide, p.2 / Q7)",
+      "options": [
+        {
+          "text": "No solution",
+          "is_correct": false
+        },
+        {
+          "text": "All real numbers",
+          "is_correct": true
+        },
+        {
+          "text": "x = 5",
+          "is_correct": false
+        },
+        {
+          "text": "x = 0",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Right side: −8x + 40. Both sides are identical (40 − 8x = 40 − 8x), so every real number works.",
+      "source_cite": "(study guide, p.2 / Q7)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q7"
+      ]
+    },
+    {
+      "id": "a2-08a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve the proportion 5/2 = 40/(x + 4). What is the best next step? (study guide, p.2 / Q8)",
+      "options": [
+        {
+          "text": "Cross-multiply, resulting in: 5x + 4 = 80",
+          "is_correct": false
+        },
+        {
+          "text": "Cross-multiply, resulting in: 2(x + 4) = 200",
+          "is_correct": false
+        },
+        {
+          "text": "Cross-multiply, resulting in: 5(x + 4) = 80",
+          "is_correct": true
+        },
+        {
+          "text": "Cross-multiply, resulting in: 5(x + 4) = 20",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cross products: 5·(x + 4) = 2·40 = 80. The whole denominator (x + 4) gets multiplied by 5.",
+      "source_cite": "(study guide, p.2 / Q8)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q8"
+      ]
+    },
+    {
+      "id": "a2-08b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for x: 5/2 = 40/(x + 4) (study guide, p.2 / Q8)",
+      "options": [
+        {
+          "text": "x = 16",
+          "is_correct": false
+        },
+        {
+          "text": "x = 12",
+          "is_correct": true
+        },
+        {
+          "text": "x = 96",
+          "is_correct": false
+        },
+        {
+          "text": "x = 76/5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "5(x + 4) = 80 → x + 4 = 16 → x = 12.",
+      "source_cite": "(study guide, p.2 / Q8)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q8"
+      ]
+    },
+    {
+      "id": "a2-09a",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve the proportion 10/(5x − 9) = 8/(2x − 8). What is the best next step? (study guide, p.3 / Q9)",
+      "options": [
+        {
+          "text": "Cross-multiply and distribute, resulting in: 20x − 8 = 40x − 9",
+          "is_correct": false
+        },
+        {
+          "text": "Cross-multiply and distribute, resulting in: 20x − 80 = 40x + 72",
+          "is_correct": false
+        },
+        {
+          "text": "Cross-multiply and distribute, resulting in: 50x − 90 = 16x − 64",
+          "is_correct": false
+        },
+        {
+          "text": "Cross-multiply and distribute, resulting in: 20x − 80 = 40x − 72",
+          "is_correct": true
+        }
+      ],
+      "explanation": "10(2x − 8) = 8(5x − 9) → 20x − 80 = 40x − 72.",
+      "source_cite": "(study guide, p.3 / Q9)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q9"
+      ]
+    },
+    {
+      "id": "a2-09b",
+      "type": "multiple-choice",
+      "section": "linear-eq",
+      "topic": "Linear Equations",
+      "prompt": "Solve for x: 10/(5x − 9) = 8/(2x − 8) (study guide, p.3 / Q9)",
+      "options": [
+        {
+          "text": "x = −2/5",
+          "is_correct": true
+        },
+        {
+          "text": "x = 2/5",
+          "is_correct": false
+        },
+        {
+          "text": "x = −38/5",
+          "is_correct": false
+        },
+        {
+          "text": "x = 1/20",
+          "is_correct": false
+        }
+      ],
+      "explanation": "20x − 80 = 40x − 72 → −20x = 8 → x = −2/5. Neither denominator is zero at this value.",
+      "source_cite": "(study guide, p.3 / Q9)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q9"
+      ]
+    },
+    {
+      "id": "a2-10",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Solve the formula C = 2πr for π. (study guide, p.3 / Q10)",
+      "options": [
+        {
+          "text": "π = 2r/C",
+          "is_correct": false
+        },
+        {
+          "text": "π = C − 2r",
+          "is_correct": false
+        },
+        {
+          "text": "π = C/r",
+          "is_correct": false
+        },
+        {
+          "text": "π = C/(2r)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "π is multiplied by 2r, so divide both sides by 2r: π = C/(2r).",
+      "source_cite": "(study guide, p.3 / Q10)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q10"
+      ]
+    },
+    {
+      "id": "a2-11a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Solve (a + b)/c = 5 for b. What is the best first step? (study guide, p.3 / Q11)",
+      "options": [
+        {
+          "text": "Multiply both sides by c, resulting in: a + b = 5/c",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by c, resulting in: a + b = 5c",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply both sides by c, resulting in: a + b = 5 + c",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by c, resulting in: a + b = c/5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Undo the division by c: a + b = 5c.",
+      "source_cite": "(study guide, p.3 / Q11)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q11"
+      ]
+    },
+    {
+      "id": "a2-11b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Solve (a + b)/c = 5 for b. (study guide, p.3 / Q11)",
+      "options": [
+        {
+          "text": "b = 5c + a",
+          "is_correct": false
+        },
+        {
+          "text": "b = (5 − a)/c",
+          "is_correct": false
+        },
+        {
+          "text": "b = 5/c − a",
+          "is_correct": false
+        },
+        {
+          "text": "b = 5c − a",
+          "is_correct": true
+        }
+      ],
+      "explanation": "a + b = 5c, then subtract a from both sides: b = 5c − a.",
+      "source_cite": "(study guide, p.3 / Q11)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q11"
+      ]
+    },
+    {
+      "id": "a2-12a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Solve S = (n − 2)·180 for n. What is the best first step? (study guide, p.3 / Q12)",
+      "options": [
+        {
+          "text": "Divide both sides by 180, resulting in: S/180 = n − 2",
+          "is_correct": true
+        },
+        {
+          "text": "Subtract 180 from both sides, resulting in: S − 180 = n − 2",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by 180, resulting in: 180S = n − 2",
+          "is_correct": false
+        },
+        {
+          "text": "Divide both sides by 180, resulting in: S/180 = n",
+          "is_correct": false
+        }
+      ],
+      "explanation": "(n − 2) is multiplied by 180, so divide both sides by 180 to isolate it.",
+      "source_cite": "(study guide, p.3 / Q12)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q12"
+      ]
+    },
+    {
+      "id": "a2-12b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Solve S = (n − 2)·180 for n. (study guide, p.3 / Q12)",
+      "options": [
+        {
+          "text": "n = S/180 − 2",
+          "is_correct": false
+        },
+        {
+          "text": "n = (S + 2)/180",
+          "is_correct": false
+        },
+        {
+          "text": "n = 180S + 2",
+          "is_correct": false
+        },
+        {
+          "text": "n = S/180 + 2",
+          "is_correct": true
+        }
+      ],
+      "explanation": "S/180 = n − 2, then add 2 to both sides: n = S/180 + 2.",
+      "source_cite": "(study guide, p.3 / Q12)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q12"
+      ]
+    },
+    {
+      "id": "a2-13a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Five less than twice a number is equal to one half the difference of three times the number and 13. Which equation models this, with x as the number? (study guide, p.4 / Q13)",
+      "options": [
+        {
+          "text": "5 − 2x = (3x − 13)/2",
+          "is_correct": false
+        },
+        {
+          "text": "2x − 5 = (13 − 3x)/2",
+          "is_correct": false
+        },
+        {
+          "text": "2x − 5 = (3x − 13)/2",
+          "is_correct": true
+        },
+        {
+          "text": "2x − 5 = 3x − 13/2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "\"Five less than twice a number\" = 2x − 5. \"Half the difference of 3x and 13\" = (3x − 13)/2.",
+      "source_cite": "(study guide, p.4 / Q13)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q13"
+      ]
+    },
+    {
+      "id": "a2-13b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Five less than twice a number is equal to one half the difference of three times the number and 13. Find the number. (study guide, p.4 / Q13)",
+      "options": [
+        {
+          "text": "3",
+          "is_correct": false
+        },
+        {
+          "text": "23/7",
+          "is_correct": false
+        },
+        {
+          "text": "−3",
+          "is_correct": true
+        },
+        {
+          "text": "3/2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "2x − 5 = (3x − 13)/2 → 4x − 10 = 3x − 13 → x = −3. Check: both sides equal −11.",
+      "source_cite": "(study guide, p.4 / Q13)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q13"
+      ]
+    },
+    {
+      "id": "a2-14a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "One base of a trapezoid is 19 less than five times the length of the other base. The trapezoid has height 18 ft and area 477 ft². Let s be the shorter base. Which equation models the area? (study guide, p.4 / Q14)",
+      "options": [
+        {
+          "text": "(1/2)(18)(s + 5s + 19) = 477",
+          "is_correct": false
+        },
+        {
+          "text": "(1/2)(18)(s + 5s − 19) = 477",
+          "is_correct": true
+        },
+        {
+          "text": "18(s + 5s − 19) = 477",
+          "is_correct": false
+        },
+        {
+          "text": "(1/2)(18)(5s − 19) = 477",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Area = (1/2)·h·(b1 + b2), with bases s and 5s − 19.",
+      "source_cite": "(study guide, p.4 / Q14)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q14"
+      ]
+    },
+    {
+      "id": "a2-14b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "One base of a trapezoid is 19 less than five times the length of the other base. The trapezoid has height 18 ft and area 477 ft². Find the length of the longer base. (study guide, p.4 / Q14)",
+      "options": [
+        {
+          "text": "12 ft",
+          "is_correct": false
+        },
+        {
+          "text": "53 ft",
+          "is_correct": false
+        },
+        {
+          "text": "79 ft",
+          "is_correct": false
+        },
+        {
+          "text": "41 ft",
+          "is_correct": true
+        }
+      ],
+      "explanation": "9(6s − 19) = 477 → 6s − 19 = 53 → s = 12. Longer base = 5(12) − 19 = 41 ft.",
+      "source_cite": "(study guide, p.4 / Q14)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q14"
+      ]
+    },
+    {
+      "id": "a2-15a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Kelly, Laura, and Tia sold 83 boxes of cookies in total. Kelly sold 15 boxes less than Laura. Tia sold twice as many as Kelly. Let L = Laura's boxes. Which equation models the total? (study guide, p.4 / Q15)",
+      "options": [
+        {
+          "text": "L + (L − 15) + 2L = 83",
+          "is_correct": false
+        },
+        {
+          "text": "(L − 15) + 2(L − 15) = 83",
+          "is_correct": false
+        },
+        {
+          "text": "L + (L + 15) + 2(L + 15) = 83",
+          "is_correct": false
+        },
+        {
+          "text": "L + (L − 15) + 2(L − 15) = 83",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Laura = L, Kelly = L − 15, Tia = 2(L − 15) (twice Kelly, not twice Laura).",
+      "source_cite": "(study guide, p.4 / Q15)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q15"
+      ]
+    },
+    {
+      "id": "a2-15b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Kelly, Laura, and Tia sold 83 boxes of cookies in total. Kelly sold 15 boxes less than Laura. Tia sold twice as many as Kelly. How many boxes did each girl sell? (study guide, p.4 / Q15)",
+      "options": [
+        {
+          "text": "Laura 34, Kelly 17, Tia 32",
+          "is_correct": false
+        },
+        {
+          "text": "Laura 17, Kelly 32, Tia 34",
+          "is_correct": false
+        },
+        {
+          "text": "Laura 32, Kelly 17, Tia 34",
+          "is_correct": true
+        },
+        {
+          "text": "Laura 32, Kelly 17, Tia 64",
+          "is_correct": false
+        }
+      ],
+      "explanation": "L + (L − 15) + 2(L − 15) = 83 → 4L − 45 = 83 → L = 32. Kelly = 17, Tia = 34 (32 + 17 + 34 = 83).",
+      "source_cite": "(study guide, p.4 / Q15)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q15"
+      ]
+    },
+    {
+      "id": "a2-16a",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Find three consecutive even integers such that the sum of the smallest integer and twice the median integer is 20 more than the largest integer. With x as the smallest, which equation models this? (study guide, p.5 / Q16)",
+      "options": [
+        {
+          "text": "x + 2(x + 2) = (x + 4) − 20",
+          "is_correct": false
+        },
+        {
+          "text": "x + 2(x + 4) = (x + 2) + 20",
+          "is_correct": false
+        },
+        {
+          "text": "2(x + (x + 2)) = (x + 4) + 20",
+          "is_correct": false
+        },
+        {
+          "text": "x + 2(x + 2) = (x + 4) + 20",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Integers are x, x + 2, x + 4. Smallest + twice median = x + 2(x + 2). \"20 more than the largest\" = (x + 4) + 20.",
+      "source_cite": "(study guide, p.5 / Q16)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q16"
+      ]
+    },
+    {
+      "id": "a2-16b",
+      "type": "multiple-choice",
+      "section": "literal-word",
+      "topic": "Literal & Word Problems",
+      "prompt": "Find three consecutive even integers such that the sum of the smallest integer and twice the median integer is 20 more than the largest integer. (study guide, p.5 / Q16)",
+      "options": [
+        {
+          "text": "12, 14, 16",
+          "is_correct": false
+        },
+        {
+          "text": "8, 10, 12",
+          "is_correct": false
+        },
+        {
+          "text": "10, 12, 14",
+          "is_correct": true
+        },
+        {
+          "text": "4, 6, 8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "3x + 4 = x + 24 → x = 10, so the integers are 10, 12, 14. Check: 10 + 2(12) = 34 and 14 + 20 = 34.",
+      "source_cite": "(study guide, p.5 / Q16)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q16"
+      ]
+    },
+    {
+      "id": "a2-17a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "To solve 3 = |2k + 7|, which pair of equations do you set up? (study guide, p.5 / Q17)",
+      "options": [
+        {
+          "text": "2k + 7 = 3  or  2k + 7 = −3",
+          "is_correct": true
+        },
+        {
+          "text": "2k + 7 = 3 only (the bars can be ignored)",
+          "is_correct": false
+        },
+        {
+          "text": "2k + 7 = 3  or  2k − 7 = 3",
+          "is_correct": false
+        },
+        {
+          "text": "2k + 7 = 3  or  −2k + 7 = −3",
+          "is_correct": false
+        }
+      ],
+      "explanation": "|A| = 3 means A = 3 or A = −3. The whole expression inside the bars is set equal to both 3 and −3.",
+      "source_cite": "(study guide, p.5 / Q17)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q17"
+      ]
+    },
+    {
+      "id": "a2-17b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve 3 = |2k + 7|. (study guide, p.5 / Q17)",
+      "options": [
+        {
+          "text": "k = 2 or k = 5",
+          "is_correct": false
+        },
+        {
+          "text": "k = −2 or k = −5",
+          "is_correct": true
+        },
+        {
+          "text": "k = −2 only",
+          "is_correct": false
+        },
+        {
+          "text": "k = −2 or k = 2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "2k + 7 = 3 gives 2k = −4, k = −2. 2k + 7 = −3 gives 2k = −10, k = −5.",
+      "source_cite": "(study guide, p.5 / Q17)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q17"
+      ]
+    },
+    {
+      "id": "a2-18a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve |y − 1| + 17 = 23. What is the best first step? (study guide, p.5 / Q18)",
+      "options": [
+        {
+          "text": "Split now: y − 1 + 17 = 23  or  y − 1 + 17 = −23",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract 17 inside the bars: |y − 18| = 23",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract 17 from both sides: |y − 1| = 6",
+          "is_correct": true
+        },
+        {
+          "text": "Add 17 to both sides: |y − 1| = 40",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Isolate the absolute value before splitting into cases: 23 − 17 = 6, so |y − 1| = 6.",
+      "source_cite": "(study guide, p.5 / Q18)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q18"
+      ]
+    },
+    {
+      "id": "a2-18b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve |y − 1| + 17 = 23. (study guide, p.5 / Q18)",
+      "options": [
+        {
+          "text": "y = 7 only",
+          "is_correct": false
+        },
+        {
+          "text": "y = −7 or y = 5",
+          "is_correct": false
+        },
+        {
+          "text": "y = 6 or y = −6",
+          "is_correct": false
+        },
+        {
+          "text": "y = 7 or y = −5",
+          "is_correct": true
+        }
+      ],
+      "explanation": "|y − 1| = 6 gives y − 1 = 6 (y = 7) or y − 1 = −6 (y = −5).",
+      "source_cite": "(study guide, p.5 / Q18)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q18"
+      ]
+    },
+    {
+      "id": "a2-19a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve |y − 10| / (−2) = −6. What is the best first step? (study guide, p.6 / Q19)",
+      "options": [
+        {
+          "text": "Multiply both sides by −2: |y − 10| = 12",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply both sides by −2: |y − 10| = −12",
+          "is_correct": false
+        },
+        {
+          "text": "Divide both sides by −2: |y − 10| = 3",
+          "is_correct": false
+        },
+        {
+          "text": "Split now: y − 10 = −6  or  y − 10 = 6",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Undo the division by multiplying by −2: (−6)(−2) = 12, so |y − 10| = 12 (positive, so solutions exist).",
+      "source_cite": "(study guide, p.6 / Q19)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q19"
+      ]
+    },
+    {
+      "id": "a2-19b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve |y − 10| / (−2) = −6. (study guide, p.6 / Q19)",
+      "options": [
+        {
+          "text": "y = 2 or y = −22",
+          "is_correct": false
+        },
+        {
+          "text": "y = 22 or y = −2",
+          "is_correct": true
+        },
+        {
+          "text": "y = 22 only",
+          "is_correct": false
+        },
+        {
+          "text": "y = 13 or y = 7",
+          "is_correct": false
+        }
+      ],
+      "explanation": "|y − 10| = 12 gives y − 10 = 12 (y = 22) or y − 10 = −12 (y = −2).",
+      "source_cite": "(study guide, p.6 / Q19)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q19"
+      ]
+    },
+    {
+      "id": "a2-20a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve −16 = −12|k/5| + 8. What is the best first step? (study guide, p.6 / Q20)",
+      "options": [
+        {
+          "text": "Divide both sides by −12: 4/3 = |k/5| + 8",
+          "is_correct": false
+        },
+        {
+          "text": "Drop the bars: −16 = −12(k/5) + 8 and stop",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract 8 from both sides: −24 = −12|k/5|",
+          "is_correct": true
+        },
+        {
+          "text": "Add 8 to both sides: −8 = −12|k/5|",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Get the absolute value term alone: subtract 8 → −24 = −12|k/5|, then divide by −12 → |k/5| = 2.",
+      "source_cite": "(study guide, p.6 / Q20)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q20"
+      ]
+    },
+    {
+      "id": "a2-20b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve −16 = −12|k/5| + 8. (study guide, p.6 / Q20)",
+      "options": [
+        {
+          "text": "k = 2 or k = −2",
+          "is_correct": false
+        },
+        {
+          "text": "k = 10 only",
+          "is_correct": false
+        },
+        {
+          "text": "k = 0.4 or k = −0.4",
+          "is_correct": false
+        },
+        {
+          "text": "k = 10 or k = −10",
+          "is_correct": true
+        }
+      ],
+      "explanation": "|k/5| = 2 gives k/5 = 2 (k = 10) or k/5 = −2 (k = −10).",
+      "source_cite": "(study guide, p.6 / Q20)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q20"
+      ]
+    },
+    {
+      "id": "a2-21a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "To solve |3x − 9| = x + 1, which pair of equations do you set up? (study guide, p.6 / Q21)",
+      "options": [
+        {
+          "text": "3x − 9 = x + 1  or  3x − 9 = −(x + 1)",
+          "is_correct": true
+        },
+        {
+          "text": "3x − 9 = x + 1  or  3x − 9 = −x + 1",
+          "is_correct": false
+        },
+        {
+          "text": "3x − 9 = x + 1  or  −3x − 9 = x + 1",
+          "is_correct": false
+        },
+        {
+          "text": "3x − 9 = x + 1 only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The negative case negates the entire right side: −(x + 1) = −x − 1. Distribute the negative to both terms.",
+      "source_cite": "(study guide, p.6 / Q21)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q21"
+      ]
+    },
+    {
+      "id": "a2-21b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "For |3x − 9| = x + 1, what must be true of any valid solution before you accept it? (study guide, p.6 / Q21)",
+      "options": [
+        {
+          "text": "x + 1 can be any real number",
+          "is_correct": false
+        },
+        {
+          "text": "x + 1 ≥ 0, so x ≥ −1 (an absolute value can't equal a negative)",
+          "is_correct": true
+        },
+        {
+          "text": "x + 1 ≤ 0, so x ≤ −1",
+          "is_correct": false
+        },
+        {
+          "text": "x ≥ 3, so that 3x − 9 is non-negative",
+          "is_correct": false
+        }
+      ],
+      "explanation": "|3x − 9| is never negative, so x + 1 must be ≥ 0. Check each answer against x ≥ −1.",
+      "source_cite": "(study guide, p.6 / Q21)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q21"
+      ]
+    },
+    {
+      "id": "a2-21c",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve |3x − 9| = x + 1. (study guide, p.6 / Q21)",
+      "options": [
+        {
+          "text": "x = 5 or x = 5/2",
+          "is_correct": false
+        },
+        {
+          "text": "x = 5 or x = −5/2",
+          "is_correct": false
+        },
+        {
+          "text": "x = 2 or x = 5",
+          "is_correct": true
+        },
+        {
+          "text": "x = 5 only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "3x − 9 = x + 1 gives x = 5. 3x − 9 = −x − 1 gives 4x = 8, x = 2. Both satisfy x ≥ −1 and check in the original equation (|−3| = 3, |6| = 6).",
+      "source_cite": "(study guide, p.6 / Q21)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q21"
+      ]
+    },
+    {
+      "id": "a2-22a",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "To solve −4w − 2 = |6w + 20|, which pair of equations do you set up? (study guide, p.7 / Q22)",
+      "options": [
+        {
+          "text": "6w + 20 = −4w − 2 only",
+          "is_correct": false
+        },
+        {
+          "text": "6w + 20 = −4w − 2  or  6w + 20 = −4w + 2",
+          "is_correct": false
+        },
+        {
+          "text": "6w + 20 = −4w − 2  or  −6w + 20 = −4w − 2",
+          "is_correct": false
+        },
+        {
+          "text": "6w + 20 = −4w − 2  or  6w + 20 = −(−4w − 2) = 4w + 2",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Set the expression inside the bars equal to the other side and to its opposite. The opposite of −4w − 2 is 4w + 2.",
+      "source_cite": "(study guide, p.7 / Q22)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q22"
+      ]
+    },
+    {
+      "id": "a2-22b",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "For −4w − 2 = |6w + 20|, what must be true of any valid solution? (study guide, p.7 / Q22)",
+      "options": [
+        {
+          "text": "−4w − 2 ≥ 0, so w ≤ −1/2",
+          "is_correct": true
+        },
+        {
+          "text": "−4w − 2 ≥ 0, so w ≥ −1/2",
+          "is_correct": false
+        },
+        {
+          "text": "−4w − 2 ≤ 0, so w ≥ −1/2",
+          "is_correct": false
+        },
+        {
+          "text": "6w + 20 ≥ 0, so w ≥ −10/3",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The absolute value on the right is never negative, so −4w − 2 ≥ 0. Dividing by −4 flips the inequality: w ≤ −1/2.",
+      "source_cite": "(study guide, p.7 / Q22)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q22"
+      ]
+    },
+    {
+      "id": "a2-22c",
+      "type": "multiple-choice",
+      "section": "abs-eq",
+      "topic": "Absolute Value Equations",
+      "prompt": "Solve −4w − 2 = |6w + 20|. (study guide, p.7 / Q22)",
+      "options": [
+        {
+          "text": "w = −9 or w = −9/5",
+          "is_correct": false
+        },
+        {
+          "text": "w = −9 or w = −11/5",
+          "is_correct": true
+        },
+        {
+          "text": "w = −9 only",
+          "is_correct": false
+        },
+        {
+          "text": "w = 9 or w = 11/5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "6w + 20 = −4w − 2 gives 10w = −22, w = −11/5. 6w + 20 = 4w + 2 gives 2w = −18, w = −9. Both are ≤ −1/2 and check: w = −9 → 34 = |−34|; w = −11/5 → 34/5 = |34/5|.",
+      "source_cite": "(study guide, p.7 / Q22)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q22"
+      ]
+    },
+    {
+      "id": "a2-23a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which number-line graph shows x > 4? (study guide, p.7 / Q23)",
+      "options": [
+        {
+          "text": "Open circle at 4, shaded to the left",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">4</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">5</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">8</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Closed circle at 4, shaded to the left",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">4</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">5</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">8</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Open circle at 4, shaded to the right",
+          "is_correct": true,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">4</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">5</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">8</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Closed circle at 4, shaded to the right",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">4</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">5</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">8</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        }
+      ],
+      "explanation": "Use a open (strict inequality, endpoint not included) circle at 4. Greater than means shade to the right.",
+      "source_cite": "(study guide, p.7 / Q23)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q23"
+      ]
+    },
+    {
+      "id": "a2-24a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which number-line graph shows x ≤ −7? (study guide, p.7 / Q24)",
+      "options": [
+        {
+          "text": "Open circle at -7, shaded to the left",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-11</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-10</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-9</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-8</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-7</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Closed circle at -7, shaded to the right",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-11</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-10</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-9</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-8</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-7</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Open circle at -7, shaded to the right",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-11</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-10</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-9</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-8</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-7</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Closed circle at -7, shaded to the left",
+          "is_correct": true,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-11</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-10</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-9</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-8</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-7</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        }
+      ],
+      "explanation": "Use a closed (≤ or ≥ includes the endpoint) circle at -7. Less than means shade to the left.",
+      "source_cite": "(study guide, p.7 / Q24)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q24"
+      ]
+    },
+    {
+      "id": "a2-25a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which number-line graph shows x ≥ −2? (study guide, p.7 / Q25)",
+      "options": [
+        {
+          "text": "Closed circle at -2, shaded to the right",
+          "is_correct": true,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-2</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Open circle at -2, shaded to the right",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-2</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Closed circle at -2, shaded to the left",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-2</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        },
+        {
+          "text": "Open circle at -2, shaded to the left",
+          "is_correct": false,
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-2</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+        }
+      ],
+      "explanation": "Use a closed (≤ or ≥ includes the endpoint) circle at -2. Greater than means shade to the right.",
+      "source_cite": "(study guide, p.7 / Q25)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q25"
+      ]
+    },
+    {
+      "id": "a2-23b",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which interval notation matches x > 4? (study guide, p.7 / Q23)",
+      "options": [
+        {
+          "text": "(4, ∞]",
+          "is_correct": false
+        },
+        {
+          "text": "(4, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "[4, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 4)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Strict inequality → parenthesis at 4. It extends right to infinity, and infinity always takes a parenthesis.",
+      "source_cite": "(study guide, p.7 / Q23)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q23"
+      ]
+    },
+    {
+      "id": "a2-24b",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which interval notation matches x ≤ −7? (study guide, p.7 / Q24)",
+      "options": [
+        {
+          "text": "[−7, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "[−∞, −7]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −7]",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −7)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "≤ includes −7 → bracket at −7. It extends left to −∞, which always takes a parenthesis.",
+      "source_cite": "(study guide, p.7 / Q24)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q24"
+      ]
+    },
+    {
+      "id": "a2-25b",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "Which interval notation matches x ≥ −2? (study guide, p.7 / Q25)",
+      "options": [
+        {
+          "text": "(−2, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −2]",
+          "is_correct": false
+        },
+        {
+          "text": "[−2, ∞]",
+          "is_correct": false
+        },
+        {
+          "text": "[−2, ∞)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "≥ includes −2 → bracket at −2. It extends right to ∞, which always takes a parenthesis.",
+      "source_cite": "(study guide, p.7 / Q25)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q25"
+      ]
+    },
+    {
+      "id": "a2-26a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "A number line shows a open circle at -4 with the ray shaded to the left. Which interval notation describes the graph? (study guide, p.8 / Q26)",
+      "options": [
+        {
+          "text": "(−∞, −4)",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −4]",
+          "is_correct": false
+        },
+        {
+          "text": "(−4, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "[−4, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Open circle at −4 → parenthesis (−4 not included). Shading goes left → starts at −∞.",
+      "source_cite": "(study guide, p.8 / Q26)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q26"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-8</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-7</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-6</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-5</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-4</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-3</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-2</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "a2-27a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "A number line shows a closed circle at -13 with the ray shaded to the left. Which interval notation describes the graph? (study guide, p.8 / Q27)",
+      "options": [
+        {
+          "text": "[−∞, −13]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −13]",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −13)",
+          "is_correct": false
+        },
+        {
+          "text": "[−13, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Closed circle at −13 → bracket. Shading goes left → −∞, which always gets a parenthesis.",
+      "source_cite": "(study guide, p.8 / Q27)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q27"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-17</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-16</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-15</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-14</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-13</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-12</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-11</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-10</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-9</text><rect x=\"8.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"8.0\" y1=\"44\" x2=\"140.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"16,38 8,44 16,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "a2-28a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "A number line shows a closed circle at 3 with the ray shaded to the right. Which interval notation describes the graph? (study guide, p.8 / Q28)",
+      "options": [
+        {
+          "text": "(−∞, 3]",
+          "is_correct": false
+        },
+        {
+          "text": "[3, ∞]",
+          "is_correct": false
+        },
+        {
+          "text": "[3, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "(3, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Closed circle at 3 → bracket. Shading goes right → ∞, which always gets a parenthesis.",
+      "source_cite": "(study guide, p.8 / Q28)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q28"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">-1</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">0</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">1</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">2</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">3</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">4</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">5</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#58a6ff\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "a2-29a",
+      "type": "multiple-choice",
+      "section": "ineq-graph",
+      "topic": "Inequalities & Interval Notation",
+      "prompt": "A number line shows a open circle at 10 with the ray shaded to the right. Which interval notation describes the graph? (study guide, p.8 / Q29)",
+      "options": [
+        {
+          "text": "[10, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 10)",
+          "is_correct": false
+        },
+        {
+          "text": "(10, ∞]",
+          "is_correct": false
+        },
+        {
+          "text": "(10, ∞)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Open circle at 10 → parenthesis. Shading goes right → ∞.",
+      "source_cite": "(study guide, p.8 / Q29)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q29"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280\" height=\"80\"><line x1=\"8\" y1=\"44\" x2=\"272\" y2=\"44\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"14,40 8,44 14,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><polyline points=\"266,40 272,44 266,48\" fill=\"none\" stroke=\"#7d8590\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"39\" x2=\"20.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"20.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">6</text><line x1=\"50.0\" y1=\"39\" x2=\"50.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"50.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">7</text><line x1=\"80.0\" y1=\"39\" x2=\"80.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"80.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">8</text><line x1=\"110.0\" y1=\"39\" x2=\"110.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"110.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">9</text><line x1=\"140.0\" y1=\"39\" x2=\"140.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"140.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">10</text><line x1=\"170.0\" y1=\"39\" x2=\"170.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"170.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">11</text><line x1=\"200.0\" y1=\"39\" x2=\"200.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">12</text><line x1=\"230.0\" y1=\"39\" x2=\"230.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">13</text><line x1=\"260.0\" y1=\"39\" x2=\"260.0\" y2=\"49\" stroke=\"#7d8590\" stroke-width=\"1\"/><text x=\"260.0\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7d8590\" font-family=\"sans-serif\">14</text><rect x=\"140.0\" y=\"35\" width=\"132.0\" height=\"18\" fill=\"rgba(88,166,255,0.25)\"/><line x1=\"140.0\" y1=\"44\" x2=\"272.0\" y2=\"44\" stroke=\"#58a6ff\" stroke-width=\"3\"/><polyline points=\"264,38 272,44 264,50\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"44\" r=\"6\" fill=\"#0d1117\" stroke=\"#58a6ff\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "a2-30a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve 5v + 1 > 7v − 17. Which interval notation gives the solution? (study guide, p.9 / Q30)",
+      "options": [
+        {
+          "text": "(−∞, 9)",
+          "is_correct": true
+        },
+        {
+          "text": "(9, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −9)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 8)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Subtract 7v and 1: −2v > −18. Divide by −2 and flip the sign: v < 9, so (−∞, 9).",
+      "source_cite": "(study guide, p.9 / Q30)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q30"
+      ]
+    },
+    {
+      "id": "a2-31a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve 12p + 52 > −2(4 − 2p). Which interval notation gives the solution? (study guide, p.9 / Q31)",
+      "options": [
+        {
+          "text": "(−∞, −7.5)",
+          "is_correct": false
+        },
+        {
+          "text": "(−7.5, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "(−3.75, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(7.5, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Distribute: 12p + 52 > −8 + 4p. Then 8p > −60, so p > −7.5 (dividing by a positive keeps the sign).",
+      "source_cite": "(study guide, p.9 / Q31)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q31"
+      ]
+    },
+    {
+      "id": "a2-31b",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "In solving 12p + 52 > −2(4 − 2p), what is the correct first step and its result? (study guide, p.9 / Q31)",
+      "options": [
+        {
+          "text": "Distribute −2 across the parentheses, resulting in: 12p + 52 > −8 − 4p",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −2 across the parentheses, resulting in: 12p + 52 > 8 − 4p",
+          "is_correct": false
+        },
+        {
+          "text": "Distribute −2 across the parentheses, resulting in: 12p + 52 > −8 + 4p",
+          "is_correct": true
+        },
+        {
+          "text": "Distribute −2 across the parentheses, resulting in: 12p + 52 > −8 + 2p",
+          "is_correct": false
+        }
+      ],
+      "explanation": "−2·4 = −8 and −2·(−2p) = +4p, so the right side is −8 + 4p.",
+      "source_cite": "(study guide, p.9 / Q31)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q31"
+      ]
+    },
+    {
+      "id": "a2-32a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve 3(8x − 9) > 4(6x + 1). What is the solution? (study guide, p.10 / Q32)",
+      "options": [
+        {
+          "text": "All real numbers",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 0)",
+          "is_correct": false
+        },
+        {
+          "text": "(0, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "No solution",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Distribute: 24x − 27 > 24x + 4. Subtract 24x: −27 > 4, which is false for every x, so there is no solution.",
+      "source_cite": "(study guide, p.10 / Q32)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q32"
+      ]
+    },
+    {
+      "id": "a2-33a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve the compound inequality 2w + 1 ≤ 11 AND 1 − 5w < 41. Which interval notation gives the solution? (study guide, p.10 / Q33)",
+      "options": [
+        {
+          "text": "(−8, 5]",
+          "is_correct": true
+        },
+        {
+          "text": "[−8, 5)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −8)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "2w ≤ 10 gives w ≤ 5. −5w < 40 gives w > −8 (flip). Both must hold, so −8 < w ≤ 5, i.e. (−8, 5].",
+      "source_cite": "(study guide, p.10 / Q33)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q33"
+      ]
+    },
+    {
+      "id": "a2-34a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "To solve −5 ≤ (12 − x)/(−2) < −2, what is the correct first step and its result? (study guide, p.11 / Q34)",
+      "options": [
+        {
+          "text": "Multiply all three parts by −2 and keep the signs, resulting in: 10 ≤ 12 − x < 4",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply all three parts by −2 and reverse both inequality signs, resulting in: 10 ≥ 12 − x > 4",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply all three parts by −2 and reverse both inequality signs, resulting in: −10 ≥ 12 − x > −4",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply all three parts by 1/2 and reverse both inequality signs, resulting in: −2.5 ≥ 12 − x > −1",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Multiplying by a negative reverses the inequalities: (−5)(−2) = 10 and (−2)(−2) = 4, giving 10 ≥ 12 − x > 4.",
+      "source_cite": "(study guide, p.11 / Q34)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q34"
+      ]
+    },
+    {
+      "id": "a2-34b",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve −5 ≤ (12 − x)/(−2) < −2. Which interval notation gives the solution? (study guide, p.11 / Q34)",
+      "options": [
+        {
+          "text": "(2, 8]",
+          "is_correct": false
+        },
+        {
+          "text": "[−8, −2)",
+          "is_correct": false
+        },
+        {
+          "text": "[2, 8)",
+          "is_correct": true
+        },
+        {
+          "text": "(−8, −2]",
+          "is_correct": false
+        }
+      ],
+      "explanation": "10 ≥ 12 − x > 4. Subtract 12: −2 ≥ −x > −8. Multiply by −1 and flip: 2 ≤ x < 8, so [2, 8).",
+      "source_cite": "(study guide, p.11 / Q34)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q34"
+      ]
+    },
+    {
+      "id": "a2-35a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve −3y + 8 ≤ −7 OR 10y − 3 ≤ −33. Which interval notation gives the solution? (study guide, p.11 / Q35)",
+      "options": [
+        {
+          "text": "[−3, 5]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −5] ∪ [3, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −3) ∪ (5, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −3] ∪ [5, ∞)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "−3y ≤ −15 gives y ≥ 5 (flip). 10y ≤ −30 gives y ≤ −3. OR means union: (−∞, −3] ∪ [5, ∞).",
+      "source_cite": "(study guide, p.11 / Q35)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q35"
+      ]
+    },
+    {
+      "id": "a2-36a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve (8 − x)/(−3) ≤ −5 OR 5 − (3/2)x < −1. Which interval notation gives the solution? (study guide, p.12 / Q36)",
+      "options": [
+        {
+          "text": "(−∞, −7] ∪ (4, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "[−7, 4)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 4)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 7] ∪ (4, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "First: multiply by −3 and flip: 8 − x ≥ 15, so x ≤ −7. Second: −(3/2)x < −6, so x > 4 (flip). Union: (−∞, −7] ∪ (4, ∞).",
+      "source_cite": "(study guide, p.12 / Q36)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q36"
+      ]
+    },
+    {
+      "id": "a2-36b",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "For the first part of (8 − x)/(−3) ≤ −5, what is the correct next step and its result? (study guide, p.12 / Q36)",
+      "options": [
+        {
+          "text": "Multiply both sides by −3 and keep the sign, resulting in: 8 − x ≤ 15",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by −3 and reverse the sign, resulting in: 8 − x ≥ 15",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply both sides by −3 and reverse the sign, resulting in: 8 − x ≥ −15",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply both sides by −3 and keep the sign, resulting in: 8 − x ≤ −15",
+          "is_correct": false
+        }
+      ],
+      "explanation": "(−5)(−3) = +15, and multiplying by a negative reverses ≤ to ≥.",
+      "source_cite": "(study guide, p.12 / Q36)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q36"
+      ]
+    },
+    {
+      "id": "a2-37a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve x − 4 > −1 OR −8x < 48. Which interval notation gives the solution? (study guide, p.12 / Q37)",
+      "options": [
+        {
+          "text": "(3, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−6, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −6) ∪ (3, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "x > 3 from the first. −8x < 48 gives x > −6 (flip). OR means union, and x > 3 is already inside x > −6, so the answer is (−6, ∞).",
+      "source_cite": "(study guide, p.12 / Q37)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q37"
+      ]
+    },
+    {
+      "id": "a2-38a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve p/8 ≤ −1 AND p + 9 > 15. What is the solution? (study guide, p.13 / Q38)",
+      "options": [
+        {
+          "text": "(6, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −8]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −8] ∪ (6, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "No solution",
+          "is_correct": true
+        }
+      ],
+      "explanation": "p ≤ −8 and p > 6. No number is both at most −8 and greater than 6, so there is no solution.",
+      "source_cite": "(study guide, p.13 / Q38)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q38"
+      ]
+    },
+    {
+      "id": "a2-39a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve 7 + r < 10 AND −2r − 1 ≥ −3. Which interval notation gives the solution? (study guide, p.13 / Q39)",
+      "options": [
+        {
+          "text": "(−∞, 1]",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, 3)",
+          "is_correct": false
+        },
+        {
+          "text": "[1, 3)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, 1)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "r < 3. −2r ≥ −2 gives r ≤ 1 (flip). The overlap of r < 3 and r ≤ 1 is r ≤ 1, so (−∞, 1].",
+      "source_cite": "(study guide, p.13 / Q39)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q39"
+      ]
+    },
+    {
+      "id": "a2-40a",
+      "type": "multiple-choice",
+      "section": "inequalities",
+      "topic": "Multistep & Compound Inequalities",
+      "prompt": "Solve 2x + 6 > −4 OR 9x + 5 ≤ 41. What is the solution? (study guide, p.13 / Q40)",
+      "options": [
+        {
+          "text": "(−5, 4]",
+          "is_correct": false
+        },
+        {
+          "text": "All real numbers",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, 4]",
+          "is_correct": false
+        },
+        {
+          "text": "(−5, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "x > −5 or x ≤ 4. These overlap so every real number satisfies at least one, giving all real numbers (−∞, ∞).",
+      "source_cite": "(study guide, p.13 / Q40)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q40"
+      ]
+    },
+    {
+      "id": "a2-41a",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "Solve |x + 6| > 7. Which interval notation gives the solution? (study guide, pp.14–16 / Q41)",
+      "options": [
+        {
+          "text": "(−13, 1)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −7) ∪ (7, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −13) ∪ (1, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −1) ∪ (13, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "x + 6 > 7 gives x > 1; x + 6 < −7 gives x < −13. A \"greater than\" absolute value gives two outer rays.",
+      "source_cite": "(study guide, pp.14–16 / Q41)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q41"
+      ]
+    },
+    {
+      "id": "a2-41b",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "To solve |x + 6| > 7, what is the correct first step and its result? (study guide, pp.14–16 / Q41)",
+      "options": [
+        {
+          "text": "Split into two cases joined by AND, resulting in: x + 6 > 7 AND x + 6 < −7",
+          "is_correct": false
+        },
+        {
+          "text": "Split into two cases joined by OR, resulting in: x + 6 > 7 OR x + 6 > −7",
+          "is_correct": false
+        },
+        {
+          "text": "Write a single compound inequality, resulting in: −7 < x + 6 < 7",
+          "is_correct": false
+        },
+        {
+          "text": "Split into two cases joined by OR, resulting in: x + 6 > 7 OR x + 6 < −7",
+          "is_correct": true
+        }
+      ],
+      "explanation": "|expr| > c means expr > c OR expr < −c.",
+      "source_cite": "(study guide, pp.14–16 / Q41)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q41"
+      ]
+    },
+    {
+      "id": "a2-42a",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "Solve |7 − 4n| ≤ 27. Which interval notation gives the solution? (study guide, pp.14–16 / Q42)",
+      "options": [
+        {
+          "text": "[−5, 8.5]",
+          "is_correct": true
+        },
+        {
+          "text": "[−8.5, 5]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −5] ∪ [8.5, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−5, 8.5)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "−27 ≤ 7 − 4n ≤ 27 → −34 ≤ −4n ≤ 20. Divide by −4 and flip: 8.5 ≥ n ≥ −5, i.e. [−5, 8.5].",
+      "source_cite": "(study guide, pp.14–16 / Q42)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q42"
+      ]
+    },
+    {
+      "id": "a2-42b",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "To solve |7 − 4n| ≤ 27, what is the correct first step and its result? (study guide, pp.14–16 / Q42)",
+      "options": [
+        {
+          "text": "Split into two cases joined by OR, resulting in: 7 − 4n ≤ −27 OR 7 − 4n ≥ 27",
+          "is_correct": false
+        },
+        {
+          "text": "Rewrite as a single compound inequality, resulting in: −27 ≤ 7 − 4n ≤ 27",
+          "is_correct": true
+        },
+        {
+          "text": "Split into two cases joined by OR, resulting in: 7 − 4n ≤ 27 OR 7 − 4n ≥ −27",
+          "is_correct": false
+        },
+        {
+          "text": "Split into two cases joined by AND, resulting in: 7 − 4n ≤ 27 AND 7 − 4n ≤ −27",
+          "is_correct": false
+        }
+      ],
+      "explanation": "|expr| ≤ c means −c ≤ expr ≤ c (an AND statement).",
+      "source_cite": "(study guide, pp.14–16 / Q42)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q42"
+      ]
+    },
+    {
+      "id": "a2-43a",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "To solve 9|3 − k| − 5 ≥ 67, what is the correct first step and its result? (study guide, pp.14–16 / Q43)",
+      "options": [
+        {
+          "text": "Subtract 5, then divide by 9, resulting in: |3 − k| ≥ 62/9",
+          "is_correct": false
+        },
+        {
+          "text": "Divide by 9, then subtract 5, resulting in: |3 − k| ≥ 3",
+          "is_correct": false
+        },
+        {
+          "text": "Add 5, then divide by 9 to isolate the absolute value, resulting in: |3 − k| ≥ 8",
+          "is_correct": true
+        },
+        {
+          "text": "Add 5, then divide by 9 and reverse the sign, resulting in: |3 − k| ≤ 8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "9|3 − k| ≥ 72, so |3 − k| ≥ 8. Dividing by a positive number does not flip the sign.",
+      "source_cite": "(study guide, pp.14–16 / Q43)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q43"
+      ]
+    },
+    {
+      "id": "a2-43b",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "Solve 9|3 − k| − 5 ≥ 67. Which interval notation gives the solution? (study guide, pp.14–16 / Q43)",
+      "options": [
+        {
+          "text": "[−5, 11]",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −11] ∪ [5, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −8] ∪ [8, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −5] ∪ [11, ∞)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "|3 − k| ≥ 8: 3 − k ≥ 8 gives k ≤ −5; 3 − k ≤ −8 gives k ≥ 11.",
+      "source_cite": "(study guide, pp.14–16 / Q43)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q43"
+      ]
+    },
+    {
+      "id": "a2-44a",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "To solve 6|−5n| + 7 > 37, what is the correct first step and its result? (study guide, pp.14–16 / Q44)",
+      "options": [
+        {
+          "text": "Subtract 7, then divide by 6 to isolate the absolute value, resulting in: |−5n| > 5",
+          "is_correct": true
+        },
+        {
+          "text": "Subtract 7 only, resulting in: |−5n| > 30",
+          "is_correct": false
+        },
+        {
+          "text": "Add 7, then divide by 6, resulting in: |−5n| > 22/3",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract 7, then divide by 6 and reverse the sign, resulting in: |−5n| < 5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "6|−5n| > 30, so |−5n| > 5, which is the same as |n| > 1.",
+      "source_cite": "(study guide, pp.14–16 / Q44)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q44"
+      ]
+    },
+    {
+      "id": "a2-44b",
+      "type": "multiple-choice",
+      "section": "abs-ineq",
+      "topic": "Absolute Value Inequalities",
+      "prompt": "Solve 6|−5n| + 7 > 37. Which interval notation gives the solution? (study guide, pp.14–16 / Q44)",
+      "options": [
+        {
+          "text": "(−1, 1)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −1) ∪ (1, ∞)",
+          "is_correct": true
+        },
+        {
+          "text": "(−∞, −5) ∪ (5, ∞)",
+          "is_correct": false
+        },
+        {
+          "text": "(−∞, −1] ∪ [1, ∞)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "|−5n| = 5|n| > 5, so |n| > 1: n < −1 or n > 1. The inequality is strict, so endpoints are excluded.",
+      "source_cite": "(study guide, pp.14–16 / Q44)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q44"
+      ]
+    },
+    {
+      "id": "a2-45a",
+      "type": "multiple-choice",
+      "section": "standard-form",
+      "topic": "Standard Form of a Line",
+      "prompt": "Write −5x + 6y = −12 in standard form Ax + By = C with integer coefficients and A ≥ 0. (study guide, p.16 / Q45)",
+      "options": [
+        {
+          "text": "5x + 6y = 12",
+          "is_correct": false
+        },
+        {
+          "text": "−5x + 6y = −12",
+          "is_correct": false
+        },
+        {
+          "text": "5x − 6y = 12",
+          "is_correct": true
+        },
+        {
+          "text": "5x − 6y = −12",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Multiply every term by −1 so that A is positive: 5x − 6y = 12.",
+      "source_cite": "(study guide, p.16 / Q45)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q45"
+      ]
+    },
+    {
+      "id": "a2-46a",
+      "type": "multiple-choice",
+      "section": "standard-form",
+      "topic": "Standard Form of a Line",
+      "prompt": "Write (3/4)x − (1/3)y = 1 in standard form Ax + By = C with integer coefficients and A ≥ 0. (study guide, p.16 / Q46)",
+      "options": [
+        {
+          "text": "9x − 4y = 1",
+          "is_correct": false
+        },
+        {
+          "text": "9x + 4y = 12",
+          "is_correct": false
+        },
+        {
+          "text": "4x − 3y = 12",
+          "is_correct": false
+        },
+        {
+          "text": "9x − 4y = 12",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Multiply every term by the LCD 12: 9x − 4y = 12.",
+      "source_cite": "(study guide, p.16 / Q46)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q46"
+      ]
+    },
+    {
+      "id": "a2-47a",
+      "type": "multiple-choice",
+      "section": "standard-form",
+      "topic": "Standard Form of a Line",
+      "prompt": "Write 9x + 6y − 24 = 0 in standard form Ax + By = C with integer coefficients, A ≥ 0, and no common factor. (study guide, p.16 / Q47)",
+      "options": [
+        {
+          "text": "3x + 2y = 8",
+          "is_correct": true
+        },
+        {
+          "text": "3x + 2y = −8",
+          "is_correct": false
+        },
+        {
+          "text": "9x + 6y = 24",
+          "is_correct": false
+        },
+        {
+          "text": "9x + 6y = −24",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Add 24: 9x + 6y = 24. Divide by the common factor 3: 3x + 2y = 8.",
+      "source_cite": "(study guide, p.16 / Q47)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q47"
+      ]
+    },
+    {
+      "id": "a2-47b",
+      "type": "multiple-choice",
+      "section": "standard-form",
+      "topic": "Standard Form of a Line",
+      "prompt": "For 9x + 6y − 24 = 0, what is the correct first step toward standard form and its result? (study guide, p.16 / Q47)",
+      "options": [
+        {
+          "text": "Subtract 24 from both sides, resulting in: 9x + 6y = −24",
+          "is_correct": false
+        },
+        {
+          "text": "Add 24 to both sides, resulting in: 9x + 6y = 24",
+          "is_correct": true
+        },
+        {
+          "text": "Add 24 to both sides, resulting in: 9x + 6y = −24",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract 24 from both sides, resulting in: 9x + 6y − 48 = 0",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Standard form puts the constant on the right: moving −24 across gives +24.",
+      "source_cite": "(study guide, p.16 / Q47)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q47"
+      ]
+    },
+    {
+      "id": "a2-48a",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Rewrite x + 3y = −15 in slope-intercept form (y = mx + b). (study guide, p.17 / Q48)",
+      "options": [
+        {
+          "text": "y = −(1/3)x − 5",
+          "is_correct": true
+        },
+        {
+          "text": "y = −(1/3)x + 5",
+          "is_correct": false
+        },
+        {
+          "text": "y = −3x − 15",
+          "is_correct": false
+        },
+        {
+          "text": "y = (1/3)x − 5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Subtract x: 3y = −x − 15. Divide every term by 3: y = −(1/3)x − 5.",
+      "source_cite": "(study guide, p.17 / Q48)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q48"
+      ]
+    },
+    {
+      "id": "a2-48b",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Starting from x + 3y = −15, what is the best first move to isolate y, and what does it give? (study guide, p.17 / Q48)",
+      "options": [
+        {
+          "text": "Subtract x from both sides, resulting in: 3y = x − 15",
+          "is_correct": false
+        },
+        {
+          "text": "Subtract x from both sides, resulting in: 3y = −x − 15",
+          "is_correct": true
+        },
+        {
+          "text": "Divide both sides by 3, resulting in: x + y = −5",
+          "is_correct": false
+        },
+        {
+          "text": "Add x to both sides, resulting in: 3y = 2x − 15",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Subtracting x moves it to the right as −x, leaving 3y = −x − 15. Dividing by 3 must hit every term, not just 3y.",
+      "source_cite": "(study guide, p.17 / Q48)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q48"
+      ]
+    },
+    {
+      "id": "a2-48c",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "A line is given by x + 3y = −15. Which set of graphing steps is correct? (study guide, p.17 / Q48)",
+      "options": [
+        {
+          "text": "Plot (0, −5), then move down 3 and right 1 for the next point",
+          "is_correct": false
+        },
+        {
+          "text": "Plot (0, 5), then move down 1 and right 3 for the next point",
+          "is_correct": false
+        },
+        {
+          "text": "Plot (0, −5), then move down 1 and right 3 for the next point",
+          "is_correct": true
+        },
+        {
+          "text": "Plot (0, −15), then move down 1 and right 3 for the next point",
+          "is_correct": false
+        }
+      ],
+      "explanation": "In y = −(1/3)x − 5 the y-intercept is (0, −5) and the slope −1/3 means down 1, right 3.",
+      "source_cite": "(study guide, p.17 / Q48)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q48"
+      ]
+    },
+    {
+      "id": "a2-49a",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Rewrite 4x + y − 1 = 0 in slope-intercept form. (study guide, p.17 / Q49)",
+      "options": [
+        {
+          "text": "y = 4x + 1",
+          "is_correct": false
+        },
+        {
+          "text": "y = −4x − 1",
+          "is_correct": false
+        },
+        {
+          "text": "y = 4x − 1",
+          "is_correct": false
+        },
+        {
+          "text": "y = −4x + 1",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Subtract 4x and add 1 to both sides: y = −4x + 1.",
+      "source_cite": "(study guide, p.17 / Q49)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q49"
+      ]
+    },
+    {
+      "id": "a2-49b",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "A line is given by 4x + y − 1 = 0. Which set of graphing steps is correct? (study guide, p.17 / Q49)",
+      "options": [
+        {
+          "text": "Plot (0, 1), then move down 4 and right 1 for the next point",
+          "is_correct": true
+        },
+        {
+          "text": "Plot (0, −1), then move down 4 and right 1 for the next point",
+          "is_correct": false
+        },
+        {
+          "text": "Plot (0, 1), then move up 4 and right 1 for the next point",
+          "is_correct": false
+        },
+        {
+          "text": "Plot (0, 1), then move down 1 and right 4 for the next point",
+          "is_correct": false
+        }
+      ],
+      "explanation": "y = −4x + 1 has y-intercept (0, 1) and slope −4 = −4/1: down 4, right 1.",
+      "source_cite": "(study guide, p.17 / Q49)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q49"
+      ]
+    },
+    {
+      "id": "a2-50a",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Write, in point-slope form, the equation of the line with slope −4 that passes through (2, −3). (study guide, p.18 / Q50)",
+      "options": [
+        {
+          "text": "y − 3 = −4(x − 2)",
+          "is_correct": false
+        },
+        {
+          "text": "y + 3 = −4(x − 2)",
+          "is_correct": true
+        },
+        {
+          "text": "y + 3 = −4(x + 2)",
+          "is_correct": false
+        },
+        {
+          "text": "y + 3 = 4(x − 2)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Point-slope is y − y₁ = m(x − x₁). With y₁ = −3, y − (−3) = y + 3; with x₁ = 2, x − 2. So y + 3 = −4(x − 2).",
+      "source_cite": "(study guide, p.18 / Q50)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q50"
+      ]
+    },
+    {
+      "id": "a2-50b",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Convert y + 3 = −4(x − 2) to slope-intercept form. (study guide, p.18 / Q50)",
+      "options": [
+        {
+          "text": "y = −4x + 11",
+          "is_correct": false
+        },
+        {
+          "text": "y = −4x − 11",
+          "is_correct": false
+        },
+        {
+          "text": "y = −4x + 5",
+          "is_correct": true
+        },
+        {
+          "text": "y = −4x + 8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Distribute: y + 3 = −4x + 8. Subtract 3: y = −4x + 5.",
+      "source_cite": "(study guide, p.18 / Q50)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q50"
+      ]
+    },
+    {
+      "id": "a2-51a",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Find the slope of the line through (−6, 1) and (−3, 7). (study guide, p.18 / Q51)",
+      "options": [
+        {
+          "text": "m = −2",
+          "is_correct": false
+        },
+        {
+          "text": "m = 1/2",
+          "is_correct": false
+        },
+        {
+          "text": "m = −2/3",
+          "is_correct": false
+        },
+        {
+          "text": "m = 2",
+          "is_correct": true
+        }
+      ],
+      "explanation": "m = (7 − 1)/(−3 − (−6)) = 6/3 = 2. Keep the order of subtraction the same on top and bottom.",
+      "source_cite": "(study guide, p.18 / Q51)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q51"
+      ]
+    },
+    {
+      "id": "a2-51b",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "A line passes through (−6, 1) and (−3, 7) and has slope 2. Which is its equation in point-slope form? (study guide, p.18 / Q51)",
+      "options": [
+        {
+          "text": "y − 1 = 2(x + 6)",
+          "is_correct": true
+        },
+        {
+          "text": "y − 1 = 2(x − 6)",
+          "is_correct": false
+        },
+        {
+          "text": "y + 1 = 2(x + 6)",
+          "is_correct": false
+        },
+        {
+          "text": "y − 7 = 2(x − 3)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Using (−6, 1): y − 1 = 2(x − (−6)) = 2(x + 6). (Using (−3, 7) gives y − 7 = 2(x + 3), the same line.) Do not mix x from one point with y from the other.",
+      "source_cite": "(study guide, p.18 / Q51)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q51"
+      ]
+    },
+    {
+      "id": "a2-51c",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "You are given two points on a line and asked for its equation in point-slope form. What is the right plan? (study guide, p.18 / Q51)",
+      "options": [
+        {
+          "text": "Find m = (x₂ − x₁)/(y₂ − y₁), then substitute m and one of the points into y − y₁ = m(x − x₁)",
+          "is_correct": false
+        },
+        {
+          "text": "Find m = (y₂ − y₁)/(x₂ − x₁), then substitute m and one of the points into y − y₁ = m(x − x₁)",
+          "is_correct": true
+        },
+        {
+          "text": "Add the two points' coordinates to get m, then substitute into y − y₁ = m(x − x₁)",
+          "is_correct": false
+        },
+        {
+          "text": "Use y = mx + b with the origin as the point, then adjust b",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Point-slope needs a slope and one point. The slope comes from rise over run: change in y over change in x.",
+      "source_cite": "(study guide, p.18 / Q51)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q51"
+      ]
+    },
+    {
+      "id": "a2-52a",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Mikayla is training for a half marathon (13.1 miles). Her longest run is 2 miles now, and she adds 3/4 mile to it each week. Which equation gives her longest run m after w weeks? (study guide, p.18 / Q52)",
+      "options": [
+        {
+          "text": "m = (3/4) + 2w",
+          "is_correct": false
+        },
+        {
+          "text": "m = 2(3/4)w",
+          "is_correct": false
+        },
+        {
+          "text": "m = 2 + (3/4)w",
+          "is_correct": true
+        },
+        {
+          "text": "m = 13.1 − (3/4)w",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Start value 2 is the intercept and the weekly increase 3/4 is the slope: m = (3/4)w + 2.",
+      "source_cite": "(study guide, p.18 / Q52)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q52"
+      ]
+    },
+    {
+      "id": "a2-52b",
+      "type": "multiple-choice",
+      "section": "lines",
+      "topic": "Slope-Intercept & Point-Slope",
+      "prompt": "Mikayla's longest run is m = 2 + (3/4)w miles after w weeks. She needs a long run of 13.1 miles to be ready. Is she ready after 12 weeks? (study guide, p.18 / Q52)",
+      "options": [
+        {
+          "text": "Yes — m = 2 + 3/4 + 12 = 14.75 miles, which is more than 13.1",
+          "is_correct": false
+        },
+        {
+          "text": "No — m = (3/4)(12) = 9 miles, which is less than 13.1",
+          "is_correct": false
+        },
+        {
+          "text": "Yes — m = 2(12) = 24 miles, which is more than 13.1",
+          "is_correct": false
+        },
+        {
+          "text": "No — m = 2 + 9 = 11 miles, which is less than 13.1",
+          "is_correct": true
+        }
+      ],
+      "explanation": "At w = 12: m = 2 + (3/4)(12) = 2 + 9 = 11. Since 11 < 13.1, she is not ready yet.",
+      "source_cite": "(study guide, p.18 / Q52)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q52"
+      ]
+    },
+    {
+      "id": "a2-53a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Solve the system: y = −(5/3)x − 6 and y = (1/6)x + 5. What is the solution (x, y)? (study guide, p.19 / Q53)",
+      "options": [
+        {
+          "text": "(−6, 4)",
+          "is_correct": true
+        },
+        {
+          "text": "(6, 6)",
+          "is_correct": false
+        },
+        {
+          "text": "(4, −6)",
+          "is_correct": false
+        },
+        {
+          "text": "(−6, −4)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Set equal and multiply by 6: −10x − 36 = x + 30, so −11x = 66 and x = −6. Then y = (1/6)(−6) + 5 = 4.",
+      "source_cite": "(study guide, p.19 / Q53)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q53"
+      ]
+    },
+    {
+      "id": "a2-53b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "To solve y = −(5/3)x − 6 and y = (1/6)x + 5, you set the right sides equal: −(5/3)x − 6 = (1/6)x + 5. What is the best next step to clear the fractions? (study guide, p.19 / Q53)",
+      "options": [
+        {
+          "text": "Multiply every term by 6, resulting in: −10x − 36 = x + 5",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply every term by 6, resulting in: −10x − 36 = x + 30",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply every term by 3, resulting in: −5x − 18 = x + 15",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply only the x terms by 6, resulting in: −10x − 6 = x + 5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The LCD of 3 and 6 is 6, and it multiplies every term, including the constants: −10x − 36 = x + 30.",
+      "source_cite": "(study guide, p.19 / Q53)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q53"
+      ]
+    },
+    {
+      "id": "a2-54a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Rewrite 3x + 6y = −12 in slope-intercept form. (study guide, p.20 / Q54)",
+      "options": [
+        {
+          "text": "y = −(1/2)x + 2",
+          "is_correct": false
+        },
+        {
+          "text": "y = −(1/2)x − 12",
+          "is_correct": false
+        },
+        {
+          "text": "y = −(1/2)x − 2",
+          "is_correct": true
+        },
+        {
+          "text": "y = −2x − 2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "6y = −3x − 12. Divide every term by 6: y = −(1/2)x − 2.",
+      "source_cite": "(study guide, p.20 / Q54)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q54"
+      ]
+    },
+    {
+      "id": "a2-54b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "How many solutions does the system 3x + 6y = −12 and y = −(1/2)x − 5 have? (study guide, p.20 / Q54)",
+      "options": [
+        {
+          "text": "Infinitely many — both lines have slope −1/2, so they are the same line",
+          "is_correct": false
+        },
+        {
+          "text": "Exactly one — the lines cross at the point (0, −5)",
+          "is_correct": false
+        },
+        {
+          "text": "Exactly one — the lines cross at the point (0, −2)",
+          "is_correct": false
+        },
+        {
+          "text": "None — both lines have slope −1/2 but different y-intercepts (−2 and −5), so they are parallel",
+          "is_correct": true
+        }
+      ],
+      "explanation": "3x + 6y = −12 becomes y = −(1/2)x − 2. Same slope, different intercepts: parallel distinct lines, no solution.",
+      "source_cite": "(study guide, p.20 / Q54)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q54"
+      ]
+    },
+    {
+      "id": "a2-55a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Rewrite 2x = 16 − 8y in the form x + 4y = C. What is C? (study guide, p.20 / Q55)",
+      "options": [
+        {
+          "text": "C = 8",
+          "is_correct": true
+        },
+        {
+          "text": "C = 16",
+          "is_correct": false
+        },
+        {
+          "text": "C = −8",
+          "is_correct": false
+        },
+        {
+          "text": "C = 2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Add 8y: 2x + 8y = 16. Divide every term by 2: x + 4y = 8.",
+      "source_cite": "(study guide, p.20 / Q55)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q55"
+      ]
+    },
+    {
+      "id": "a2-55b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "What is true of the system 2x = 16 − 8y and x + 4y = 25? (study guide, p.20 / Q55)",
+      "options": [
+        {
+          "text": "Infinitely many solutions — both equations have the same left side",
+          "is_correct": false
+        },
+        {
+          "text": "No solution — the first is x + 4y = 8, which can never equal 25",
+          "is_correct": true
+        },
+        {
+          "text": "Exactly one solution, found by subtracting 8 from 25",
+          "is_correct": false
+        },
+        {
+          "text": "Exactly one solution, (8, 0)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "2x = 16 − 8y simplifies to x + 4y = 8. The same expression x + 4y cannot equal both 8 and 25, so the lines are parallel and there is no solution.",
+      "source_cite": "(study guide, p.20 / Q55)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q55"
+      ]
+    },
+    {
+      "id": "a2-56a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Use elimination on 3x − 2y = 10 and 9x + 4y = −50. What is the best first move? (study guide, p.20 / Q56)",
+      "options": [
+        {
+          "text": "Multiply the first equation by 2, resulting in: 6x − 4y = 10, then add the equations to eliminate y",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply the first equation by 2, resulting in: 6x − 4y = 20, then subtract the equations to eliminate y",
+          "is_correct": false
+        },
+        {
+          "text": "Multiply the first equation by 2, resulting in: 6x − 4y = 20, then add the equations to eliminate y",
+          "is_correct": true
+        },
+        {
+          "text": "Multiply the first equation by 3, resulting in: 9x − 6y = 30, then add the equations to eliminate x",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Doubling 3x − 2y = 10 gives 6x − 4y = 20 (the right side doubles too). Adding to 9x + 4y = −50 cancels y: 15x = −30.",
+      "source_cite": "(study guide, p.20 / Q56)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q56"
+      ]
+    },
+    {
+      "id": "a2-56b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Solve the system 3x − 2y = 10 and 9x + 4y = −50. What is the solution (x, y)? (study guide, p.20 / Q56)",
+      "options": [
+        {
+          "text": "(−2, 8)",
+          "is_correct": false
+        },
+        {
+          "text": "(2, −8)",
+          "is_correct": false
+        },
+        {
+          "text": "(−8, −2)",
+          "is_correct": false
+        },
+        {
+          "text": "(−2, −8)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "15x = −30 gives x = −2. Then 3(−2) − 2y = 10, so −2y = 16 and y = −8. Check: 9(−2) + 4(−8) = −18 − 32 = −50.",
+      "source_cite": "(study guide, p.20 / Q56)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q56"
+      ]
+    },
+    {
+      "id": "a2-58a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Landon earns b dollars per hour babysitting and w dollars per hour at the water park. One week, 3 hours babysitting and 10 hours at the water park earned $109. Another week, 8 hours babysitting and 12 hours at the water park earned $177. To eliminate b, multiply the first equation by 8 and the second by 3, then subtract. What results? (study guide, p.21 / Q58)",
+      "options": [
+        {
+          "text": "44w = 341",
+          "is_correct": true
+        },
+        {
+          "text": "116w = 1403",
+          "is_correct": false
+        },
+        {
+          "text": "44w = 1403",
+          "is_correct": false
+        },
+        {
+          "text": "4w = 341",
+          "is_correct": false
+        }
+      ],
+      "explanation": "24b + 80w = 872 and 24b + 36w = 531. Subtracting: 44w = 341.",
+      "source_cite": "(study guide, p.21 / Q58)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q58"
+      ]
+    },
+    {
+      "id": "a2-58b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Landon's pay satisfies 3b + 10w = 109 and 8b + 12w = 177, where b is his hourly babysitting pay and w is his hourly water-park pay. What is w? (study guide, p.21 / Q58)",
+      "options": [
+        {
+          "text": "$10.50 per hour",
+          "is_correct": false
+        },
+        {
+          "text": "$7.75 per hour",
+          "is_correct": true
+        },
+        {
+          "text": "$9.00 per hour",
+          "is_correct": false
+        },
+        {
+          "text": "$6.50 per hour",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Elimination gives 44w = 341, so w = 7.75.",
+      "source_cite": "(study guide, p.21 / Q58)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q58"
+      ]
+    },
+    {
+      "id": "a2-58c",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Landon's pay satisfies 3b + 10w = 109 and 8b + 12w = 177, where b is his hourly babysitting pay and w is his hourly water-park pay. He earns $7.75 per hour at the water park. What is b? (study guide, p.21 / Q58)",
+      "options": [
+        {
+          "text": "$7.75 per hour",
+          "is_correct": false
+        },
+        {
+          "text": "$10.00 per hour",
+          "is_correct": false
+        },
+        {
+          "text": "$10.50 per hour",
+          "is_correct": true
+        },
+        {
+          "text": "$31.50 per hour",
+          "is_correct": false
+        }
+      ],
+      "explanation": "3b + 10(7.75) = 109, so 3b + 77.5 = 109 and 3b = 31.5, giving b = 10.50. Check: 8(10.5) + 12(7.75) = 84 + 93 = 177.",
+      "source_cite": "(study guide, p.21 / Q58)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q58"
+      ]
+    },
+    {
+      "id": "a2-59a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Given 4x + y − 3z = 45 and 6x − 4y + 3z = 41, you add the two equations to eliminate z. What results? (study guide, p.21 / Q59)",
+      "options": [
+        {
+          "text": "10x − 5y = 86",
+          "is_correct": false
+        },
+        {
+          "text": "10x + 5y = 86",
+          "is_correct": false
+        },
+        {
+          "text": "2x − 3y = 4",
+          "is_correct": false
+        },
+        {
+          "text": "10x − 3y = 86",
+          "is_correct": true
+        }
+      ],
+      "explanation": "x: 4 + 6 = 10. y: 1 + (−4) = −3. z: −3z + 3z = 0. Right side: 45 + 41 = 86.",
+      "source_cite": "(study guide, p.21 / Q59)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q59"
+      ]
+    },
+    {
+      "id": "a2-59b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "In the system 4x + y − 3z = 45, 6x − 4y + 3z = 41, 2x − 7y − 11z = 85, you eliminate z again using the 2nd and 3rd equations (multiply the 2nd by 11 and the 3rd by 3, then add). What results? (study guide, p.21 / Q59)",
+      "options": [
+        {
+          "text": "72x − 65y = 706",
+          "is_correct": true
+        },
+        {
+          "text": "72x − 23y = 706",
+          "is_correct": false
+        },
+        {
+          "text": "72x − 65y = 196",
+          "is_correct": false
+        },
+        {
+          "text": "60x − 65y = 706",
+          "is_correct": false
+        }
+      ],
+      "explanation": "66x − 44y + 33z = 451 and 6x − 21y − 33z = 255. Add: 72x − 65y = 706.",
+      "source_cite": "(study guide, p.21 / Q59)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q59"
+      ]
+    },
+    {
+      "id": "a2-59c",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "For 4x + y − 3z = 45, 6x − 4y + 3z = 41, 2x − 7y − 11z = 85, you know 10x − 3y = 86 and 72x − 65y = 706. What is x? (study guide, p.21 / Q59)",
+      "options": [
+        {
+          "text": "x = −2",
+          "is_correct": false
+        },
+        {
+          "text": "x = 8",
+          "is_correct": true
+        },
+        {
+          "text": "x = −5",
+          "is_correct": false
+        },
+        {
+          "text": "x = 6",
+          "is_correct": false
+        }
+      ],
+      "explanation": "From 10x − 3y = 86: y = (10x − 86)/3. Substituting: 216x − 650x + 5590 = 2118, so −434x = −3472 and x = 8. Then y = −2.",
+      "source_cite": "(study guide, p.21 / Q59)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q59"
+      ]
+    },
+    {
+      "id": "a2-59d",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Solve the system 4x + y − 3z = 45, 6x − 4y + 3z = 41, 2x − 7y − 11z = 85. What is (x, y, z)? (study guide, p.21 / Q59)",
+      "options": [
+        {
+          "text": "(8, −5, −2)",
+          "is_correct": false
+        },
+        {
+          "text": "(−2, 8, −5)",
+          "is_correct": false
+        },
+        {
+          "text": "(8, −2, −5)",
+          "is_correct": true
+        },
+        {
+          "text": "(8, 2, 5)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "x = 8, y = (80 − 86)/3 = −2, and 4(8) − 2 − 3z = 45 gives z = −5. Check: 6(8) − 4(−2) + 3(−5) = 48 + 8 − 15 = 41 and 2(8) − 7(−2) − 11(−5) = 16 + 14 + 55 = 85.",
+      "source_cite": "(study guide, p.21 / Q59)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q59"
+      ]
+    },
+    {
+      "id": "a2-60a",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Mason bought stamps: a of the 49¢ kind, b of the 20¢ kind, c of the 3¢ kind, costing $23.55 in all. He bought 56 stamps in the 49¢ and 20¢ kinds combined, and 9 more 3¢ stamps than 20¢ stamps. In cents: 49a + 20b + 3c = 2355, a + b = 56, c = b + 9. Substituting a = 56 − b and c = b + 9 into the first equation and simplifying gives: (study guide, p.22 / Q60)",
+      "options": [
+        {
+          "text": "2744 − 26b = 2355",
+          "is_correct": false
+        },
+        {
+          "text": "2771 − 72b = 2355",
+          "is_correct": false
+        },
+        {
+          "text": "2771 − 26b = 23.55",
+          "is_correct": false
+        },
+        {
+          "text": "2771 − 26b = 2355",
+          "is_correct": true
+        }
+      ],
+      "explanation": "49(56 − b) + 20b + 3(b + 9) = 2744 − 49b + 20b + 3b + 27 = 2771 − 26b.",
+      "source_cite": "(study guide, p.22 / Q60)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q60"
+      ]
+    },
+    {
+      "id": "a2-60b",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Mason's stamps satisfy 2771 − 26b = 2355, where b is the number of 20¢ stamps. How many 20¢ stamps did he buy? (study guide, p.22 / Q60)",
+      "options": [
+        {
+          "text": "16",
+          "is_correct": true
+        },
+        {
+          "text": "26",
+          "is_correct": false
+        },
+        {
+          "text": "40",
+          "is_correct": false
+        },
+        {
+          "text": "25",
+          "is_correct": false
+        }
+      ],
+      "explanation": "−26b = −416, so b = 16.",
+      "source_cite": "(study guide, p.22 / Q60)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q60"
+      ]
+    },
+    {
+      "id": "a2-60c",
+      "type": "multiple-choice",
+      "section": "systems",
+      "topic": "Systems of Equations",
+      "prompt": "Mason bought 56 stamps in the 49¢ and 20¢ kinds combined, and 9 more 3¢ stamps than 20¢ stamps, for $23.55 total. He bought 16 of the 20¢ stamps. How many of each kind did he buy? (study guide, p.22 / Q60)",
+      "options": [
+        {
+          "text": "16 of 49¢, 40 of 20¢, 25 of 3¢",
+          "is_correct": false
+        },
+        {
+          "text": "40 of 49¢, 16 of 20¢, 25 of 3¢",
+          "is_correct": true
+        },
+        {
+          "text": "40 of 49¢, 25 of 20¢, 16 of 3¢",
+          "is_correct": false
+        },
+        {
+          "text": "41 of 49¢, 15 of 20¢, 24 of 3¢",
+          "is_correct": false
+        }
+      ],
+      "explanation": "a = 56 − 16 = 40 and c = 16 + 9 = 25. Check: 49(40) + 20(16) + 3(25) = 1960 + 320 + 75 = 2355 cents.",
+      "source_cite": "(study guide, p.22 / Q60)",
+      "cefr_level": null,
+      "tags": [
+        "worksheet-Q60"
+      ]
+    }
+  ]
+}
