@@ -8,6 +8,7 @@ Most recent changes at the top.
 - **Drill (until clear)** mode: one question at a time; correct clears; miss returns later; last few cycle; Practice results can **Drill missed only**
 - **2026 Fall Algebra 2** (109 Qs) — midterm study guide step/next-equation + finals + SVG number lines; `boys-2026-fall`
 - Runner renders **option-level `svg`** (graph-match choices), not only question-level diagrams
+- Algebra 2: add **xy coordinate-plane** graph-match cards for Q48–49 (lines) and Q53–54 (systems)
 
 ## v0.7 — 2026-12-12
 - **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet
