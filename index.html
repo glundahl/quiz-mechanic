@@ -143,6 +143,51 @@
   .score-item.wrong   .num { color: var(--accent3); }
   .score-item.pct     .num { color: var(--accent2); }
 
+  /* ── MODE TOGGLE ── */
+  .mode-bar {
+    max-width: 760px;
+    margin: 16px auto 0;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .mode-bar .mode-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .mode-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font: inherit;
+    font-size: 13px;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+  .mode-btn.active {
+    background: var(--accent2);
+    border-color: var(--accent2);
+    color: #0d1117;
+    font-weight: 600;
+  }
+  .mode-hint {
+    flex: 1 1 100%;
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+  .drill-actions {
+    max-width: 760px;
+    margin: 12px auto 0;
+    padding: 0 20px;
+    display: none;
+  }
+  .drill-actions.show { display: block; }
+  .drill-actions .btn { width: 100%; }
+
   /* ── SECTION TABS ── */
   .tabs {
     max-width: 760px;
@@ -596,13 +641,24 @@
   <div class="score-item pct">   <div class="num" id="sc-pct">—</div>    <div class="lbl">Score</div></div>
 </div>
 
+<div class="mode-bar" id="mode-bar">
+  <span class="mode-label">Mode</span>
+  <button type="button" class="mode-btn active" id="mode-practice" onclick="setQuizMode('practice')">Practice</button>
+  <button type="button" class="mode-btn" id="mode-drill" onclick="setQuizMode('drill')">Drill (until clear)</button>
+  <div class="mode-hint" id="mode-hint">Practice shows the full bank. Drill shows one at a time and only re-asks what you miss.</div>
+</div>
+
 <div class="tabs" id="tabs"></div>
 
 <div class="quiz-area" id="quiz-area">
   <div class="state-msg"><strong>Loading quiz…</strong>Fetching questions.</div>
 </div>
 
-<div class="controls">
+<div class="drill-actions" id="drill-actions">
+  <button type="button" class="btn btn-primary" id="drill-continue" onclick="drillContinue()">Next question</button>
+</div>
+
+<div class="controls" id="practice-controls">
   <button class="btn btn-primary"   onclick="showResults()">See Final Score</button>
   <button class="btn btn-secondary" onclick="resetQuiz()">Reset Quiz</button>
 </div>
@@ -617,7 +673,7 @@
       <div class="results-stat"><div class="n" id="r-skip"    style="color:var(--text-muted)">0</div><div class="l">Skipped</div></div>
     </div>
     <div class="missed-list" id="missed-list"></div>
-    <button class="btn btn-primary" style="margin-top:24px;width:100%" onclick="resetQuiz()">Retake Quiz</button>
+    <button class="btn btn-primary" style="margin-top:24px;width:100%" id="results-retake" onclick="resetQuiz()">Retake Quiz</button>
   </div>
 </div>
 
@@ -627,11 +683,17 @@
 // ── State ──────────────────────────────────────────────────────────────────
 let QUIZ       = null;   // full quiz JSON
 let questions  = [];     // active question list (filtered or all)
-let answers    = {};     // { questionId: true|false }
+let answers    = {};     // { questionId: true|false } — practice mode
 let activeSection = 'all';
+let quizMode = 'practice'; // 'practice' | 'drill'
+let drillQueue = [];      // remaining question objects
+let drillCleared = 0;
+let drillMisses = 0;
+let drillAwaitingContinue = false;
+const DRILL_SOFT_FLOOR = 5; // when ≤5 left, keep cycling that residual set
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-13b';
+const APP_BUILD = '2026-12-13c';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -935,8 +997,118 @@ async function loadQuiz(filename) {
 
   await wireQuizNav(filename);
 
+  quizMode = 'practice';
+  syncModeUi();
   buildTabs();
   filterSection('all', document.querySelector('.tab-btn'));
+}
+
+// ── Mode (Practice vs Drill) ───────────────────────────────────────────────
+function syncModeUi() {
+  const practice = quizMode === 'practice';
+  document.getElementById('mode-practice').classList.toggle('active', practice);
+  document.getElementById('mode-drill').classList.toggle('active', !practice);
+  document.getElementById('mode-hint').textContent = practice
+    ? 'Practice shows the full bank. Drill shows one at a time and only re-asks what you miss.'
+    : 'One question at a time. Correct = cleared. Miss = comes back later. Last few keep cycling until clear.';
+  document.getElementById('practice-controls').style.display = practice ? '' : 'none';
+  document.getElementById('tabs').style.opacity = practice ? '1' : '0.55';
+  document.getElementById('drill-actions').classList.remove('show');
+  drillAwaitingContinue = false;
+}
+
+function setQuizMode(mode) {
+  if (!QUIZ || mode === quizMode) return;
+  quizMode = mode;
+  answers = {};
+  QUIZ.questions.forEach(q => delete q._chosenText);
+  document.getElementById('results-screen').style.display = 'none';
+  syncModeUi();
+  if (mode === 'drill') startDrill();
+  else filterSection(activeSection, document.querySelector('.tab-btn.active') || document.querySelector('.tab-btn'));
+}
+
+function sectionPool() {
+  return activeSection === 'all'
+    ? [...QUIZ.questions]
+    : QUIZ.questions.filter(q => q.section === activeSection);
+}
+
+function startDrill() {
+  drillCleared = 0;
+  drillMisses = 0;
+  answers = {};
+  QUIZ.questions.forEach(q => delete q._chosenText);
+  drillQueue = shuffle(sectionPool());
+  document.getElementById('results-screen').style.display = 'none';
+  document.getElementById('drill-actions').classList.remove('show');
+  drillAwaitingContinue = false;
+  renderDrill();
+  updateProgress();
+}
+
+function renderDrill() {
+  const area = document.getElementById('quiz-area');
+  area.innerHTML = '';
+
+  if (!drillQueue.length) {
+    showDrillComplete();
+    return;
+  }
+
+  const left = drillQueue.length;
+  const q = drillQueue[0];
+  const floorNote = left <= DRILL_SOFT_FLOOR
+    ? ` · last ${left} cycling`
+    : '';
+  const hdr = document.createElement('div');
+  hdr.className = 'section-header';
+  hdr.innerHTML = `<div class="section-dot" style="background:var(--accent2)"></div>Drill · ${left} left · ${drillCleared} cleared${floorNote}`;
+  area.appendChild(hdr);
+  area.appendChild(buildCard(q, drillCleared + 1, { drill: true }));
+  updateProgress();
+}
+
+function showDrillComplete() {
+  document.getElementById('drill-actions').classList.remove('show');
+  const total = drillCleared;
+  document.getElementById('r-grade').textContent = 'Cleared';
+  document.getElementById('r-grade').style.color = '#3fb950';
+  document.getElementById('r-label').textContent =
+    `All ${total} questions correct in Drill${drillMisses ? ` · ${drillMisses} miss${drillMisses === 1 ? '' : 'es'} along the way` : ''}`;
+  document.getElementById('r-correct').textContent = total;
+  document.getElementById('r-wrong').textContent = drillMisses;
+  document.getElementById('r-skip').textContent = '0';
+  document.getElementById('missed-list').innerHTML =
+    '<div style="color:#3fb950;font-weight:600;margin-top:8px">Pool empty — everything cleared.</div>';
+  document.getElementById('results-retake').textContent = 'Drill again';
+  document.getElementById('results-retake').onclick = () => {
+    document.getElementById('results-screen').style.display = 'none';
+    startDrill();
+  };
+  document.getElementById('results-screen').style.display = 'block';
+  document.getElementById('results-screen').scrollIntoView({ behavior: 'smooth' });
+  updateProgress();
+}
+
+function drillContinue() {
+  if (!drillAwaitingContinue || !drillQueue.length) return;
+  const q = drillQueue.shift();
+  const wasCorrect = answers[q.id] === true;
+  delete answers[q.id];
+  delete q._chosenText;
+  if (!QUIZ.disable_option_shuffle) shuffle(q.options);
+
+  if (wasCorrect) {
+    drillCleared += 1;
+  } else {
+    // Miss → back of queue (residual ≤5 keeps cycling among themselves)
+    drillQueue.push(q);
+  }
+
+  drillAwaitingContinue = false;
+  document.getElementById('drill-actions').classList.remove('show');
+  renderDrill();
 }
 
 // ── Tabs ───────────────────────────────────────────────────────────────────
@@ -964,12 +1136,14 @@ function makeTab(label, key) {
 function filterSection(key, btn) {
   activeSection = key;
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
+  if (btn) btn.classList.add('active');
 
-  questions = key === 'all'
-    ? QUIZ.questions
-    : QUIZ.questions.filter(q => q.section === key);
+  questions = sectionPool();
 
+  if (quizMode === 'drill') {
+    startDrill();
+    return;
+  }
   renderQuestions();
 }
 
@@ -1004,7 +1178,7 @@ function renderQuestions() {
   updateProgress();
 }
 
-function buildCard(q, num) {
+function buildCard(q, num, opts = {}) {
   const card = document.createElement('div');
   card.className  = 'q-card';
   card.id         = `card-${q.id}`;
@@ -1016,7 +1190,7 @@ function buildCard(q, num) {
       <span>${esc(opt.text)}</span>
     </button>`).join('');
 
-  const alreadyAnswered = q.id in answers;
+  const alreadyAnswered = !opts.drill && (q.id in answers);
   const wasCorrect      = answers[q.id];
 
   const diagramHTML = q.svg
@@ -1035,7 +1209,7 @@ function buildCard(q, num) {
     <div class="options">${optHTML}</div>
     <div class="explanation${alreadyAnswered ? ' show' : ''}" id="exp-${q.id}">${esc(q.explanation || '')}</div>`;
 
-  // Restore answered state after re-render
+  // Restore answered state after re-render (practice only)
   if (alreadyAnswered) {
     const btns = card.querySelectorAll('.opt');
     btns.forEach(btn => {
@@ -1078,11 +1252,40 @@ function answer(qid, isCorrect, clickedBtn, chosenText) {
   const exp = document.getElementById(`exp-${qid}`);
   if (exp) exp.classList.add('show');
 
+  if (quizMode === 'drill') {
+    if (!isCorrect) drillMisses += 1;
+    drillAwaitingContinue = true;
+    const cont = document.getElementById('drill-continue');
+    cont.textContent = isCorrect
+      ? (drillQueue.length <= 1 ? 'Finish' : 'Next — cleared')
+      : 'Next — ask again later';
+    document.getElementById('drill-actions').classList.add('show');
+    cont.focus();
+  }
+
   updateProgress();
 }
 
 // ── Progress / Score ───────────────────────────────────────────────────────
 function updateProgress() {
+  if (!QUIZ) return;
+
+  if (quizMode === 'drill') {
+    const left = drillQueue.length;
+    const total = drillCleared + left;
+    const denom = Math.max(total, 1);
+    document.getElementById('prog-label').textContent =
+      left ? `${drillCleared} cleared · ${left} left` : `${drillCleared} cleared · done`;
+    document.getElementById('prog-pct').textContent =
+      `${Math.round((drillCleared / denom) * 100)}%`;
+    document.getElementById('prog-fill').style.width =
+      `${(drillCleared / denom) * 100}%`;
+    document.getElementById('sc-correct').textContent = drillCleared;
+    document.getElementById('sc-wrong').textContent = drillMisses;
+    document.getElementById('sc-pct').textContent = left ? `${left} left` : 'Done';
+    return;
+  }
+
   const total     = QUIZ.questions.length;
   const answered  = Object.keys(answers).length;
   const correct   = Object.values(answers).filter(Boolean).length;
@@ -1100,6 +1303,11 @@ function updateProgress() {
 
 // ── Results ────────────────────────────────────────────────────────────────
 function showResults() {
+  if (quizMode === 'drill') {
+    showDrillComplete();
+    return;
+  }
+
   const total    = QUIZ.questions.length;
   const answered = Object.keys(answers).length;
   const correct  = Object.values(answers).filter(Boolean).length;
@@ -1121,15 +1329,33 @@ function showResults() {
   const ml = document.getElementById('missed-list');
   if (missed.length) {
     ml.innerHTML = `<h3>Review These (${missed.length})</h3>` +
-      missed.map(q => `<div class="missed-item"><span>${esc(q.prompt)}</span><br>${esc(q.topic || '')}</div>`).join('');
+      missed.map(q => `<div class="missed-item"><span>${esc(q.prompt)}</span><br>${esc(q.topic || '')}</div>`).join('') +
+      `<button type="button" class="btn btn-primary" style="margin-top:16px;width:100%" onclick="startDrillFromMissed()">Drill missed only</button>`;
   } else {
     ml.innerHTML = answered === total
       ? '<div style="color:#3fb950;font-weight:600;margin-top:8px">Perfect score! Every question correct.</div>'
       : '';
   }
 
+  document.getElementById('results-retake').textContent = 'Retake Quiz';
+  document.getElementById('results-retake').onclick = () => resetQuiz();
   document.getElementById('results-screen').style.display = 'block';
   document.getElementById('results-screen').scrollIntoView({ behavior: 'smooth' });
+}
+
+function startDrillFromMissed() {
+  const missed = QUIZ.questions.filter(q => answers[q.id] === false);
+  if (!missed.length) return;
+  quizMode = 'drill';
+  syncModeUi();
+  drillCleared = 0;
+  drillMisses = 0;
+  answers = {};
+  QUIZ.questions.forEach(q => delete q._chosenText);
+  drillQueue = shuffle([...missed]);
+  document.getElementById('results-screen').style.display = 'none';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  renderDrill();
 }
 
 // ── Reset ──────────────────────────────────────────────────────────────────
@@ -1144,7 +1370,8 @@ function resetQuiz() {
   }
   document.getElementById('results-screen').style.display = 'none';
   window.scrollTo({ top: 0, behavior: 'smooth' });
-  filterSection(activeSection, document.querySelector('.tab-btn.active'));
+  if (quizMode === 'drill') startDrill();
+  else filterSection(activeSection, document.querySelector('.tab-btn.active'));
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────────
