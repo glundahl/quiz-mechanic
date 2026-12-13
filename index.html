@@ -179,6 +179,17 @@
     font-size: 12px;
     color: var(--text-dim);
   }
+  .drill-advance {
+    max-width: 760px;
+    margin: 10px auto 0;
+    padding: 0 20px;
+    display: none;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .drill-advance.show { display: flex; }
+  .drill-advance .mode-label { margin-right: 0; }
   .drill-actions {
     max-width: 760px;
     margin: 12px auto 0;
@@ -187,6 +198,12 @@
   }
   .drill-actions.show { display: block; }
   .drill-actions .btn { width: 100%; }
+  .drill-actions .auto-note {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--text-dim);
+    text-align: center;
+  }
 
   /* ── SECTION TABS ── */
   .tabs {
@@ -664,6 +681,15 @@
   <div class="mode-hint" id="mode-hint">Practice shows the full bank. Drill shows one at a time and only re-asks what you miss.</div>
 </div>
 
+<div class="drill-advance" id="drill-advance" aria-label="Drill advance timing">
+  <span class="mode-label">After answer</span>
+  <button type="button" class="mode-btn" data-advance="0" onclick="setDrillAdvance(0)">Wait</button>
+  <button type="button" class="mode-btn" data-advance="2000" onclick="setDrillAdvance(2000)">2s</button>
+  <button type="button" class="mode-btn" data-advance="3000" onclick="setDrillAdvance(3000)">3s</button>
+  <button type="button" class="mode-btn" data-advance="5000" onclick="setDrillAdvance(5000)">5s</button>
+  <button type="button" class="mode-btn" data-advance="7000" onclick="setDrillAdvance(7000)">7s</button>
+</div>
+
 <div class="tabs" id="tabs"></div>
 
 <div class="quiz-area" id="quiz-area">
@@ -672,6 +698,7 @@
 
 <div class="drill-actions" id="drill-actions">
   <button type="button" class="btn btn-primary" id="drill-continue" onclick="drillContinue()">Next question</button>
+  <div class="auto-note" id="drill-auto-note" hidden></div>
 </div>
 
 <div class="controls" id="practice-controls">
@@ -706,10 +733,15 @@ let drillQueue = [];      // remaining question objects
 let drillCleared = 0;
 let drillMisses = 0;
 let drillAwaitingContinue = false;
+let drillAdvanceMs = 3000; // 0 = wait for Next; else auto-advance delay (default 3s)
+let drillAdvanceTimer = null;
+let drillLastCorrect = false;
 const DRILL_SOFT_FLOOR = 5; // when ≤5 left, keep cycling that residual set
+const DRILL_ADVANCE_KEY = 'quizMechanic.drillAdvanceMs';
+const DRILL_ADVANCE_CHOICES = [0, 2000, 3000, 5000, 7000];
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-13f';
+const APP_BUILD = '2026-12-13g';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -1020,6 +1052,81 @@ async function loadQuiz(filename) {
 }
 
 // ── Mode (Practice vs Drill) ───────────────────────────────────────────────
+function loadDrillAdvancePref() {
+  try {
+    const raw = localStorage.getItem(DRILL_ADVANCE_KEY);
+    if (raw === null) return;
+    const ms = Number(raw);
+    if (DRILL_ADVANCE_CHOICES.includes(ms)) drillAdvanceMs = ms;
+  } catch (_) { /* ignore */ }
+}
+
+function clearDrillAdvanceTimer() {
+  if (drillAdvanceTimer) {
+    clearTimeout(drillAdvanceTimer);
+    drillAdvanceTimer = null;
+  }
+  const note = document.getElementById('drill-auto-note');
+  if (note) {
+    note.hidden = true;
+    note.textContent = '';
+  }
+}
+
+function syncDrillAdvanceUi() {
+  const bar = document.getElementById('drill-advance');
+  if (!bar) return;
+  bar.classList.toggle('show', quizMode === 'drill');
+  bar.querySelectorAll('[data-advance]').forEach((btn) => {
+    btn.classList.toggle('active', Number(btn.dataset.advance) === drillAdvanceMs);
+  });
+}
+
+function setDrillAdvance(ms) {
+  if (!DRILL_ADVANCE_CHOICES.includes(ms)) return;
+  drillAdvanceMs = ms;
+  try { localStorage.setItem(DRILL_ADVANCE_KEY, String(ms)); } catch (_) { /* ignore */ }
+  syncDrillAdvanceUi();
+  // If already waiting on a card, retarget the timer / labels
+  if (quizMode === 'drill' && drillAwaitingContinue) {
+    clearDrillAdvanceTimer();
+    updateDrillContinueChrome();
+    if (drillAdvanceMs > 0) scheduleDrillAdvance();
+  }
+}
+
+function updateDrillContinueChrome() {
+  const cont = document.getElementById('drill-continue');
+  const note = document.getElementById('drill-auto-note');
+  if (!cont) return;
+  if (drillAdvanceMs > 0) {
+    const secs = Math.round(drillAdvanceMs / 1000);
+    cont.textContent = 'Next now';
+    if (note) {
+      note.hidden = false;
+      note.textContent = `Auto next in ${secs}s — tap Next anytime to skip the wait.`;
+    }
+  } else {
+    cont.textContent = drillLastCorrect
+      ? (drillQueue.length <= 1 ? 'Finish' : 'Next — cleared')
+      : 'Next — ask again later';
+    if (note) { note.hidden = true; note.textContent = ''; }
+  }
+}
+
+function scheduleDrillAdvance() {
+  if (drillAdvanceMs <= 0) return;
+  if (drillAdvanceTimer) {
+    clearTimeout(drillAdvanceTimer);
+    drillAdvanceTimer = null;
+  }
+  updateDrillContinueChrome();
+  drillAdvanceTimer = setTimeout(() => {
+    drillAdvanceTimer = null;
+    drillContinue();
+  }, drillAdvanceMs);
+}
+
 function syncModeUi() {
   const practice = quizMode === 'practice';
   document.getElementById('mode-practice').classList.toggle('active', practice);
@@ -1029,8 +1136,10 @@ function syncModeUi() {
     : 'One question at a time. Correct = cleared. Miss = comes back later. Last few keep cycling until clear.';
   document.getElementById('practice-controls').style.display = practice ? '' : 'none';
   document.getElementById('tabs').style.opacity = practice ? '1' : '0.55';
+  clearDrillAdvanceTimer();
   document.getElementById('drill-actions').classList.remove('show');
   drillAwaitingContinue = false;
+  syncDrillAdvanceUi();
 }
 
 function setQuizMode(mode) {
@@ -1057,8 +1166,10 @@ function startDrill() {
   QUIZ.questions.forEach(q => delete q._chosenText);
   drillQueue = shuffle(sectionPool());
   document.getElementById('results-screen').style.display = 'none';
+  clearDrillAdvanceTimer();
   document.getElementById('drill-actions').classList.remove('show');
   drillAwaitingContinue = false;
+  syncDrillAdvanceUi();
   renderDrill();
   updateProgress();
 }
@@ -1109,6 +1220,7 @@ function showDrillComplete() {
 
 function drillContinue() {
   if (!drillAwaitingContinue || !drillQueue.length) return;
+  clearDrillAdvanceTimer();
   const q = drillQueue.shift();
   const wasCorrect = answers[q.id] === true;
   delete answers[q.id];
@@ -1279,13 +1391,12 @@ function answer(qid, isCorrect, clickedBtn, chosenText) {
 
   if (quizMode === 'drill') {
     if (!isCorrect) drillMisses += 1;
+    drillLastCorrect = !!isCorrect;
     drillAwaitingContinue = true;
-    const cont = document.getElementById('drill-continue');
-    cont.textContent = isCorrect
-      ? (drillQueue.length <= 1 ? 'Finish' : 'Next — cleared')
-      : 'Next — ask again later';
     document.getElementById('drill-actions').classList.add('show');
-    cont.focus();
+    updateDrillContinueChrome();
+    if (drillAdvanceMs > 0) scheduleDrillAdvance();
+    else document.getElementById('drill-continue').focus();
   }
 
   updateProgress();
@@ -1463,6 +1574,8 @@ function titleHTML(title) {
 // Boot last — after GROUP_META / showPicker / loadQuiz exist (avoid TDZ on first paint)
 (async function init() {
   wireUpdateBar();
+  loadDrillAdvancePref();
+  syncDrillAdvanceUi();
 
   const params   = new URLSearchParams(location.search);
   const filename = params.get('quiz');
