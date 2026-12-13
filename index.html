@@ -356,6 +356,22 @@
   .q-diagram svg {
     max-width: 100%;
   }
+  .opt-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+  }
+  .opt-svg {
+    display: block;
+    overflow-x: auto;
+  }
+  .opt-svg svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
 
   /* ── EXPLANATION ── */
   .explanation {
@@ -693,7 +709,7 @@ let drillAwaitingContinue = false;
 const DRILL_SOFT_FLOOR = 5; // when ≤5 left, keep cycling that residual set
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-13d';
+const APP_BUILD = '2026-12-13e';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -1184,11 +1200,19 @@ function buildCard(q, num, opts = {}) {
   card.id         = `card-${q.id}`;
 
   const letters = ['A','B','C','D','E'];
-  const optHTML = q.options.map((opt, i) => `
+  const optHTML = q.options.map((opt, i) => {
+    const svgBlock = opt.svg
+      ? `<div class="opt-svg">${opt.svg}</div>`
+      : '';
+    return `
     <button class="opt" onclick="answer('${q.id}', ${opt.is_correct}, this, '${escAttr(opt.text)}')" id="opt-${q.id}-${i}">
       <span class="opt-letter">${letters[i]}</span>
-      <span>${esc(opt.text)}</span>
-    </button>`).join('');
+      <span class="opt-body">
+        <span class="opt-text">${esc(opt.text)}</span>
+        ${svgBlock}
+      </span>
+    </button>`;
+  }).join('');
 
   const alreadyAnswered = !opts.drill && (q.id in answers);
   const wasCorrect      = answers[q.id];
@@ -1214,7 +1238,8 @@ function buildCard(q, num, opts = {}) {
     const btns = card.querySelectorAll('.opt');
     btns.forEach(btn => {
       btn.disabled = true;
-      const isCorrectOpt = btn.querySelector('span:last-child').textContent === q._chosenText;
+      const label = btn.querySelector('.opt-text')?.textContent || '';
+      const isCorrectOpt = label === q._chosenText;
       if (isCorrectOpt && wasCorrect)  btn.classList.add('correct-pick');
       if (isCorrectOpt && !wasCorrect) btn.classList.add('wrong-pick');
     });
