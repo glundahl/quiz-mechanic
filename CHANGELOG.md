@@ -4,6 +4,7 @@ Most recent changes at the top.
 
 ## v0.7 — 2026-12-13
 - Chemistry: restated the salt/plants experiment in independent, dependent, and control stems so shuffled items stand alone
+- **Ava 2026 Fall** group + AP Biology Exam 4 Form A (50 circled-answer MCQs)
 
 ## v0.7 — 2026-12-12
 - **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet

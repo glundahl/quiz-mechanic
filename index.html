@@ -631,7 +631,7 @@ let answers    = {};     // { questionId: true|false }
 let activeSection = 'all';
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-13a';
+const APP_BUILD = '2026-12-13b';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -689,15 +689,25 @@ const GROUP_META = {
     homeTitle: 'Boys 2025 Spring',
     homeSub: 'Math exam review.',
   },
+  'ava-2026-fall': {
+    label: 'Ava 2026 Fall',
+    titleHtml: 'Ava 2026 · <span>Fall</span>',
+    sub: 'AP Biology · Fall semester exam practice.',
+    docTitle: 'Quiz Mechanic — Ava 2026 Fall',
+    accent: '#3fb950',
+    homeBadge: '2026 Fall',
+    homeTitle: 'Ava 2026 Fall',
+    homeSub: 'Exam 4 Form A and later Fall packets.',
+  },
   'ava-10th-grade': {
     label: 'Ava',
     titleHtml: 'Ava · <span>10th Grade</span>',
-    sub: 'AP Biology and other 10th-grade practice.',
+    sub: 'Earlier AP Biology chapter and notes practice.',
     docTitle: 'Quiz Mechanic — Ava 10th Grade',
-    accent: '#3fb950',
+    accent: '#56d364',
     homeBadge: 'Ava',
-    homeTitle: 'Ava · 10th Grade',
-    homeSub: 'AP Biology chapter and notes practice.',
+    homeTitle: 'Ava · earlier packets',
+    homeSub: 'Ch. 9, Exam 1 Form B, Q1 notes.',
   },
   cpfo: {
     label: 'CPFO',
@@ -729,6 +739,7 @@ const GROUP_ALIASES = {
 const HOME_GROUP_ORDER = [
   'boys-2026-fall',
   'boys-2025-spring',
+  'ava-2026-fall',
   'ava-10th-grade',
   'cpfo',
   'all',

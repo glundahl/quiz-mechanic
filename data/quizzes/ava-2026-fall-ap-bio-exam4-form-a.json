@@ -1,0 +1,1494 @@
+{
+  "id": "a2026e4",
+  "filename": "ava-2026-fall-ap-bio-exam4-form-a",
+  "title": "2026 Fall AP Biology Exam 4",
+  "subtitle": "Form A · Circled-answer practice · Genetics through membranes",
+  "subject": "AP Biology",
+  "badge": "Exam 4",
+  "accent_color": "#3fb950",
+  "disable_option_shuffle": true,
+  "sections": [
+    {
+      "key": "genetics",
+      "label": "Genetics",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "cell-cycle",
+      "label": "Cell Cycle & Division",
+      "color": "#3fb950"
+    },
+    {
+      "key": "gene-expression",
+      "label": "DNA, RNA & Protein",
+      "color": "#e3b341"
+    },
+    {
+      "key": "energy",
+      "label": "Respiration & Photosynthesis",
+      "color": "#f0883e"
+    },
+    {
+      "key": "chem-water",
+      "label": "Chemistry & Water",
+      "color": "#a371f7"
+    },
+    {
+      "key": "other",
+      "label": "Other",
+      "color": "#8b949e"
+    }
+  ],
+  "questions": [
+    {
+      "id": "c19dbb",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "In snapdragons, the allele for tall plants (T) is dominant to dwarf (t), and the allele for red flowers (R) is codominant with white (R'). The heterozygous flower color is pink (RR'). If a dwarf red snapdragon is crossed with a white snapdragon homozygous for tall, what are the probable genotypes of the F1 generation? (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "All TtRR (tall and red)",
+          "is_correct": false
+        },
+        {
+          "text": "All TtR'R' (tall and white)",
+          "is_correct": false
+        },
+        {
+          "text": "All ttRR (dwarf and red)",
+          "is_correct": false
+        },
+        {
+          "text": "All TtRR' (tall and pink)",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: D.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "3e5131",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "The eukaryotic cell cycle is regulated by what system? (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "molecular",
+          "is_correct": true
+        },
+        {
+          "text": "atomic",
+          "is_correct": false
+        },
+        {
+          "text": "subatomic",
+          "is_correct": false
+        },
+        {
+          "text": "lipids",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: A.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "73661a",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "All of the following are true EXCEPT: (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "Spindle fibers are composed largely of microtubules.",
+          "is_correct": false
+        },
+        {
+          "text": "All eukaryotic cells have centrioles.",
+          "is_correct": true
+        },
+        {
+          "text": "Centrioles consist of nine triplets of microtubules arranged in a circle.",
+          "is_correct": false
+        },
+        {
+          "text": "All eukaryotic cells have a spindle apparatus.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: B.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "4b6d21",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Crossing over occurs during (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "prophase of mitosis",
+          "is_correct": false
+        },
+        {
+          "text": "prophase I of meiosis",
+          "is_correct": true
+        },
+        {
+          "text": "prophase I and II",
+          "is_correct": false
+        },
+        {
+          "text": "prophase II of meiosis",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: B.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "2e1c2a",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "If the pH of a solution is decreased from 7 to 6, it means that the (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "concentration of OH- has increased 10 times what it was at pH 7.",
+          "is_correct": false
+        },
+        {
+          "text": "concentration of H+ has increased 10 times what it was at pH 7.",
+          "is_correct": false
+        },
+        {
+          "text": "concentration of H+ has decreased to 1/10 of what it was at pH 7.",
+          "is_correct": true
+        },
+        {
+          "text": "concentration of OH- has increased by 1/7 of what it was.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: C. FLAG: a 1-unit pH drop increases [H+] tenfold (B). Circle kept.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "3a9d76",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "If a cell has 46 chromosomes at the beginning of meiosis, then at the end of anaphase I there would be a total of (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "92 chromosomes",
+          "is_correct": true
+        },
+        {
+          "text": "46 chromosomes",
+          "is_correct": false
+        },
+        {
+          "text": "23 chromosomes",
+          "is_correct": false
+        },
+        {
+          "text": "23 chromatids",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: A.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "84c867",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "The sequence containing the stop signal for a polypeptide chain is a (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "mRNA",
+          "is_correct": false
+        },
+        {
+          "text": "rRNA",
+          "is_correct": false
+        },
+        {
+          "text": "codon",
+          "is_correct": true
+        },
+        {
+          "text": "tRNA",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: C.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "1cc6b5",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "The molecule containing the anticodon and a specific amino acid is (Exam4-A, p.1)",
+      "options": [
+        {
+          "text": "rRNA",
+          "is_correct": false
+        },
+        {
+          "text": "mRNA",
+          "is_correct": false
+        },
+        {
+          "text": "codon",
+          "is_correct": false
+        },
+        {
+          "text": "tRNA",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.1. Circled answer: D.",
+      "source_page": 1,
+      "source_cite": "(Exam4-A, p.1)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "833506",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Which of the following is NOT considered to be an emergent property of water? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "a versatile solvent",
+          "is_correct": false
+        },
+        {
+          "text": "insulation of bodies of water by floating ice",
+          "is_correct": true
+        },
+        {
+          "text": "moderation of temperature",
+          "is_correct": false
+        },
+        {
+          "text": "transpiration",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: B. FLAG: floating ice insulation is an emergent property of water; transpiration (D) is the usual NOT. Circle kept.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "5b8d42",
+      "type": "multiple-choice",
+      "section": "other",
+      "topic": "Other",
+      "prompt": "Which type of viral reproduction eventually kills the host? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "lytic cycle",
+          "is_correct": true
+        },
+        {
+          "text": "interferons",
+          "is_correct": false
+        },
+        {
+          "text": "lysogenic cycle",
+          "is_correct": false
+        },
+        {
+          "text": "prophagic",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: A.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "9d4fe5",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "Suppose that in sheep, a dominant allele (B) produces black hair and a recessive allele (b) produces white hair. If you saw a black sheep, you would be able to identify (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "the genotypes for both of its parents",
+          "is_correct": false
+        },
+        {
+          "text": "its phenotype for hair color",
+          "is_correct": true
+        },
+        {
+          "text": "the genotypes for only one of its parents",
+          "is_correct": false
+        },
+        {
+          "text": "its genotype for hair color",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: B.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "dddc80",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Once the plasmid containing the new DNA is complete, what is the next step in DNA vector cloning? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "PCR is preformed",
+          "is_correct": false
+        },
+        {
+          "text": "mixed with its own DNA",
+          "is_correct": true
+        },
+        {
+          "text": "RNA is extracted",
+          "is_correct": false
+        },
+        {
+          "text": "transfer to bacterial host",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: B. FLAG: typical next step is transfer into a host (D). Circle kept.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "bfe853",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Which list of components characterizes RNA? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "a PO2 group, deoxyribose, and uracil",
+          "is_correct": false
+        },
+        {
+          "text": "a PO3 group, ribose, and thymine",
+          "is_correct": false
+        },
+        {
+          "text": "a PO3 group, ribose, and uracil",
+          "is_correct": true
+        },
+        {
+          "text": "a PO3 group, deoxyribose, and uracil",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: C.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "e902d5",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Chromosomes begin migrating to opposite poles during (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "Telophase",
+          "is_correct": false
+        },
+        {
+          "text": "Anaphase",
+          "is_correct": true
+        },
+        {
+          "text": "Metaphase",
+          "is_correct": false
+        },
+        {
+          "text": "Prophase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: B.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "155968",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "The molecule that threads itself through the ribosome, containing the start codon, is (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "anticodon",
+          "is_correct": false
+        },
+        {
+          "text": "tRNA",
+          "is_correct": false
+        },
+        {
+          "text": "rRNA",
+          "is_correct": false
+        },
+        {
+          "text": "mRNA",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: D.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "d9fbec",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "In most vertebrates the sperm cell normally contributes which of the following to new organisms? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "A haploid complement of chromosomes.",
+          "is_correct": true
+        },
+        {
+          "text": "Many mitochondria.",
+          "is_correct": false
+        },
+        {
+          "text": "Most of the cytoplasm.",
+          "is_correct": false
+        },
+        {
+          "text": "Significant amount of RNA.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: A.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "85d213",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "From the cross CCSS × ccss, what is the probability of having an offspring that is CcSs? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "1",
+          "is_correct": true
+        },
+        {
+          "text": "1/16",
+          "is_correct": false
+        },
+        {
+          "text": "3/16",
+          "is_correct": false
+        },
+        {
+          "text": "9/16",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: A.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "bcdd94",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "What is the purpose of oxygen in aerobic respiration? (Exam4-A, p.2)",
+      "options": [
+        {
+          "text": "The oxygen molecule becomes part of the ATP molecule.",
+          "is_correct": false
+        },
+        {
+          "text": "Oxygen accepts electrons at the end of an electron transport chain.",
+          "is_correct": false
+        },
+        {
+          "text": "Oxygen is necessary to carry away the waste CO2.",
+          "is_correct": false
+        },
+        {
+          "text": "Oxygen is used in the formation of sugar molecules.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.2. Circled answer: D. FLAG: O2 is the final electron acceptor (B). Circle kept.",
+      "source_page": 2,
+      "source_cite": "(Exam4-A, p.2)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "8a87ce",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "The synthesis of protein from mRNA is in what direction? (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "5' to 5'",
+          "is_correct": false
+        },
+        {
+          "text": "5' to 3'",
+          "is_correct": true
+        },
+        {
+          "text": "3' to 3'",
+          "is_correct": false
+        },
+        {
+          "text": "3' to 5'",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: B.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "45f62a",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "Which of the following questions is most relevant to understanding the Calvin cycle? (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "How is ATP used in the formation of 3-carbon carbohydrates?",
+          "is_correct": true
+        },
+        {
+          "text": "How is NADP+ reduced to NADPH?",
+          "is_correct": false
+        },
+        {
+          "text": "How is ATP produced in chemiosmosis?",
+          "is_correct": false
+        },
+        {
+          "text": "How does chlorophyll capture light?",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: A.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "c632d5",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Cytokinesis begins during (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "Prophase",
+          "is_correct": false
+        },
+        {
+          "text": "Telophase",
+          "is_correct": true
+        },
+        {
+          "text": "Anaphase",
+          "is_correct": false
+        },
+        {
+          "text": "Metaphase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: B.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "ae3413",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "For every 1 molecule of glucose used in aerobic respiration the Krebs cycle turns twice, producing 34 ATP. If cells were placed in a pressurized chamber that reduced the oxygen in the chamber by 50%, how much ATP would be produced by the same cells (nearest tenth), if cells producing 34 ATP were the comparison? (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "18",
+          "is_correct": false
+        },
+        {
+          "text": "64",
+          "is_correct": true
+        },
+        {
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "text": "34",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: B. FLAG: 50% O2 vs 34 ATP wording is unclear; 64 is circled. Circle kept.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "d5418f",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "On a replication-fork diagram, the lagging strand is drawn 5' to 3' away from the fork, with short dashed segments labeled D. The dashed lines letter D best represent which of the following? (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "origin of replication",
+          "is_correct": false
+        },
+        {
+          "text": "template strand",
+          "is_correct": false
+        },
+        {
+          "text": "RNA strand",
+          "is_correct": false
+        },
+        {
+          "text": "Okazaki fragments",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: D.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "e2d998",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "If a cell has 46 chromosomes at the beginning of mitosis, then at anaphase there would be a total of (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "23 chromosomes",
+          "is_correct": false
+        },
+        {
+          "text": "46 chromatids",
+          "is_correct": false
+        },
+        {
+          "text": "46 chromosomes",
+          "is_correct": true
+        },
+        {
+          "text": "23 chromatids",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: C. FLAG: after sister chromatids separate, many texts count 92 chromosomes. Circle kept.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "bf31d8",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Wild-type mRNA AUG-CCU-UAC codes for protein MET-PRO-TYR. Mutant mRNA AUG-CCU-UAA codes for protein MET-PRO-STOP. This would be what type of mutation? (Exam4-A, p.3)",
+      "options": [
+        {
+          "text": "missense mutation",
+          "is_correct": false
+        },
+        {
+          "text": "nonsense mutation",
+          "is_correct": true
+        },
+        {
+          "text": "silent mutation",
+          "is_correct": false
+        },
+        {
+          "text": "deletion",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.3. Circled answer: B.",
+      "source_page": 3,
+      "source_cite": "(Exam4-A, p.3)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "f9bbdd",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "A biologist counted 2,500 cells from an embryo on a slide: Prophase 125, Metaphase 50, Anaphase 50, Telophase 25, Interphase 2,250 (total 2,500). If these cells had been dividing randomly, it could be reasonably concluded that (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "The duration of anaphase is approximately one-half that of telophase.",
+          "is_correct": false
+        },
+        {
+          "text": "Interphase is the longest stage of the cell cycle.",
+          "is_correct": true
+        },
+        {
+          "text": "Prophase is approximately three times as long as telophase.",
+          "is_correct": false
+        },
+        {
+          "text": "Metaphase is the shortest stage of the cell cycle.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: B.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "a2421d",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "From the cross CcSs × CcSs, what is the probability of having an offspring that is ccss? (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "9/16",
+          "is_correct": false
+        },
+        {
+          "text": "3/16",
+          "is_correct": false
+        },
+        {
+          "text": "1/16",
+          "is_correct": true
+        },
+        {
+          "text": "1",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: C.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "2fb5a8",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Cloning DNA involves all of the following EXCEPT (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "foreign DNA",
+          "is_correct": false
+        },
+        {
+          "text": "recombinant DNA",
+          "is_correct": false
+        },
+        {
+          "text": "restriction enzymes",
+          "is_correct": true
+        },
+        {
+          "text": "prions",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: C. FLAG: restriction enzymes are used in cloning; prions (D) is the usual EXCEPT. Circle kept.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "4bfcc0",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "In a glucose metabolism pathway diagram, Pathway A starts from glucose; arrow 2 leaves Pathway A before Pathways B and C. Arrow 2 is (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "pyruvate",
+          "is_correct": true
+        },
+        {
+          "text": "FADH2",
+          "is_correct": false
+        },
+        {
+          "text": "H2O",
+          "is_correct": false
+        },
+        {
+          "text": "O2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: A.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "cc2a7a",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Which of the following molecules would contain a polar covalent bond? (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "H2O",
+          "is_correct": true
+        },
+        {
+          "text": "C6H12O6",
+          "is_correct": false
+        },
+        {
+          "text": "CH4",
+          "is_correct": false
+        },
+        {
+          "text": "NaCl",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: A.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "cb4532",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "What is the value of the alcohol fermentation pathway? (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "It produces ATP.",
+          "is_correct": false
+        },
+        {
+          "text": "It replenishes NAD+ so that glycolysis can produce ATP.",
+          "is_correct": true
+        },
+        {
+          "text": "It replenishes CO2 for the dark reactions.",
+          "is_correct": false
+        },
+        {
+          "text": "It produces ADP for the electron transport chain.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: B.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "8ef707",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Which of the following is an example of a hydrogen bond? (Exam4-A, p.4)",
+      "options": [
+        {
+          "text": "the bond between the two hydrogen atoms",
+          "is_correct": false
+        },
+        {
+          "text": "the bond between Na and Cl in salt",
+          "is_correct": false
+        },
+        {
+          "text": "the attraction between the H of one water molecule and the O of another water molecule",
+          "is_correct": true
+        },
+        {
+          "text": "the bond between Mg and Cl in MgCl2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.4. Circled answer: C.",
+      "source_page": 4,
+      "source_cite": "(Exam4-A, p.4)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "6b018d",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "In fruit flies, dumpy wings are shorter and broader than normal wings. The allele for normal wings (D) is dominant to dumpy wings (d). Two normal-winged flies were mated and produced 300 normal-winged and 100 dumpy winged flies. The parents were probably (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "Dd and Dd",
+          "is_correct": true
+        },
+        {
+          "text": "DD and Dd",
+          "is_correct": false
+        },
+        {
+          "text": "Dd and dd",
+          "is_correct": false
+        },
+        {
+          "text": "DD and DD",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: A.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "29b830",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "From the cross CcSs × CcSs, what is the probability of having an offspring that's normal for both traits? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "3/16",
+          "is_correct": false
+        },
+        {
+          "text": "9/16",
+          "is_correct": true
+        },
+        {
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "text": "1/16",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: B.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "8e027a",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "Which of the following best describes the function of the coenzymes NAD+ and FAD in eukaryotic cellular respiration? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "They participate in hydrolysis by accepting protons from water molecules.",
+          "is_correct": false
+        },
+        {
+          "text": "They accept electrons during oxidation-reduction reactions.",
+          "is_correct": false
+        },
+        {
+          "text": "They transport electrons from the light dependent reaction to the light independent reaction.",
+          "is_correct": false
+        },
+        {
+          "text": "They serve as final electron acceptors in the electron transport chain.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: D. FLAG: they accept electrons in redox (B); O2 is the usual final acceptor. Circle kept.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "94669d",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Beadle and Tatum worked with Neurospora crassa, bread mold, to give support to which concept? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "Three nitrogen base pairs encode for one amino acid.",
+          "is_correct": true
+        },
+        {
+          "text": "Three genes encode for one enzyme.",
+          "is_correct": false
+        },
+        {
+          "text": "One nitrogen base pair encodes for one amino acid.",
+          "is_correct": false
+        },
+        {
+          "text": "One gene encodes for one enzyme.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: A. FLAG: classic result is one gene–one enzyme (D). Circle kept.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "8afa9c",
+      "type": "multiple-choice",
+      "section": "other",
+      "topic": "Other",
+      "prompt": "Which of the following depicts the most probable pathway of processing and packaging a secretory protein within a eukaryotic cell? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "Secretory vesicles → Golgi body → rough endoplasmic reticulum → cell membrane",
+          "is_correct": false
+        },
+        {
+          "text": "Rough endoplasmic reticulum → Golgi body → secretory vesicles → cell membrane",
+          "is_correct": true
+        },
+        {
+          "text": "Secretory vesicles → rough endoplasmic reticulum → Golgi body → cell membrane",
+          "is_correct": false
+        },
+        {
+          "text": "Golgi body → rough endoplasmic reticulum → secretory vesicles → cell membrane",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: B.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "1d0fe0",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "Enzyme used in the synthesis of mRNA are known as what? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "DNA polymerase",
+          "is_correct": false
+        },
+        {
+          "text": "RNA polymerase",
+          "is_correct": true
+        },
+        {
+          "text": "Restriction enzyme",
+          "is_correct": false
+        },
+        {
+          "text": "DNA ligase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: B.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "6a8449",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Polymers of carbohydrates and proteins are all synthesized from monomers by (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "dehydration reactions",
+          "is_correct": false
+        },
+        {
+          "text": "ionic bonding of monomers",
+          "is_correct": false
+        },
+        {
+          "text": "hydrolysis",
+          "is_correct": true
+        },
+        {
+          "text": "the joining of monosaccharides",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: C. FLAG: synthesis is dehydration (A); hydrolysis breaks polymers. Circle kept.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "8b46b2",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Hydrolysis is involved in which of the following? (Exam4-A, p.5)",
+      "options": [
+        {
+          "text": "the hydrophilic interactions of lipids",
+          "is_correct": false
+        },
+        {
+          "text": "hydrogen bond formation between nucleic acids",
+          "is_correct": false
+        },
+        {
+          "text": "the digestion of maltose to glucose",
+          "is_correct": true
+        },
+        {
+          "text": "peptide bond formation of protein",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.5. Circled answer: C.",
+      "source_page": 5,
+      "source_cite": "(Exam4-A, p.5)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "00da5f",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Which of the following molecules would contain a polar covalent bond? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "C6H12O6",
+          "is_correct": false
+        },
+        {
+          "text": "H2O",
+          "is_correct": true
+        },
+        {
+          "text": "CH4",
+          "is_correct": false
+        },
+        {
+          "text": "NaCl",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: B.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "f738a5",
+      "type": "multiple-choice",
+      "section": "genetics",
+      "topic": "Genetics",
+      "prompt": "Which of the following best expresses the concept of the word allele? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "Mutations",
+          "is_correct": false
+        },
+        {
+          "text": "Genes for wrinkled and yellow",
+          "is_correct": false
+        },
+        {
+          "text": "Genes for wrinkled and round",
+          "is_correct": false
+        },
+        {
+          "text": "The expression of a gene",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: D. FLAG: an allele is a variant of a gene, not its expression (phenotype). Circle kept. Stem uses “word allele” (worksheet looks like “world”).",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "3375a1",
+      "type": "multiple-choice",
+      "section": "chem-water",
+      "topic": "Chemistry & Water",
+      "prompt": "Which two functional groups are always found in amino acids? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "alcohol and aldehyde",
+          "is_correct": false
+        },
+        {
+          "text": "carbonyl and carboxyl",
+          "is_correct": false
+        },
+        {
+          "text": "amine and sulfhydryl",
+          "is_correct": false
+        },
+        {
+          "text": "carboxyl and amine",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: D.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "D"
+    },
+    {
+      "id": "82ed78",
+      "type": "multiple-choice",
+      "section": "other",
+      "topic": "Other",
+      "prompt": "Three terms associated with the travel of water from the roots up through the vascular tissues of plants are: (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "cohesion, adhesion, and transpiration",
+          "is_correct": true
+        },
+        {
+          "text": "cohesion, hybridization, and transpiration",
+          "is_correct": false
+        },
+        {
+          "text": "adhesion, cohesion, and translocation",
+          "is_correct": false
+        },
+        {
+          "text": "adhesion, cohesion, and transcription",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: A.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "51765e",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Plants lack a cleavage furrow during telophase; instead, vesicles from the Golgi body form what? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "endoplasmic vacuoles",
+          "is_correct": false
+        },
+        {
+          "text": "cell plate",
+          "is_correct": true
+        },
+        {
+          "text": "cell membrane",
+          "is_correct": false
+        },
+        {
+          "text": "centrioles",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: B.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "7f1adc",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Chromosomes replicate during (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "Interphase",
+          "is_correct": true
+        },
+        {
+          "text": "Prophase",
+          "is_correct": false
+        },
+        {
+          "text": "Telophase",
+          "is_correct": false
+        },
+        {
+          "text": "Metaphase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: A.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "A"
+    },
+    {
+      "id": "2af120",
+      "type": "multiple-choice",
+      "section": "energy",
+      "topic": "Respiration & Photosynthesis",
+      "prompt": "All of the following are true about photosynthesis EXCEPT: (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "The majority of the light reactions occur on the stroma membranes in the chloroplast.",
+          "is_correct": false
+        },
+        {
+          "text": "Light energy is stored in ATP.",
+          "is_correct": false
+        },
+        {
+          "text": "The Calvin cycle usually occurs in the dark.",
+          "is_correct": true
+        },
+        {
+          "text": "A proton gradient drives the formation of ATP from ADP + Pi.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: C.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "17311c",
+      "type": "multiple-choice",
+      "section": "gene-expression",
+      "topic": "DNA, RNA & Protein",
+      "prompt": "What enzyme allows a retrovirus such as AIDS to go from RNA to DNA? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "helicase",
+          "is_correct": false
+        },
+        {
+          "text": "transcriptase",
+          "is_correct": true
+        },
+        {
+          "text": "DNA polymerase",
+          "is_correct": false
+        },
+        {
+          "text": "polymerase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: B.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "B"
+    },
+    {
+      "id": "ae1cc9",
+      "type": "multiple-choice",
+      "section": "other",
+      "topic": "Other",
+      "prompt": "If ATP breakdown (hydrolysis) is inhibited, which of the following types of movement across cell membranes is also inhibited? (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "Movement of oxygen into a cell.",
+          "is_correct": false
+        },
+        {
+          "text": "Facilitated diffusion of a permeable substance.",
+          "is_correct": false
+        },
+        {
+          "text": "Passage of a solute against its concentration gradient.",
+          "is_correct": true
+        },
+        {
+          "text": "Movement of water through aquaporins (openings for water).",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: C.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "C"
+    },
+    {
+      "id": "5ab843",
+      "type": "multiple-choice",
+      "section": "cell-cycle",
+      "topic": "Cell Cycle & Division",
+      "prompt": "Centrioles migrate to opposite poles during (Exam4-A, p.6)",
+      "options": [
+        {
+          "text": "Anaphase",
+          "is_correct": false
+        },
+        {
+          "text": "Metaphase",
+          "is_correct": false
+        },
+        {
+          "text": "Prophase",
+          "is_correct": true
+        },
+        {
+          "text": "Telophase",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Source: AP Biology Exam 4 Form A (Ava circled), p.6. Circled answer: C.",
+      "source_page": 6,
+      "source_cite": "(Exam4-A, p.6)",
+      "circled_answer": "C"
+    }
+  ]
+}
