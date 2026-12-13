@@ -465,6 +465,23 @@
     font-size: 13px;
     color: var(--text-muted);
   }
+  .picker-back {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .picker-back:hover {
+    color: var(--accent2);
+    border-bottom-color: var(--accent2);
+  }
+  .picker-card .count {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--text-dim);
+  }
 
   @media(max-width:520px){
     .score-item { min-width: 80px; padding: 10px; }
@@ -483,6 +500,7 @@
     <div class="header-label" id="picker-label">Quiz Mechanic</div>
     <h1 id="picker-title">Choose a <span>Quiz</span></h1>
     <div class="header-sub" id="picker-sub">Select a quiz to begin.</div>
+    <a class="picker-back" id="picker-back" href="./" style="display:none">← All groups</a>
   </div>
   <div class="picker-wrap">
     <div class="picker-grid" id="picker-grid"></div>
@@ -563,33 +581,67 @@ let activeSection = 'all';
   await loadQuiz(filename);
 })();
 
+// Home page shows these groups (order = card order). Quiz cards live under ?group=.
+// `kids` is a legacy alias for `2026-boys` so old share links keep working.
 const GROUP_META = {
-  cpfo: {
-    label: 'CPFO',
-    titleHtml: 'CPFO <span>Practice</span>',
-    sub: 'Certified Public Finance Officer exam review.',
-    docTitle: 'Quiz Mechanic — CPFO',
-  },
-  kids: {
-    label: 'Kids',
-    titleHtml: 'Choose a <span>Quiz</span>',
-    sub: '2026 Fall midterms · math and more for the kids.',
-    docTitle: 'Quiz Mechanic — Kids',
+  '2026-boys': {
+    label: '2026 Boys',
+    titleHtml: '2026 Boys · <span>Midterms</span>',
+    sub: 'Tim & Theo · Fall semester exam practice.',
+    docTitle: 'Quiz Mechanic — 2026 Boys',
+    accent: '#58a6ff',
+    homeBadge: 'Boys',
+    homeTitle: '2026 Boys',
+    homeSub: 'Chemistry, World History, and math review.',
   },
   'ava-10th-grade': {
     label: 'Ava',
     titleHtml: 'Ava · <span>10th Grade</span>',
     sub: 'AP Biology and other 10th-grade practice.',
     docTitle: 'Quiz Mechanic — Ava 10th Grade',
+    accent: '#3fb950',
+    homeBadge: 'Ava',
+    homeTitle: 'Ava · 10th Grade',
+    homeSub: 'AP Biology chapter and notes practice.',
+  },
+  cpfo: {
+    label: 'CPFO',
+    titleHtml: 'CPFO <span>Practice</span>',
+    sub: 'Certified Public Finance Officer exam review.',
+    docTitle: 'Quiz Mechanic — CPFO',
+    accent: '#a371f7',
+    homeBadge: 'Deanna',
+    homeTitle: 'CPFO Practice',
+    homeSub: 'Governmental accounting, debt, and treasury.',
+  },
+  all: {
+    label: 'All',
+    titleHtml: 'All <span>Quizzes</span>',
+    sub: 'Every practice set in one list.',
+    docTitle: 'Quiz Mechanic — All',
+    accent: '#f0883e',
+    homeBadge: 'All',
+    homeTitle: 'All Quizzes',
+    homeSub: 'Browse every quiz across groups.',
+    showAll: true,
   },
 };
+
+const GROUP_ALIASES = { kids: '2026-boys' };
+const HOME_GROUP_ORDER = ['2026-boys', 'ava-10th-grade', 'cpfo', 'all'];
+
+function resolveGroup(raw) {
+  const key = (raw || '').toLowerCase();
+  return GROUP_ALIASES[key] || key;
+}
 
 async function showPicker() {
   document.getElementById('picker-screen').style.display = '';
   document.getElementById('quiz-screen').style.display   = 'none';
 
   const params = new URLSearchParams(location.search);
-  const group  = (params.get('group') || '').toLowerCase();
+  const group  = resolveGroup(params.get('group'));
+  const back   = document.getElementById('picker-back');
 
   let manifest;
   try {
@@ -603,9 +655,42 @@ async function showPicker() {
     return;
   }
 
-  let quizzes = manifest.quizzes || [];
-  if (group) {
-    quizzes = quizzes.filter(q => (q.group || '').toLowerCase() === group);
+  const allQuizzes = manifest.quizzes || [];
+  const grid = document.getElementById('picker-grid');
+  grid.innerHTML = '';
+
+  // Home: pick a group (not a flat dump of every quiz)
+  if (!group) {
+    document.getElementById('picker-label').textContent = 'Quiz Mechanic';
+    document.getElementById('picker-title').innerHTML   = 'Choose a <span>Group</span>';
+    document.getElementById('picker-sub').textContent   = 'Pick whose practice set to open.';
+    document.title = 'Quiz Mechanic';
+    back.style.display = 'none';
+
+    HOME_GROUP_ORDER.forEach(key => {
+      const meta = GROUP_META[key];
+      if (!meta) return;
+      const count = meta.showAll
+        ? allQuizzes.length
+        : allQuizzes.filter(q => resolveGroup(q.group) === key).length;
+      const card = document.createElement('button');
+      card.className = 'picker-card';
+      card.style.borderLeft = `3px solid ${meta.accent || 'var(--accent)'}`;
+      card.innerHTML = `
+        <div class="badge" style="color:${meta.accent || 'var(--accent)'}">${meta.homeBadge || meta.label}</div>
+        <h3>${meta.homeTitle || meta.label}</h3>
+        <p>${meta.homeSub || meta.sub}</p>
+        <div class="count">${count} quiz${count === 1 ? '' : 'zes'}</div>
+      `;
+      card.onclick = () => {
+        const url = new URL(location.href);
+        url.searchParams.set('group', key);
+        url.searchParams.delete('quiz');
+        location.href = url.toString();
+      };
+      grid.appendChild(card);
+    });
+    return;
   }
 
   const meta = GROUP_META[group];
@@ -620,12 +705,14 @@ async function showPicker() {
     document.getElementById('picker-sub').textContent   = 'Select a quiz to begin.';
     document.title = 'Quiz Mechanic';
   }
+  back.style.display = '';
 
-  const grid = document.getElementById('picker-grid');
-  grid.innerHTML = '';
+  const quizzes = (meta && meta.showAll)
+    ? allQuizzes
+    : allQuizzes.filter(q => resolveGroup(q.group) === group);
   if (!quizzes.length) {
     grid.innerHTML =
-      `<div class="state-msg"><strong>No quizzes in this group</strong>Try removing ?group= from the URL.</div>`;
+      `<div class="state-msg"><strong>No quizzes in this group</strong><a class="picker-back" href="./">← All groups</a></div>`;
     return;
   }
 
@@ -641,8 +728,7 @@ async function showPicker() {
     card.onclick = () => {
       const url = new URL(location.href);
       url.searchParams.set('quiz', q.filename);
-      if (group) url.searchParams.set('group', group);
-      else url.searchParams.delete('group');
+      url.searchParams.set('group', group);
       location.href = url.toString();
     };
     grid.appendChild(card);
