@@ -6,6 +6,7 @@ Most recent changes at the top.
 - **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet
 - **2026 Fall World History** (100 Qs) — Cherry 2026 study guide practice → MC (kids group)
 - Picker titles/badges use `2026 Fall` so midterm cards stand out at the top of `?group=kids`
+- Bust picker/quiz JSON fetch cache (`no-store` + timestamp) so new cards appear without fighting CDN cache
 
 ## v0.6 — 2026-09-12
 - Shuffle questions **within each section** on load and Reset (opt out via `disable_question_shuffle`)

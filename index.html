@@ -593,7 +593,8 @@ async function showPicker() {
 
   let manifest;
   try {
-    const res = await fetch('data/quizzes/manifest.json');
+    // Bust CDN/browser cache so new picker cards show up right after a Pages deploy
+    const res = await fetch(`data/quizzes/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     manifest = await res.json();
   } catch (e) {
@@ -653,7 +654,7 @@ async function loadQuiz(filename) {
   document.getElementById('quiz-screen').style.display   = '';
 
   try {
-    const res = await fetch(`data/quizzes/${filename}.json`);
+    const res = await fetch(`data/quizzes/${filename}.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     QUIZ = await res.json();
   } catch (e) {
