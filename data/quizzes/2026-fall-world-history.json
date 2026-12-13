@@ -1,0 +1,3014 @@
+{
+  "id": "f2026w",
+  "filename": "2026-fall-world-history",
+  "title": "2026 Fall World History",
+  "subtitle": "Semester 1 Exam Review · Cherry 2026 · Early Humans through Alexander",
+  "subject": "World History",
+  "badge": "2026 Fall",
+  "accent_color": "#e3b341",
+  "disable_option_shuffle": false,
+  "sections": [
+    {
+      "key": "early-humans",
+      "label": "Early Humans & Neolithic",
+      "color": "#e3b341"
+    },
+    {
+      "key": "mesopotamia",
+      "label": "Mesopotamia & Sumer",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "akkad-babylon",
+      "label": "Akkad & Babylon",
+      "color": "#f0883e"
+    },
+    {
+      "key": "egypt-rise",
+      "label": "Rise of Egypt",
+      "color": "#a371f7"
+    },
+    {
+      "key": "egypt-kush",
+      "label": "Egypt & Kush",
+      "color": "#f85149"
+    },
+    {
+      "key": "indus",
+      "label": "Indus Valley",
+      "color": "#39d353"
+    },
+    {
+      "key": "hinduism",
+      "label": "Origins of Hindu India",
+      "color": "#79c0ff"
+    },
+    {
+      "key": "buddhism",
+      "label": "Buddhism & Buddha",
+      "color": "#d2a8ff"
+    },
+    {
+      "key": "early-china",
+      "label": "Rise of China",
+      "color": "#ffa657"
+    },
+    {
+      "key": "chinese-schools",
+      "label": "Three Schools of Thought",
+      "color": "#7ee787"
+    },
+    {
+      "key": "qin",
+      "label": "Qin Unify China",
+      "color": "#ff7b72"
+    },
+    {
+      "key": "han",
+      "label": "Han Dynasty",
+      "color": "#56d4dd"
+    },
+    {
+      "key": "china-engineering",
+      "label": "Engineering an Empire: China",
+      "color": "#c9d1d9"
+    },
+    {
+      "key": "mediterranean",
+      "label": "Eastern Mediterranean",
+      "color": "#1f6feb"
+    },
+    {
+      "key": "early-greece",
+      "label": "Poets and Heroes",
+      "color": "#bf8700"
+    },
+    {
+      "key": "polis",
+      "label": "Greek City-States",
+      "color": "#8957e5"
+    },
+    {
+      "key": "greece-engineering",
+      "label": "Engineering an Empire: Greece",
+      "color": "#cf222e"
+    },
+    {
+      "key": "classical-greece",
+      "label": "Classical Greece",
+      "color": "#1a7f37"
+    },
+    {
+      "key": "greek-culture",
+      "label": "Classical Greek Culture",
+      "color": "#0550ae"
+    },
+    {
+      "key": "alexander",
+      "label": "Alexander & Hellenistic",
+      "color": "#8250df"
+    }
+  ],
+  "questions": [
+    {
+      "id": "344716",
+      "type": "multiple-choice",
+      "section": "early-humans",
+      "topic": "Early Humans & Neolithic",
+      "prompt": "Which change most directly made it possible for more people to become full-time craftworkers? (guide, p.1)",
+      "options": [
+        {
+          "text": "A food surplus",
+          "is_correct": true
+        },
+        {
+          "text": "Cave painting",
+          "is_correct": false
+        },
+        {
+          "text": "Seasonal migration",
+          "is_correct": false
+        },
+        {
+          "text": "Radiocarbon dating of fossils",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Surpluses freed some people from food-gathering so they could specialize in crafts.",
+      "source_cite": "(guide, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "43db9a",
+      "type": "multiple-choice",
+      "section": "early-humans",
+      "topic": "Early Humans & Neolithic",
+      "prompt": "Which statement about studying prehistory is accurate? (guide, p.1)",
+      "options": [
+        {
+          "text": "Prehistory is studied mainly through artifacts, fossils, and other material evidence, not written accounts.",
+          "is_correct": true
+        },
+        {
+          "text": "Prehistory is studied mainly through written accounts left by early humans.",
+          "is_correct": false
+        },
+        {
+          "text": "Prehistory begins only after the invention of cuneiform.",
+          "is_correct": false
+        },
+        {
+          "text": "Anthropologists ignore culture and study only stone tools.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Prehistory is the time before written records; archaeologists and anthropologists use material evidence.",
+      "source_cite": "(guide, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1824b6",
+      "type": "multiple-choice",
+      "section": "early-humans",
+      "topic": "Early Humans & Neolithic",
+      "prompt": "Which definition best matches Paleolithic? (guide, p.1)",
+      "options": [
+        {
+          "text": "Hunting and gathering with stone tools",
+          "is_correct": true
+        },
+        {
+          "text": "Method for dating once-living material",
+          "is_correct": false
+        },
+        {
+          "text": "Focusing on a particular kind of work",
+          "is_correct": false
+        },
+        {
+          "text": "Adapting plants or animals for human use",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Paleolithic life centered on mobile hunter-gatherers using stone tools.",
+      "source_cite": "(guide, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "52c3a3",
+      "type": "multiple-choice",
+      "section": "early-humans",
+      "topic": "Early Humans & Neolithic",
+      "prompt": "Which definition best matches domestication? (guide, p.1)",
+      "options": [
+        {
+          "text": "Adapting plants or animals for human use",
+          "is_correct": true
+        },
+        {
+          "text": "Method for dating once-living material",
+          "is_correct": false
+        },
+        {
+          "text": "Hunting and gathering with stone tools",
+          "is_correct": false
+        },
+        {
+          "text": "Focusing on a particular kind of work",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Domestication means adapting plants or animals for human use.",
+      "source_cite": "(guide, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "d342b6",
+      "type": "multiple-choice",
+      "section": "early-humans",
+      "topic": "Early Humans & Neolithic",
+      "prompt": "Which definition best matches specialization? (guide, p.1)",
+      "options": [
+        {
+          "text": "Focusing on a particular kind of work",
+          "is_correct": true
+        },
+        {
+          "text": "Method for dating once-living material",
+          "is_correct": false
+        },
+        {
+          "text": "Hunting and gathering with stone tools",
+          "is_correct": false
+        },
+        {
+          "text": "Adapting plants or animals for human use",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Specialization is focusing on a particular kind of work, enabled by food surpluses.",
+      "source_cite": "(guide, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "994f4e",
+      "type": "multiple-choice",
+      "section": "mesopotamia",
+      "topic": "Mesopotamia & Sumer",
+      "prompt": "Which invention most directly helped officials keep track of goods? (guide, p.2)",
+      "options": [
+        {
+          "text": "Cuneiform",
+          "is_correct": true
+        },
+        {
+          "text": "The wheel",
+          "is_correct": false
+        },
+        {
+          "text": "The ziggurat",
+          "is_correct": false
+        },
+        {
+          "text": "The phalanx",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Scribes used wedge-shaped cuneiform on clay to keep records of goods and literature.",
+      "source_cite": "(guide, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "145a05",
+      "type": "multiple-choice",
+      "section": "mesopotamia",
+      "topic": "Mesopotamia & Sumer",
+      "prompt": "Which statement about Sumerian farming is accurate? (guide, p.2)",
+      "options": [
+        {
+          "text": "Irrigation helped Sumerian farmers manage water for their crops.",
+          "is_correct": true
+        },
+        {
+          "text": "Sumerians relied only on unpredictable floods with no water-management works.",
+          "is_correct": false
+        },
+        {
+          "text": "Canals and dikes were used only for religious ceremonies, not farming.",
+          "is_correct": false
+        },
+        {
+          "text": "Mesopotamia had no need for irrigation because rainfall was always steady.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Canals and dikes helped bring water to fields and control floods between the Tigris and Euphrates.",
+      "source_cite": "(guide, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a660a0",
+      "type": "multiple-choice",
+      "section": "mesopotamia",
+      "topic": "Mesopotamia & Sumer",
+      "prompt": "Which definition best matches city-state? (guide, p.2)",
+      "options": [
+        {
+          "text": "An independent city and the land it governs",
+          "is_correct": true
+        },
+        {
+          "text": "Stepped temple structure",
+          "is_correct": false
+        },
+        {
+          "text": "Wedge-shaped writing on clay",
+          "is_correct": false
+        },
+        {
+          "text": "A channel built to bring water to fields",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A city-state is an independent city and the surrounding land it governs.",
+      "source_cite": "(guide, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "77e891",
+      "type": "multiple-choice",
+      "section": "mesopotamia",
+      "topic": "Mesopotamia & Sumer",
+      "prompt": "Which definition best matches ziggurat? (guide, p.2)",
+      "options": [
+        {
+          "text": "Stepped temple structure",
+          "is_correct": true
+        },
+        {
+          "text": "An independent city and the land it governs",
+          "is_correct": false
+        },
+        {
+          "text": "Wedge-shaped writing on clay",
+          "is_correct": false
+        },
+        {
+          "text": "A channel built to bring water to fields",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A ziggurat was a stepped temple structure in Sumerian cities.",
+      "source_cite": "(guide, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "7dc5a0",
+      "type": "multiple-choice",
+      "section": "mesopotamia",
+      "topic": "Mesopotamia & Sumer",
+      "prompt": "Which definition best matches cuneiform? (guide, p.2)",
+      "options": [
+        {
+          "text": "Wedge-shaped writing on clay",
+          "is_correct": true
+        },
+        {
+          "text": "Stepped temple structure",
+          "is_correct": false
+        },
+        {
+          "text": "An independent city and the land it governs",
+          "is_correct": false
+        },
+        {
+          "text": "A channel built to bring water to fields",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cuneiform is wedge-shaped writing pressed into clay.",
+      "source_cite": "(guide, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "d316ad",
+      "type": "multiple-choice",
+      "section": "akkad-babylon",
+      "topic": "Akkad & Babylon",
+      "prompt": "Which detail best shows the difference between an empire and a city-state? (guide, p.3)",
+      "options": [
+        {
+          "text": "A ruler governs several conquered peoples.",
+          "is_correct": true
+        },
+        {
+          "text": "A city has its own temple.",
+          "is_correct": false
+        },
+        {
+          "text": "A settlement depends on nearby fields.",
+          "is_correct": false
+        },
+        {
+          "text": "A society uses stone tools for hunting.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "An empire brings different peoples and territories under one ruler or government.",
+      "source_cite": "(guide, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4ef049",
+      "type": "multiple-choice",
+      "section": "akkad-babylon",
+      "topic": "Akkad & Babylon",
+      "prompt": "Which statement about Hammurabi’s Code is accurate? (guide, p.3)",
+      "options": [
+        {
+          "text": "Penalties in Hammurabi’s Code varied with social rank.",
+          "is_correct": true
+        },
+        {
+          "text": "Hammurabi’s Code assigned identical penalties regardless of social rank.",
+          "is_correct": false
+        },
+        {
+          "text": "Hammurabi’s Code applied only to property disputes, never family matters.",
+          "is_correct": false
+        },
+        {
+          "text": "Hammurabi’s Code was never written down for public reference.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Written rules gave a shared legal reference, but penalties varied by social rank—evidence of hierarchy.",
+      "source_cite": "(guide, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "27d547",
+      "type": "multiple-choice",
+      "section": "akkad-babylon",
+      "topic": "Akkad & Babylon",
+      "prompt": "Which definition best matches Sargon? (guide, p.3)",
+      "options": [
+        {
+          "text": "Ruler who united Sumerian city-states under Akkadian rule",
+          "is_correct": true
+        },
+        {
+          "text": "Babylonian ruler associated with a written law code",
+          "is_correct": false
+        },
+        {
+          "text": "The Sumerian system of writing",
+          "is_correct": false
+        },
+        {
+          "text": "Akkadian ruler who claimed divine status",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sargon of Akkad conquered Sumerian city-states and brought them under Akkadian rule.",
+      "source_cite": "(guide, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "cf0556",
+      "type": "multiple-choice",
+      "section": "akkad-babylon",
+      "topic": "Akkad & Babylon",
+      "prompt": "Which definition best matches Naram-Sin? (guide, p.3)",
+      "options": [
+        {
+          "text": "Akkadian ruler who claimed divine status",
+          "is_correct": true
+        },
+        {
+          "text": "Babylonian ruler associated with a written law code",
+          "is_correct": false
+        },
+        {
+          "text": "Ruler who united Sumerian city-states under Akkadian rule",
+          "is_correct": false
+        },
+        {
+          "text": "The Sumerian system of writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Naram-Sin continued Akkadian expansion and claimed divine status.",
+      "source_cite": "(guide, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "3f711a",
+      "type": "multiple-choice",
+      "section": "akkad-babylon",
+      "topic": "Akkad & Babylon",
+      "prompt": "Which definition best matches Hammurabi? (guide, p.3)",
+      "options": [
+        {
+          "text": "Babylonian ruler associated with a written law code",
+          "is_correct": true
+        },
+        {
+          "text": "Ruler who united Sumerian city-states under Akkadian rule",
+          "is_correct": false
+        },
+        {
+          "text": "The Sumerian system of writing",
+          "is_correct": false
+        },
+        {
+          "text": "Akkadian ruler who claimed divine status",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hammurabi expanded Babylon and is associated with a written law code.",
+      "source_cite": "(guide, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0afa3a",
+      "type": "multiple-choice",
+      "section": "egypt-rise",
+      "topic": "Rise of Egypt",
+      "prompt": "Why were pyramids and mummification closely related? (guide, p.4)",
+      "options": [
+        {
+          "text": "Both reflected beliefs about the afterlife.",
+          "is_correct": true
+        },
+        {
+          "text": "Both were developed to irrigate fields.",
+          "is_correct": false
+        },
+        {
+          "text": "Both helped organize trade along the Nile.",
+          "is_correct": false
+        },
+        {
+          "text": "Both replaced hieroglyphics as writing systems.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Pyramids were royal tombs and mummification preserved the body for the afterlife.",
+      "source_cite": "(guide, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a6a739",
+      "type": "multiple-choice",
+      "section": "egypt-rise",
+      "topic": "Rise of Egypt",
+      "prompt": "Which statement correctly places Upper and Lower Egypt? (guide, p.4)",
+      "options": [
+        {
+          "text": "Upper Egypt was upstream to the south; Lower Egypt included the northern delta.",
+          "is_correct": true
+        },
+        {
+          "text": "Lower Egypt was upstream to the south.",
+          "is_correct": false
+        },
+        {
+          "text": "Upper Egypt was the northern delta region.",
+          "is_correct": false
+        },
+        {
+          "text": "Upper and Lower Egypt both lay entirely west of the Nile.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Upper Egypt was upstream (south); Lower Egypt included the northern delta.",
+      "source_cite": "(guide, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "78b249",
+      "type": "multiple-choice",
+      "section": "egypt-rise",
+      "topic": "Rise of Egypt",
+      "prompt": "Which definition best matches pharaoh? (guide, p.4)",
+      "options": [
+        {
+          "text": "Egyptian ruler regarded as divine",
+          "is_correct": true
+        },
+        {
+          "text": "Writing material made from a plant",
+          "is_correct": false
+        },
+        {
+          "text": "Preservation of a body for the afterlife",
+          "is_correct": false
+        },
+        {
+          "text": "Egyptian system of picture signs used in writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Pharaohs were regarded as divine rulers.",
+      "source_cite": "(guide, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0bf0a4",
+      "type": "multiple-choice",
+      "section": "egypt-rise",
+      "topic": "Rise of Egypt",
+      "prompt": "Which definition best matches hieroglyphics? (guide, p.4)",
+      "options": [
+        {
+          "text": "Egyptian system of picture signs used in writing",
+          "is_correct": true
+        },
+        {
+          "text": "Egyptian ruler regarded as divine",
+          "is_correct": false
+        },
+        {
+          "text": "Writing material made from a plant",
+          "is_correct": false
+        },
+        {
+          "text": "Preservation of a body for the afterlife",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hieroglyphics are Egyptian picture signs used in writing.",
+      "source_cite": "(guide, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "f74db2",
+      "type": "multiple-choice",
+      "section": "egypt-rise",
+      "topic": "Rise of Egypt",
+      "prompt": "Which definition best matches mummification? (guide, p.4)",
+      "options": [
+        {
+          "text": "Preservation of a body for the afterlife",
+          "is_correct": true
+        },
+        {
+          "text": "Egyptian ruler regarded as divine",
+          "is_correct": false
+        },
+        {
+          "text": "Writing material made from a plant",
+          "is_correct": false
+        },
+        {
+          "text": "Egyptian system of picture signs used in writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mummification preserved the body for the afterlife.",
+      "source_cite": "(guide, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1cf1bf",
+      "type": "multiple-choice",
+      "section": "egypt-kush",
+      "topic": "Egypt & Kush",
+      "prompt": "Which site in the Engineering an Empire film best illustrates the use of engineering for defense? (guide, p.5)",
+      "options": [
+        {
+          "text": "Buhen",
+          "is_correct": true
+        },
+        {
+          "text": "Djoser’s Step Pyramid",
+          "is_correct": false
+        },
+        {
+          "text": "Nefertari’s tomb",
+          "is_correct": false
+        },
+        {
+          "text": "Hatshepsut’s temple",
+          "is_correct": false
+        }
+      ],
+      "explanation": "At Buhen, fortifications helped Egypt protect its southern interests.",
+      "source_cite": "(guide, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "d2889a",
+      "type": "multiple-choice",
+      "section": "egypt-kush",
+      "topic": "Egypt & Kush",
+      "prompt": "Which statement about Kush is accurate? (guide, p.5)",
+      "options": [
+        {
+          "text": "Kush developed south of Egypt and became a center of trade and ironworking.",
+          "is_correct": true
+        },
+        {
+          "text": "Kush developed north of Egypt’s delta and never traded with Egypt.",
+          "is_correct": false
+        },
+        {
+          "text": "Kushite rulers never ruled Egypt.",
+          "is_correct": false
+        },
+        {
+          "text": "Meroë was known only for papyrus production, not ironworking.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Kush developed in Nubia south of Egypt; later Meroë was a center of trade and ironworking.",
+      "source_cite": "(guide, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "481ed3",
+      "type": "multiple-choice",
+      "section": "egypt-kush",
+      "topic": "Egypt & Kush",
+      "prompt": "Which definition best matches Djoser? (guide, p.5)",
+      "options": [
+        {
+          "text": "Ruler whose Step Pyramid was designed by Imhotep",
+          "is_correct": true
+        },
+        {
+          "text": "Ruler who elevated worship of Aten",
+          "is_correct": false
+        },
+        {
+          "text": "Pharaoh who commissioned the temples at Abu Simbel",
+          "is_correct": false
+        },
+        {
+          "text": "New Kingdom ruler who promoted trade",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Imhotep designed Djoser’s Step Pyramid.",
+      "source_cite": "(guide, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a38586",
+      "type": "multiple-choice",
+      "section": "egypt-kush",
+      "topic": "Egypt & Kush",
+      "prompt": "Which definition best matches Hatshepsut? (guide, p.5)",
+      "options": [
+        {
+          "text": "New Kingdom ruler who promoted trade",
+          "is_correct": true
+        },
+        {
+          "text": "Ruler whose Step Pyramid was designed by Imhotep",
+          "is_correct": false
+        },
+        {
+          "text": "Ruler who elevated worship of Aten",
+          "is_correct": false
+        },
+        {
+          "text": "Pharaoh who commissioned the temples at Abu Simbel",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hatshepsut promoted trade in the New Kingdom.",
+      "source_cite": "(guide, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "aae5b1",
+      "type": "multiple-choice",
+      "section": "egypt-kush",
+      "topic": "Egypt & Kush",
+      "prompt": "Which definition best matches Ramses II? (guide, p.5)",
+      "options": [
+        {
+          "text": "Pharaoh who commissioned the temples at Abu Simbel",
+          "is_correct": true
+        },
+        {
+          "text": "Ruler whose Step Pyramid was designed by Imhotep",
+          "is_correct": false
+        },
+        {
+          "text": "Ruler who elevated worship of Aten",
+          "is_correct": false
+        },
+        {
+          "text": "New Kingdom ruler who promoted trade",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ramses II’s rock-cut temples at Abu Simbel expressed royal authority.",
+      "source_cite": "(guide, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0b7d3d",
+      "type": "multiple-choice",
+      "section": "indus",
+      "topic": "Indus Valley",
+      "prompt": "Which find most directly shows that city planners managed wastewater? (guide, p.6)",
+      "options": [
+        {
+          "text": "Covered street drains",
+          "is_correct": true
+        },
+        {
+          "text": "A carved seal",
+          "is_correct": false
+        },
+        {
+          "text": "A set of weights",
+          "is_correct": false
+        },
+        {
+          "text": "An undeciphered script tablet",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Household drainage, covered drains, and wells show coordinated urban planning.",
+      "source_cite": "(guide, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "8d04bc",
+      "type": "multiple-choice",
+      "section": "indus",
+      "topic": "Indus Valley",
+      "prompt": "Which statement about the Indus script is accurate? (guide, p.6)",
+      "options": [
+        {
+          "text": "The Indus script remains undeciphered, so it cannot identify the names of rulers.",
+          "is_correct": true
+        },
+        {
+          "text": "Historians can read the Indus script and use it to identify the names of the rulers.",
+          "is_correct": false
+        },
+        {
+          "text": "The Indus script is identical to early Sanskrit Vedas.",
+          "is_correct": false
+        },
+        {
+          "text": "The Indus script was never used on seals or trade goods.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The undeciphered script limits what we can say about government and beliefs.",
+      "source_cite": "(guide, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "cf24bb",
+      "type": "multiple-choice",
+      "section": "indus",
+      "topic": "Indus Valley",
+      "prompt": "Which definition best matches Harappa? (guide, p.6)",
+      "options": [
+        {
+          "text": "One of the major planned Indus cities",
+          "is_correct": true
+        },
+        {
+          "text": "Early Indian texts introduced in the textbook",
+          "is_correct": false
+        },
+        {
+          "text": "Evidence that merchants used common measures",
+          "is_correct": false
+        },
+        {
+          "text": "Seasonal wind pattern that affects rainfall",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Harappa was one of the major planned Indus cities, along with Mohenjo-daro.",
+      "source_cite": "(guide, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "dc6798",
+      "type": "multiple-choice",
+      "section": "indus",
+      "topic": "Indus Valley",
+      "prompt": "Which definition best matches monsoon? (guide, p.6)",
+      "options": [
+        {
+          "text": "Seasonal wind pattern that affects rainfall",
+          "is_correct": true
+        },
+        {
+          "text": "Early Indian texts introduced in the textbook",
+          "is_correct": false
+        },
+        {
+          "text": "One of the major planned Indus cities",
+          "is_correct": false
+        },
+        {
+          "text": "Evidence that merchants used common measures",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Seasonal monsoons could bring water for farming or destructive flooding.",
+      "source_cite": "(guide, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5919d1",
+      "type": "multiple-choice",
+      "section": "indus",
+      "topic": "Indus Valley",
+      "prompt": "Which definition best matches standardized weights? (guide, p.6)",
+      "options": [
+        {
+          "text": "Evidence that merchants used common measures",
+          "is_correct": true
+        },
+        {
+          "text": "Early Indian texts introduced in the textbook",
+          "is_correct": false
+        },
+        {
+          "text": "One of the major planned Indus cities",
+          "is_correct": false
+        },
+        {
+          "text": "Seasonal wind pattern that affects rainfall",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Standardized weights suggest merchants used common measures in extensive trade.",
+      "source_cite": "(guide, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a9146d",
+      "type": "multiple-choice",
+      "section": "hinduism",
+      "topic": "Origins of Hindu India",
+      "prompt": "Which term refers to liberation from the cycle of rebirth? (guide, p.7)",
+      "options": [
+        {
+          "text": "Moksha",
+          "is_correct": true
+        },
+        {
+          "text": "Karma",
+          "is_correct": false
+        },
+        {
+          "text": "Dharma",
+          "is_correct": false
+        },
+        {
+          "text": "Varna",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Moksha is liberation from the cycle of rebirth.",
+      "source_cite": "(guide, p.7)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "69327e",
+      "type": "multiple-choice",
+      "section": "hinduism",
+      "topic": "Origins of Hindu India",
+      "prompt": "Which statement about karma is accurate? (guide, p.7)",
+      "options": [
+        {
+          "text": "Karma links a person’s actions to future consequences.",
+          "is_correct": true
+        },
+        {
+          "text": "Karma means liberation from the cycle of rebirth.",
+          "is_correct": false
+        },
+        {
+          "text": "Karma refers only to a person’s caste at birth, not actions.",
+          "is_correct": false
+        },
+        {
+          "text": "Karma is the name of the Mauryan Empire’s founder.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Karma connects actions to consequences, including in future lives.",
+      "source_cite": "(guide, p.7)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "c89d93",
+      "type": "multiple-choice",
+      "section": "hinduism",
+      "topic": "Origins of Hindu India",
+      "prompt": "Which definition best matches dharma? (guide, p.7)",
+      "options": [
+        {
+          "text": "Moral and social duty",
+          "is_correct": true
+        },
+        {
+          "text": "Founder of the Mauryan Empire",
+          "is_correct": false
+        },
+        {
+          "text": "Mauryan ruler who promoted Buddhism",
+          "is_correct": false
+        },
+        {
+          "text": "Rebirth after death",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Dharma refers to moral and social duty.",
+      "source_cite": "(guide, p.7)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "cd3173",
+      "type": "multiple-choice",
+      "section": "hinduism",
+      "topic": "Origins of Hindu India",
+      "prompt": "Which definition best matches reincarnation? (guide, p.7)",
+      "options": [
+        {
+          "text": "Rebirth after death",
+          "is_correct": true
+        },
+        {
+          "text": "Founder of the Mauryan Empire",
+          "is_correct": false
+        },
+        {
+          "text": "Mauryan ruler who promoted Buddhism",
+          "is_correct": false
+        },
+        {
+          "text": "Moral and social duty",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Reincarnation is rebirth after death.",
+      "source_cite": "(guide, p.7)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "b01497",
+      "type": "multiple-choice",
+      "section": "hinduism",
+      "topic": "Origins of Hindu India",
+      "prompt": "Which definition best matches Ashoka? (guide, p.7)",
+      "options": [
+        {
+          "text": "Mauryan ruler who promoted Buddhism",
+          "is_correct": true
+        },
+        {
+          "text": "Founder of the Mauryan Empire",
+          "is_correct": false
+        },
+        {
+          "text": "Moral and social duty",
+          "is_correct": false
+        },
+        {
+          "text": "Rebirth after death",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ashoka promoted Buddhism and nonviolence.",
+      "source_cite": "(guide, p.7)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "62322a",
+      "type": "multiple-choice",
+      "section": "buddhism",
+      "topic": "Buddhism & Buddha",
+      "prompt": "Which choice best illustrates the Middle Way in Siddhartha’s life? (guide, p.8)",
+      "options": [
+        {
+          "text": "Leaving extreme self-denial behind for a balanced practice",
+          "is_correct": true
+        },
+        {
+          "text": "Returning to palace luxury to avoid hardship",
+          "is_correct": false
+        },
+        {
+          "text": "Giving up all efforts to understand suffering",
+          "is_correct": false
+        },
+        {
+          "text": "Worshipping many Olympian gods at Delphi",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After extreme self-denial, Siddhartha followed the Middle Way and awakened under the Bodhi tree.",
+      "source_cite": "(guide, p.8)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0fe79a",
+      "type": "multiple-choice",
+      "section": "buddhism",
+      "topic": "Buddhism & Buddha",
+      "prompt": "Which statement about the Four Noble Truths is accurate? (guide, p.8)",
+      "options": [
+        {
+          "text": "The Four Noble Truths identify craving as a cause of suffering.",
+          "is_correct": true
+        },
+        {
+          "text": "The Four Noble Truths teach that craving has no connection to suffering.",
+          "is_correct": false
+        },
+        {
+          "text": "The Four Noble Truths reject the Eightfold Path as unnecessary.",
+          "is_correct": false
+        },
+        {
+          "text": "The Four Noble Truths say suffering can never cease.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Life involves suffering; craving contributes to it; suffering can cease via the Eightfold Path.",
+      "source_cite": "(guide, p.8)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "fccdc4",
+      "type": "multiple-choice",
+      "section": "buddhism",
+      "topic": "Buddhism & Buddha",
+      "prompt": "Which definition best matches Sangha? (guide, p.8)",
+      "options": [
+        {
+          "text": "Buddhist community",
+          "is_correct": true
+        },
+        {
+          "text": "The tree beneath which Siddhartha awakened",
+          "is_correct": false
+        },
+        {
+          "text": "The idea that conditions and experiences change",
+          "is_correct": false
+        },
+        {
+          "text": "Practices for addressing suffering",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sangha is the Buddhist community, one of the Three Refuges.",
+      "source_cite": "(guide, p.8)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "8a5221",
+      "type": "multiple-choice",
+      "section": "buddhism",
+      "topic": "Buddhism & Buddha",
+      "prompt": "Which definition best matches the Eightfold Path? (guide, p.8)",
+      "options": [
+        {
+          "text": "Practices for addressing suffering",
+          "is_correct": true
+        },
+        {
+          "text": "Buddhist community",
+          "is_correct": false
+        },
+        {
+          "text": "The tree beneath which Siddhartha awakened",
+          "is_correct": false
+        },
+        {
+          "text": "The idea that conditions and experiences change",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Eightfold Path offers practices combining wisdom, ethical conduct, and mental discipline.",
+      "source_cite": "(guide, p.8)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "593581",
+      "type": "multiple-choice",
+      "section": "buddhism",
+      "topic": "Buddhism & Buddha",
+      "prompt": "Which definition best matches impermanence? (guide, p.8)",
+      "options": [
+        {
+          "text": "The idea that conditions and experiences change",
+          "is_correct": true
+        },
+        {
+          "text": "Buddhist community",
+          "is_correct": false
+        },
+        {
+          "text": "The tree beneath which Siddhartha awakened",
+          "is_correct": false
+        },
+        {
+          "text": "Practices for addressing suffering",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Impermanence is the idea that conditions and experiences change.",
+      "source_cite": "(guide, p.8)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "fc3a2a",
+      "type": "multiple-choice",
+      "section": "early-china",
+      "topic": "Rise of China",
+      "prompt": "Which claim would a Zhou ruler use to justify replacing the Shang? (guide, p.9)",
+      "options": [
+        {
+          "text": "A ruler can lose the Mandate of Heaven.",
+          "is_correct": true
+        },
+        {
+          "text": "Every ruler holds power forever.",
+          "is_correct": false
+        },
+        {
+          "text": "Oracle bones prevent dynasties from changing.",
+          "is_correct": false
+        },
+        {
+          "text": "Filial piety forbids any change of dynasty.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Zhou said they ruled with the Mandate of Heaven; a bad ruler could lose it.",
+      "source_cite": "(guide, p.9)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "69e139",
+      "type": "multiple-choice",
+      "section": "early-china",
+      "topic": "Rise of China",
+      "prompt": "Which statement about oracle bones is accurate? (guide, p.9)",
+      "options": [
+        {
+          "text": "Oracle bones provide evidence of Shang beliefs and early writing.",
+          "is_correct": true
+        },
+        {
+          "text": "Oracle bones were invented by the Qin to standardize currency.",
+          "is_correct": false
+        },
+        {
+          "text": "Oracle bones prove Shang rulers rejected ancestor spirits.",
+          "is_correct": false
+        },
+        {
+          "text": "Oracle bones were used only after the Han invented paper.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Shang used oracle bones to ask ancestors/spirits; inscriptions show early Chinese writing.",
+      "source_cite": "(guide, p.9)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "dbd8f6",
+      "type": "multiple-choice",
+      "section": "early-china",
+      "topic": "Rise of China",
+      "prompt": "Which definition best matches Huang He? (guide, p.9)",
+      "options": [
+        {
+          "text": "Yellow River",
+          "is_correct": true
+        },
+        {
+          "text": "Heaven’s approval of a ruler",
+          "is_correct": false
+        },
+        {
+          "text": "Respect and duty toward parents and elders",
+          "is_correct": false
+        },
+        {
+          "text": "Pattern of dynasties rising and falling",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Huang He is the Yellow River, which supported agriculture in early China.",
+      "source_cite": "(guide, p.9)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "43102e",
+      "type": "multiple-choice",
+      "section": "early-china",
+      "topic": "Rise of China",
+      "prompt": "Which definition best matches filial piety? (guide, p.9)",
+      "options": [
+        {
+          "text": "Respect and duty toward parents and elders",
+          "is_correct": true
+        },
+        {
+          "text": "Heaven’s approval of a ruler",
+          "is_correct": false
+        },
+        {
+          "text": "Yellow River",
+          "is_correct": false
+        },
+        {
+          "text": "Pattern of dynasties rising and falling",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Filial piety emphasizes respect and duty toward parents and elders.",
+      "source_cite": "(guide, p.9)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a3761b",
+      "type": "multiple-choice",
+      "section": "early-china",
+      "topic": "Rise of China",
+      "prompt": "Which definition best matches Mandate of Heaven? (guide, p.9)",
+      "options": [
+        {
+          "text": "Heaven’s approval of a ruler",
+          "is_correct": true
+        },
+        {
+          "text": "Yellow River",
+          "is_correct": false
+        },
+        {
+          "text": "Respect and duty toward parents and elders",
+          "is_correct": false
+        },
+        {
+          "text": "Pattern of dynasties rising and falling",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Mandate of Heaven is Heaven’s approval of a ruler; losing it explained dynastic change.",
+      "source_cite": "(guide, p.9)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "27f485",
+      "type": "multiple-choice",
+      "section": "chinese-schools",
+      "topic": "Three Schools of Thought",
+      "prompt": "Which approach would most strongly favor strict punishment to discourage disorder? (guide, p.10)",
+      "options": [
+        {
+          "text": "Legalism",
+          "is_correct": true
+        },
+        {
+          "text": "Daoism",
+          "is_correct": false
+        },
+        {
+          "text": "Confucianism",
+          "is_correct": false
+        },
+        {
+          "text": "Filial piety alone without laws",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Legalism uses strict laws and harsh punishments to control behavior and maintain order.",
+      "source_cite": "(guide, p.10)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ac8366",
+      "type": "multiple-choice",
+      "section": "chinese-schools",
+      "topic": "Three Schools of Thought",
+      "prompt": "Which statement about Confucianism is accurate? (guide, p.10)",
+      "options": [
+        {
+          "text": "Confucianism expects rulers to model moral behavior.",
+          "is_correct": true
+        },
+        {
+          "text": "Confucianism teaches rulers to avoid setting any moral example.",
+          "is_correct": false
+        },
+        {
+          "text": "Confucianism rejects family duties as irrelevant to public life.",
+          "is_correct": false
+        },
+        {
+          "text": "Confucianism relies only on harsh legal penalties, never relationships.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "People build harmony by fulfilling relationship duties; rulers should act morally and set an example.",
+      "source_cite": "(guide, p.10)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "c7f192",
+      "type": "multiple-choice",
+      "section": "chinese-schools",
+      "topic": "Three Schools of Thought",
+      "prompt": "Which definition best matches Confucianism? (guide, p.10)",
+      "options": [
+        {
+          "text": "Social harmony through duties and relationships",
+          "is_correct": true
+        },
+        {
+          "text": "Order through strict law and punishment",
+          "is_correct": false
+        },
+        {
+          "text": "Living in harmony with the natural order",
+          "is_correct": false
+        },
+        {
+          "text": "Period of rivalry among Chinese states",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Confucianism seeks social harmony through duties and relationships.",
+      "source_cite": "(guide, p.10)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "2f228b",
+      "type": "multiple-choice",
+      "section": "chinese-schools",
+      "topic": "Three Schools of Thought",
+      "prompt": "Which definition best matches Daoism? (guide, p.10)",
+      "options": [
+        {
+          "text": "Living in harmony with the natural order",
+          "is_correct": true
+        },
+        {
+          "text": "Order through strict law and punishment",
+          "is_correct": false
+        },
+        {
+          "text": "Social harmony through duties and relationships",
+          "is_correct": false
+        },
+        {
+          "text": "Period of rivalry among Chinese states",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Daoism emphasizes living in harmony with the natural order, or Dao.",
+      "source_cite": "(guide, p.10)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5f7cf1",
+      "type": "multiple-choice",
+      "section": "chinese-schools",
+      "topic": "Three Schools of Thought",
+      "prompt": "Which definition best matches Legalism? (guide, p.10)",
+      "options": [
+        {
+          "text": "Order through strict law and punishment",
+          "is_correct": true
+        },
+        {
+          "text": "Living in harmony with the natural order",
+          "is_correct": false
+        },
+        {
+          "text": "Social harmony through duties and relationships",
+          "is_correct": false
+        },
+        {
+          "text": "Period of rivalry among Chinese states",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Legalism seeks order through strict law and punishment.",
+      "source_cite": "(guide, p.10)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "957d75",
+      "type": "multiple-choice",
+      "section": "qin",
+      "topic": "Qin Unify China",
+      "prompt": "How did common weights and measures help unify the empire? (guide, p.11)",
+      "options": [
+        {
+          "text": "They made goods easier to measure across regions.",
+          "is_correct": true
+        },
+        {
+          "text": "They gave rival kingdoms separate currencies.",
+          "is_correct": false
+        },
+        {
+          "text": "They ended the need for local officials.",
+          "is_correct": false
+        },
+        {
+          "text": "They replaced roads as the only link between regions.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Standardization of writing, currency, weights, and measures linked regions for trade and government.",
+      "source_cite": "(guide, p.11)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "e60c6a",
+      "type": "multiple-choice",
+      "section": "qin",
+      "topic": "Qin Unify China",
+      "prompt": "Which statement about Qin government is accurate? (guide, p.11)",
+      "options": [
+        {
+          "text": "Qin Shihuangdi concentrated power in the central government and used appointed officials.",
+          "is_correct": true
+        },
+        {
+          "text": "The Qin gave regional nobles greater independence from the central government.",
+          "is_correct": false
+        },
+        {
+          "text": "The Qin abolished all roads to prevent armies from moving.",
+          "is_correct": false
+        },
+        {
+          "text": "The Qin rejected Legalist strict controls after unification.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Qin concentrated power centrally; harsh policies and forced labor helped undermine rule after the emperor’s death.",
+      "source_cite": "(guide, p.11)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "741f66",
+      "type": "multiple-choice",
+      "section": "qin",
+      "topic": "Qin Unify China",
+      "prompt": "Which definition best matches Qin Shihuangdi? (guide, p.11)",
+      "options": [
+        {
+          "text": "First emperor of a unified China",
+          "is_correct": true
+        },
+        {
+          "text": "Adoption of common systems across regions",
+          "is_correct": false
+        },
+        {
+          "text": "Philosophy emphasizing strict laws and penalties",
+          "is_correct": false
+        },
+        {
+          "text": "Clay soldiers buried near the emperor’s tomb",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Qin Shihuangdi became the first emperor of a unified China.",
+      "source_cite": "(guide, p.11)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ace273",
+      "type": "multiple-choice",
+      "section": "qin",
+      "topic": "Qin Unify China",
+      "prompt": "Which definition best matches standardization? (guide, p.11)",
+      "options": [
+        {
+          "text": "Adoption of common systems across regions",
+          "is_correct": true
+        },
+        {
+          "text": "First emperor of a unified China",
+          "is_correct": false
+        },
+        {
+          "text": "Philosophy emphasizing strict laws and penalties",
+          "is_correct": false
+        },
+        {
+          "text": "Clay soldiers buried near the emperor’s tomb",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Standardization meant adopting common writing, currency, weights, and measures.",
+      "source_cite": "(guide, p.11)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "3d64cc",
+      "type": "multiple-choice",
+      "section": "qin",
+      "topic": "Qin Unify China",
+      "prompt": "Which definition best matches the Terracotta Army? (guide, p.11)",
+      "options": [
+        {
+          "text": "Clay soldiers buried near the emperor’s tomb",
+          "is_correct": true
+        },
+        {
+          "text": "First emperor of a unified China",
+          "is_correct": false
+        },
+        {
+          "text": "Adoption of common systems across regions",
+          "is_correct": false
+        },
+        {
+          "text": "Philosophy emphasizing strict laws and penalties",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Terracotta soldiers near the emperor’s tomb show the labor and resources the state could command.",
+      "source_cite": "(guide, p.11)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "c0042c",
+      "type": "multiple-choice",
+      "section": "han",
+      "topic": "Han Dynasty",
+      "prompt": "Which development most directly linked China to distant markets? (guide, p.12)",
+      "options": [
+        {
+          "text": "Silk Road trade",
+          "is_correct": true
+        },
+        {
+          "text": "The terracotta soldiers",
+          "is_correct": false
+        },
+        {
+          "text": "The Mandate of Heaven",
+          "is_correct": false
+        },
+        {
+          "text": "Oracle-bone divination",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Under Han Wudi the empire expanded; the Silk Road connected China to distant markets.",
+      "source_cite": "(guide, p.12)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "617101",
+      "type": "multiple-choice",
+      "section": "han",
+      "topic": "Han Dynasty",
+      "prompt": "Which statement about Han government is accurate? (guide, p.12)",
+      "options": [
+        {
+          "text": "The Han drew on Confucian ideas in government.",
+          "is_correct": true
+        },
+        {
+          "text": "The Han rejected all Confucian ideas after the fall of the Qin.",
+          "is_correct": false
+        },
+        {
+          "text": "Liu Bang founded the Qin, not the Han.",
+          "is_correct": false
+        },
+        {
+          "text": "The Han abandoned central administration entirely.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Liu Bang founded the Han; they kept central administration and used Confucian ideas to train officials.",
+      "source_cite": "(guide, p.12)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "dcbf04",
+      "type": "multiple-choice",
+      "section": "han",
+      "topic": "Han Dynasty",
+      "prompt": "Which definition best matches Liu Bang? (guide, p.12)",
+      "options": [
+        {
+          "text": "Founder of the Han dynasty",
+          "is_correct": true
+        },
+        {
+          "text": "Qin ruler who first unified China",
+          "is_correct": false
+        },
+        {
+          "text": "Trade routes linking China to distant markets",
+          "is_correct": false
+        },
+        {
+          "text": "Emperor associated with Han expansion",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Liu Bang founded the Han after the fall of the Qin.",
+      "source_cite": "(guide, p.12)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ec8656",
+      "type": "multiple-choice",
+      "section": "han",
+      "topic": "Han Dynasty",
+      "prompt": "Which definition best matches Han Wudi? (guide, p.12)",
+      "options": [
+        {
+          "text": "Emperor associated with Han expansion",
+          "is_correct": true
+        },
+        {
+          "text": "Qin ruler who first unified China",
+          "is_correct": false
+        },
+        {
+          "text": "Trade routes linking China to distant markets",
+          "is_correct": false
+        },
+        {
+          "text": "Founder of the Han dynasty",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Under Han Wudi, the empire expanded.",
+      "source_cite": "(guide, p.12)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "9ac65f",
+      "type": "multiple-choice",
+      "section": "han",
+      "topic": "Han Dynasty",
+      "prompt": "Which definition best matches the Silk Road? (guide, p.12)",
+      "options": [
+        {
+          "text": "Trade routes linking China to distant markets",
+          "is_correct": true
+        },
+        {
+          "text": "Qin ruler who first unified China",
+          "is_correct": false
+        },
+        {
+          "text": "Emperor associated with Han expansion",
+          "is_correct": false
+        },
+        {
+          "text": "Founder of the Han dynasty",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Silk Road linked China to distant markets and carried goods such as silk.",
+      "source_cite": "(guide, p.12)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "cd3da0",
+      "type": "multiple-choice",
+      "section": "china-engineering",
+      "topic": "Engineering an Empire: China",
+      "prompt": "Which project most directly made it easier to move grain between northern and southern China? (guide, p.13)",
+      "options": [
+        {
+          "text": "Grand Canal",
+          "is_correct": true
+        },
+        {
+          "text": "Terracotta Army",
+          "is_correct": false
+        },
+        {
+          "text": "Great Wall",
+          "is_correct": false
+        },
+        {
+          "text": "Ming treasure fleets alone",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Sui Grand Canal connected north and south and moved grain and other supplies.",
+      "source_cite": "(guide, p.13)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "fddd6e",
+      "type": "multiple-choice",
+      "section": "china-engineering",
+      "topic": "Engineering an Empire: China",
+      "prompt": "Which statement about Great Wall construction is accurate? (guide, p.13)",
+      "options": [
+        {
+          "text": "Great Wall construction happened in phases across dynasties, not all under a single dynasty.",
+          "is_correct": true
+        },
+        {
+          "text": "The film attributes all phases of Great Wall construction to a single dynasty.",
+          "is_correct": false
+        },
+        {
+          "text": "Only the Shang dynasty built brick-and-stone wall fortifications.",
+          "is_correct": false
+        },
+        {
+          "text": "The Qin never linked or extended earlier northern walls.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Qin linked earlier defenses; much familiar brick-and-stone wall dates to the Ming.",
+      "source_cite": "(guide, p.13)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "e62891",
+      "type": "multiple-choice",
+      "section": "china-engineering",
+      "topic": "Engineering an Empire: China",
+      "prompt": "Which definition best matches the Sui? (guide, p.13)",
+      "options": [
+        {
+          "text": "Dynasty associated with building the Grand Canal",
+          "is_correct": true
+        },
+        {
+          "text": "Leader of Ming treasure voyages",
+          "is_correct": false
+        },
+        {
+          "text": "Fortifications strengthened on the northern frontier",
+          "is_correct": false
+        },
+        {
+          "text": "Burial figures illustrating Qin craft and organization",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Sui are associated with building the Grand Canal.",
+      "source_cite": "(guide, p.13)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a549c9",
+      "type": "multiple-choice",
+      "section": "china-engineering",
+      "topic": "Engineering an Empire: China",
+      "prompt": "Which definition best matches Zheng He? (guide, p.13)",
+      "options": [
+        {
+          "text": "Leader of Ming treasure voyages",
+          "is_correct": true
+        },
+        {
+          "text": "Dynasty associated with building the Grand Canal",
+          "is_correct": false
+        },
+        {
+          "text": "Fortifications strengthened on the northern frontier",
+          "is_correct": false
+        },
+        {
+          "text": "Burial figures illustrating Qin craft and organization",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Zheng He led Ming treasure fleets that displayed power and expanded overseas contacts.",
+      "source_cite": "(guide, p.13)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "500b3a",
+      "type": "multiple-choice",
+      "section": "china-engineering",
+      "topic": "Engineering an Empire: China",
+      "prompt": "Which definition best matches the Terracotta Army? (guide, p.13)",
+      "options": [
+        {
+          "text": "Burial figures illustrating Qin craft and organization",
+          "is_correct": true
+        },
+        {
+          "text": "Dynasty associated with building the Grand Canal",
+          "is_correct": false
+        },
+        {
+          "text": "Leader of Ming treasure voyages",
+          "is_correct": false
+        },
+        {
+          "text": "Fortifications strengthened on the northern frontier",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Terracotta Army shows skill and organization behind the Qin emperor’s burial complex.",
+      "source_cite": "(guide, p.13)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1416cf",
+      "type": "multiple-choice",
+      "section": "mediterranean",
+      "topic": "Eastern Mediterranean",
+      "prompt": "Which example best shows how trade helped spread a cultural practice? (guide, p.14)",
+      "options": [
+        {
+          "text": "The spread of the Phoenician alphabet",
+          "is_correct": true
+        },
+        {
+          "text": "The division of Israel and Judah",
+          "is_correct": false
+        },
+        {
+          "text": "The building of a palace at Knossos",
+          "is_correct": false
+        },
+        {
+          "text": "Hittite use of iron weapons alone",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Phoenician sailors spread an alphabet of sound signs that influenced later systems, including Greek.",
+      "source_cite": "(guide, p.14)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "efda17",
+      "type": "multiple-choice",
+      "section": "mediterranean",
+      "topic": "Eastern Mediterranean",
+      "prompt": "Which statement about Judaism is accurate? (guide, p.14)",
+      "options": [
+        {
+          "text": "Judaism emphasized belief in one God, a covenant, moral law, and the teachings of prophets.",
+          "is_correct": true
+        },
+        {
+          "text": "Judaism emphasized belief in many gods.",
+          "is_correct": false
+        },
+        {
+          "text": "Judaism rejected any idea of a covenant or moral law.",
+          "is_correct": false
+        },
+        {
+          "text": "Judaism developed only after the fall of Minoan Crete’s palace.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Judaism emphasized monotheism, covenant, moral law, and prophets.",
+      "source_cite": "(guide, p.14)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "111c53",
+      "type": "multiple-choice",
+      "section": "mediterranean",
+      "topic": "Eastern Mediterranean",
+      "prompt": "Which definition best matches the Hittites? (guide, p.14)",
+      "options": [
+        {
+          "text": "Empire centered in Anatolia",
+          "is_correct": true
+        },
+        {
+          "text": "Sacred agreement central to Israelite belief",
+          "is_correct": false
+        },
+        {
+          "text": "Palace site on Crete",
+          "is_correct": false
+        },
+        {
+          "text": "Seafaring people whose alphabet influenced Greek writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Hittites built an empire centered in Anatolia; iron use aided military advantage.",
+      "source_cite": "(guide, p.14)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "32ea66",
+      "type": "multiple-choice",
+      "section": "mediterranean",
+      "topic": "Eastern Mediterranean",
+      "prompt": "Which definition best matches covenant? (guide, p.14)",
+      "options": [
+        {
+          "text": "Sacred agreement central to Israelite belief",
+          "is_correct": true
+        },
+        {
+          "text": "Empire centered in Anatolia",
+          "is_correct": false
+        },
+        {
+          "text": "Palace site on Crete",
+          "is_correct": false
+        },
+        {
+          "text": "Seafaring people whose alphabet influenced Greek writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A covenant is a sacred agreement central to Israelite belief.",
+      "source_cite": "(guide, p.14)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4a4300",
+      "type": "multiple-choice",
+      "section": "mediterranean",
+      "topic": "Eastern Mediterranean",
+      "prompt": "Which definition best matches Knossos? (guide, p.14)",
+      "options": [
+        {
+          "text": "Palace site on Crete",
+          "is_correct": true
+        },
+        {
+          "text": "Sacred agreement central to Israelite belief",
+          "is_correct": false
+        },
+        {
+          "text": "Empire centered in Anatolia",
+          "is_correct": false
+        },
+        {
+          "text": "Seafaring people whose alphabet influenced Greek writing",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The palace at Knossos on Crete gives evidence of Minoan life and Mediterranean connections.",
+      "source_cite": "(guide, p.14)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a56302",
+      "type": "multiple-choice",
+      "section": "early-greece",
+      "topic": "Poets and Heroes",
+      "prompt": "How did the Greek landscape encourage the growth of separate communities? (guide, p.15)",
+      "options": [
+        {
+          "text": "Mountains made travel between settlements difficult.",
+          "is_correct": true
+        },
+        {
+          "text": "Wide plains linked most settlements.",
+          "is_correct": false
+        },
+        {
+          "text": "The seas prevented trade.",
+          "is_correct": false
+        },
+        {
+          "text": "The Isthmus of Corinth blocked all contact with the Peloponnese.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mountains divided communities; seas encouraged travel and trade.",
+      "source_cite": "(guide, p.15)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "65fdb7",
+      "type": "multiple-choice",
+      "section": "early-greece",
+      "topic": "Poets and Heroes",
+      "prompt": "Which statement about Homer’s Odyssey is accurate? (guide, p.15)",
+      "options": [
+        {
+          "text": "The Odyssey follows Odysseus’s journey home.",
+          "is_correct": true
+        },
+        {
+          "text": "The Odyssey is only about events during the Trojan War itself.",
+          "is_correct": false
+        },
+        {
+          "text": "The Odyssey rejects the ideal of arete.",
+          "is_correct": false
+        },
+        {
+          "text": "The Odyssey was written before the Mycenaean civilization existed.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Iliad covers Trojan War events; the Odyssey follows Odysseus’s journey home.",
+      "source_cite": "(guide, p.15)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "80cd29",
+      "type": "multiple-choice",
+      "section": "early-greece",
+      "topic": "Poets and Heroes",
+      "prompt": "Which definition best matches epic poem? (guide, p.15)",
+      "options": [
+        {
+          "text": "Long poem about the deeds of heroes",
+          "is_correct": true
+        },
+        {
+          "text": "Narrow land connection to the Peloponnese",
+          "is_correct": false
+        },
+        {
+          "text": "Fortified center of early Greek civilization",
+          "is_correct": false
+        },
+        {
+          "text": "Excellence shown through struggle or competition",
+          "is_correct": false
+        }
+      ],
+      "explanation": "An epic poem is a long poem about the deeds of heroes.",
+      "source_cite": "(guide, p.15)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "79af7e",
+      "type": "multiple-choice",
+      "section": "early-greece",
+      "topic": "Poets and Heroes",
+      "prompt": "Which definition best matches arete? (guide, p.15)",
+      "options": [
+        {
+          "text": "Excellence shown through struggle or competition",
+          "is_correct": true
+        },
+        {
+          "text": "Narrow land connection to the Peloponnese",
+          "is_correct": false
+        },
+        {
+          "text": "Fortified center of early Greek civilization",
+          "is_correct": false
+        },
+        {
+          "text": "Long poem about the deeds of heroes",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Arete is excellence demonstrated through struggle.",
+      "source_cite": "(guide, p.15)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ecf213",
+      "type": "multiple-choice",
+      "section": "early-greece",
+      "topic": "Poets and Heroes",
+      "prompt": "Which definition best matches the Isthmus of Corinth? (guide, p.15)",
+      "options": [
+        {
+          "text": "Narrow land connection to the Peloponnese",
+          "is_correct": true
+        },
+        {
+          "text": "Fortified center of early Greek civilization",
+          "is_correct": false
+        },
+        {
+          "text": "Excellence shown through struggle or competition",
+          "is_correct": false
+        },
+        {
+          "text": "Long poem about the deeds of heroes",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Isthmus of Corinth linked the Peloponnese to the rest of mainland Greece.",
+      "source_cite": "(guide, p.15)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "cb0742",
+      "type": "multiple-choice",
+      "section": "polis",
+      "topic": "Greek City-States",
+      "prompt": "Which development helped weaken the old aristocracy’s control in some city-states? (guide, p.16)",
+      "options": [
+        {
+          "text": "Trade gave wealth to groups outside the aristocracy.",
+          "is_correct": true
+        },
+        {
+          "text": "The disappearance of trade",
+          "is_correct": false
+        },
+        {
+          "text": "The end of all military service",
+          "is_correct": false
+        },
+        {
+          "text": "The abolition of the agora in every city",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Trade created wealthy groups outside the old aristocracy; some supported tyrants who seized power.",
+      "source_cite": "(guide, p.16)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "b3a301",
+      "type": "multiple-choice",
+      "section": "polis",
+      "topic": "Greek City-States",
+      "prompt": "Which statement about Sparta is accurate? (guide, p.16)",
+      "options": [
+        {
+          "text": "Helots provided much of the labor that supported Sparta.",
+          "is_correct": true
+        },
+        {
+          "text": "Sparta rejected military training and discipline.",
+          "is_correct": false
+        },
+        {
+          "text": "Helots held most of Sparta’s political power.",
+          "is_correct": false
+        },
+        {
+          "text": "Sparta’s economy never depended on dependent laborers.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Spartans relied on helot labor and built a society centered on military training.",
+      "source_cite": "(guide, p.16)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "324166",
+      "type": "multiple-choice",
+      "section": "polis",
+      "topic": "Greek City-States",
+      "prompt": "Which definition best matches polis? (guide, p.16)",
+      "options": [
+        {
+          "text": "A Greek city and its surrounding territory",
+          "is_correct": true
+        },
+        {
+          "text": "Athenian reformer who reorganized political participation",
+          "is_correct": false
+        },
+        {
+          "text": "A heavily armed Greek foot soldier",
+          "is_correct": false
+        },
+        {
+          "text": "Public meeting and market space",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A polis included a city and its surrounding territory.",
+      "source_cite": "(guide, p.16)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a77a7c",
+      "type": "multiple-choice",
+      "section": "polis",
+      "topic": "Greek City-States",
+      "prompt": "Which definition best matches hoplite? (guide, p.16)",
+      "options": [
+        {
+          "text": "A heavily armed Greek foot soldier",
+          "is_correct": true
+        },
+        {
+          "text": "Athenian reformer who reorganized political participation",
+          "is_correct": false
+        },
+        {
+          "text": "A Greek city and its surrounding territory",
+          "is_correct": false
+        },
+        {
+          "text": "Public meeting and market space",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hoplites were heavily armed foot soldiers who fought in a phalanx.",
+      "source_cite": "(guide, p.16)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "359484",
+      "type": "multiple-choice",
+      "section": "polis",
+      "topic": "Greek City-States",
+      "prompt": "Which definition best matches Cleisthenes? (guide, p.16)",
+      "options": [
+        {
+          "text": "Athenian reformer who reorganized political participation",
+          "is_correct": true
+        },
+        {
+          "text": "A Greek city and its surrounding territory",
+          "is_correct": false
+        },
+        {
+          "text": "A heavily armed Greek foot soldier",
+          "is_correct": false
+        },
+        {
+          "text": "Public meeting and market space",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cleisthenes reorganized political participation, helping lay foundations for democracy.",
+      "source_cite": "(guide, p.16)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "8f5689",
+      "type": "multiple-choice",
+      "section": "greece-engineering",
+      "topic": "Engineering an Empire: Greece",
+      "prompt": "Which example depended most directly on aligning two crews digging toward each other? (guide, p.17)",
+      "options": [
+        {
+          "text": "The Eupalinos Tunnel",
+          "is_correct": true
+        },
+        {
+          "text": "The Parthenon",
+          "is_correct": false
+        },
+        {
+          "text": "The trireme fleet",
+          "is_correct": false
+        },
+        {
+          "text": "A Mycenaean tholos tomb",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Workers dug from opposite sides of a mountain on Samos; surveying got the crews to meet.",
+      "source_cite": "(guide, p.17)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a71311",
+      "type": "multiple-choice",
+      "section": "greece-engineering",
+      "topic": "Engineering an Empire: Greece",
+      "prompt": "Which statement about the Battle of Salamis is accurate? (guide, p.17)",
+      "options": [
+        {
+          "text": "Narrow waters at Salamis limited the Persian fleet’s ability to use its size advantage.",
+          "is_correct": true
+        },
+        {
+          "text": "The narrow waters at Salamis helped the Persians use the full advantage of their larger fleet.",
+          "is_correct": false
+        },
+        {
+          "text": "Salamis was decided only by land forces at Thermopylae.",
+          "is_correct": false
+        },
+        {
+          "text": "Themistocles opposed building an Athenian trireme fleet.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Greeks drew the larger Persian fleet into narrow waters where Persian ships had less room to maneuver.",
+      "source_cite": "(guide, p.17)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "871fa3",
+      "type": "multiple-choice",
+      "section": "greece-engineering",
+      "topic": "Engineering an Empire: Greece",
+      "prompt": "Which definition best matches trireme? (guide, p.17)",
+      "options": [
+        {
+          "text": "Warship used by the Greeks at Salamis",
+          "is_correct": true
+        },
+        {
+          "text": "Round chamber tomb built with courses of stone",
+          "is_correct": false
+        },
+        {
+          "text": "Project built to supply water to Samos",
+          "is_correct": false
+        },
+        {
+          "text": "Temple honoring Athena on the Acropolis",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Themistocles promoted an Athenian fleet of triremes used at Salamis.",
+      "source_cite": "(guide, p.17)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ee2c49",
+      "type": "multiple-choice",
+      "section": "greece-engineering",
+      "topic": "Engineering an Empire: Greece",
+      "prompt": "Which definition best matches tholos? (guide, p.17)",
+      "options": [
+        {
+          "text": "Round chamber tomb built with courses of stone",
+          "is_correct": true
+        },
+        {
+          "text": "Warship used by the Greeks at Salamis",
+          "is_correct": false
+        },
+        {
+          "text": "Project built to supply water to Samos",
+          "is_correct": false
+        },
+        {
+          "text": "Temple honoring Athena on the Acropolis",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tholos tombs used successive inward courses of stone (corbelled vault).",
+      "source_cite": "(guide, p.17)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "3202a5",
+      "type": "multiple-choice",
+      "section": "greece-engineering",
+      "topic": "Engineering an Empire: Greece",
+      "prompt": "Which definition best matches the Eupalinos Tunnel? (guide, p.17)",
+      "options": [
+        {
+          "text": "Project built to supply water to Samos",
+          "is_correct": true
+        },
+        {
+          "text": "Warship used by the Greeks at Salamis",
+          "is_correct": false
+        },
+        {
+          "text": "Round chamber tomb built with courses of stone",
+          "is_correct": false
+        },
+        {
+          "text": "Temple honoring Athena on the Acropolis",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Eupalinos Tunnel brought water to Samos by meeting two digging crews.",
+      "source_cite": "(guide, p.17)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5225d7",
+      "type": "multiple-choice",
+      "section": "classical-greece",
+      "topic": "Classical Greece",
+      "prompt": "Why did the Delian League become a source of tension? (guide, p.18)",
+      "options": [
+        {
+          "text": "Athens increasingly used the alliance to extend its own power.",
+          "is_correct": true
+        },
+        {
+          "text": "Persia led the alliance from the beginning.",
+          "is_correct": false
+        },
+        {
+          "text": "Sparta required Athens to give up its navy.",
+          "is_correct": false
+        },
+        {
+          "text": "The league never fought Persia at all.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Athens led the anti-Persia alliance and used its control and resources to build an empire.",
+      "source_cite": "(guide, p.18)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "41a695",
+      "type": "multiple-choice",
+      "section": "classical-greece",
+      "topic": "Classical Greece",
+      "prompt": "Which statement about Athenian democracy is accurate? (guide, p.18)",
+      "options": [
+        {
+          "text": "Only male citizens could vote in the assembly; women, enslaved people, and resident foreigners lacked political rights.",
+          "is_correct": true
+        },
+        {
+          "text": "Every adult who lived in Athens could vote in the assembly.",
+          "is_correct": false
+        },
+        {
+          "text": "Pay for public service was never used to include poorer citizens.",
+          "is_correct": false
+        },
+        {
+          "text": "Pericles banned male citizens from the assembly.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Male citizens took part directly; women, enslaved people, and resident foreigners lacked political rights.",
+      "source_cite": "(guide, p.18)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "2c957b",
+      "type": "multiple-choice",
+      "section": "classical-greece",
+      "topic": "Classical Greece",
+      "prompt": "Which definition best matches Marathon? (guide, p.18)",
+      "options": [
+        {
+          "text": "Athenian victory during the first Persian invasion",
+          "is_correct": true
+        },
+        {
+          "text": "Naval victory in narrow waters during Xerxes’s invasion",
+          "is_correct": false
+        },
+        {
+          "text": "Conflict in which Sparta and its allies defeated Athens",
+          "is_correct": false
+        },
+        {
+          "text": "Alliance led by Athens against Persia",
+          "is_correct": false
+        }
+      ],
+      "explanation": "At Marathon, Athenians defeated an invading Persian force.",
+      "source_cite": "(guide, p.18)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "520018",
+      "type": "multiple-choice",
+      "section": "classical-greece",
+      "topic": "Classical Greece",
+      "prompt": "Which definition best matches the Delian League? (guide, p.18)",
+      "options": [
+        {
+          "text": "Alliance led by Athens against Persia",
+          "is_correct": true
+        },
+        {
+          "text": "Naval victory in narrow waters during Xerxes’s invasion",
+          "is_correct": false
+        },
+        {
+          "text": "Athenian victory during the first Persian invasion",
+          "is_correct": false
+        },
+        {
+          "text": "Conflict in which Sparta and its allies defeated Athens",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Delian League was an Athens-led alliance against Persia.",
+      "source_cite": "(guide, p.18)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "993179",
+      "type": "multiple-choice",
+      "section": "classical-greece",
+      "topic": "Classical Greece",
+      "prompt": "Which definition best matches the Peloponnesian War? (guide, p.18)",
+      "options": [
+        {
+          "text": "Conflict in which Sparta and its allies defeated Athens",
+          "is_correct": true
+        },
+        {
+          "text": "Naval victory in narrow waters during Xerxes’s invasion",
+          "is_correct": false
+        },
+        {
+          "text": "Athenian victory during the first Persian invasion",
+          "is_correct": false
+        },
+        {
+          "text": "Alliance led by Athens against Persia",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Athens and Sparta fought; Sparta eventually won, weakening the Greek city-states.",
+      "source_cite": "(guide, p.18)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "2d3aaf",
+      "type": "multiple-choice",
+      "section": "greek-culture",
+      "topic": "Classical Greek Culture",
+      "prompt": "Which example best illustrates Greek comedy’s civic role? (guide, p.19)",
+      "options": [
+        {
+          "text": "Using satire to criticize political behavior",
+          "is_correct": true
+        },
+        {
+          "text": "Consulting an oracle before a decision",
+          "is_correct": false
+        },
+        {
+          "text": "Designing a temple with balanced proportions",
+          "is_correct": false
+        },
+        {
+          "text": "Building a phalanx of hoplites",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Comedies used humor and satire to criticize public life, as in Aristophanes.",
+      "source_cite": "(guide, p.19)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "915c04",
+      "type": "multiple-choice",
+      "section": "greek-culture",
+      "topic": "Classical Greek Culture",
+      "prompt": "Which statement about Greek drama is accurate? (guide, p.19)",
+      "options": [
+        {
+          "text": "Greek drama developed in connection with religious festivals.",
+          "is_correct": true
+        },
+        {
+          "text": "Greek drama developed with no connection to religion.",
+          "is_correct": false
+        },
+        {
+          "text": "Tragedies never explored human limits or suffering.",
+          "is_correct": false
+        },
+        {
+          "text": "Comedy was banned from festivals honoring the gods.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Greek theater grew out of religious festivals; tragedies and comedies explored society and human limits.",
+      "source_cite": "(guide, p.19)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0993f9",
+      "type": "multiple-choice",
+      "section": "greek-culture",
+      "topic": "Classical Greek Culture",
+      "prompt": "Which definition best matches oracle? (guide, p.19)",
+      "options": [
+        {
+          "text": "Source of divine guidance",
+          "is_correct": true
+        },
+        {
+          "text": "Playwright known for comedy and satire",
+          "is_correct": false
+        },
+        {
+          "text": "Ideal of balanced relationships among parts of a design",
+          "is_correct": false
+        },
+        {
+          "text": "Drama exploring suffering and serious human choices",
+          "is_correct": false
+        }
+      ],
+      "explanation": "An oracle, such as at Delphi, was consulted for divine guidance.",
+      "source_cite": "(guide, p.19)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "e4b701",
+      "type": "multiple-choice",
+      "section": "greek-culture",
+      "topic": "Classical Greek Culture",
+      "prompt": "Which definition best matches tragedy? (guide, p.19)",
+      "options": [
+        {
+          "text": "Drama exploring suffering and serious human choices",
+          "is_correct": true
+        },
+        {
+          "text": "Playwright known for comedy and satire",
+          "is_correct": false
+        },
+        {
+          "text": "Ideal of balanced relationships among parts of a design",
+          "is_correct": false
+        },
+        {
+          "text": "Source of divine guidance",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tragedies explored choices, suffering, and human limits.",
+      "source_cite": "(guide, p.19)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4d5d21",
+      "type": "multiple-choice",
+      "section": "greek-culture",
+      "topic": "Classical Greek Culture",
+      "prompt": "Which definition best matches Aristophanes? (guide, p.19)",
+      "options": [
+        {
+          "text": "Playwright known for comedy and satire",
+          "is_correct": true
+        },
+        {
+          "text": "Ideal of balanced relationships among parts of a design",
+          "is_correct": false
+        },
+        {
+          "text": "Drama exploring suffering and serious human choices",
+          "is_correct": false
+        },
+        {
+          "text": "Source of divine guidance",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Aristophanes is known for comedy and satire criticizing public life.",
+      "source_cite": "(guide, p.19)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5ac474",
+      "type": "multiple-choice",
+      "section": "alexander",
+      "topic": "Alexander & Hellenistic",
+      "prompt": "Which example best shows how Alexander used engineering to overcome a geographic barrier? (guide, p.20)",
+      "options": [
+        {
+          "text": "Building a causeway to Tyre",
+          "is_correct": true
+        },
+        {
+          "text": "Dividing the empire among his generals",
+          "is_correct": false
+        },
+        {
+          "text": "Establishing a library in Alexandria",
+          "is_correct": false
+        },
+        {
+          "text": "Teaching Stoicism in Athens alone",
+          "is_correct": false
+        }
+      ],
+      "explanation": "In the siege of Tyre, forces built a causeway to reach the island city.",
+      "source_cite": "(guide, p.20)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "d579fe",
+      "type": "multiple-choice",
+      "section": "alexander",
+      "topic": "Alexander & Hellenistic",
+      "prompt": "Which statement about Alexander’s empire after his death is accurate? (guide, p.20)",
+      "options": [
+        {
+          "text": "Alexander’s generals divided the empire after his death.",
+          "is_correct": true
+        },
+        {
+          "text": "Alexander’s empire stayed politically united under a single ruler after his death.",
+          "is_correct": false
+        },
+        {
+          "text": "The empire immediately returned to Persian rule with no Hellenistic cities.",
+          "is_correct": false
+        },
+        {
+          "text": "Alexandria’s Library prevented any political division.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After Alexander’s death his generals divided the empire; Greek culture spread through Hellenistic cities.",
+      "source_cite": "(guide, p.20)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "9c61fa",
+      "type": "multiple-choice",
+      "section": "alexander",
+      "topic": "Alexander & Hellenistic",
+      "prompt": "Which definition best matches sarissa? (guide, p.20)",
+      "options": [
+        {
+          "text": "Long spear used in the Macedonian phalanx",
+          "is_correct": true
+        },
+        {
+          "text": "Greek traditions spreading and interacting with other cultures",
+          "is_correct": false
+        },
+        {
+          "text": "Center of scholarship that collected written works",
+          "is_correct": false
+        },
+        {
+          "text": "Structure that helped guide ships to harbor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Long sarissas and a disciplined phalanx helped Macedon under Philip II.",
+      "source_cite": "(guide, p.20)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "51a9b5",
+      "type": "multiple-choice",
+      "section": "alexander",
+      "topic": "Alexander & Hellenistic",
+      "prompt": "Which definition best matches Hellenistic culture? (guide, p.20)",
+      "options": [
+        {
+          "text": "Greek traditions spreading and interacting with other cultures",
+          "is_correct": true
+        },
+        {
+          "text": "Long spear used in the Macedonian phalanx",
+          "is_correct": false
+        },
+        {
+          "text": "Center of scholarship that collected written works",
+          "is_correct": false
+        },
+        {
+          "text": "Structure that helped guide ships to harbor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hellenistic culture is Greek culture spreading and interacting with Egyptian and Asian cultures.",
+      "source_cite": "(guide, p.20)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4e6e53",
+      "type": "multiple-choice",
+      "section": "alexander",
+      "topic": "Alexander & Hellenistic",
+      "prompt": "Which definition best matches the Lighthouse of Alexandria? (guide, p.20)",
+      "options": [
+        {
+          "text": "Structure that helped guide ships to harbor",
+          "is_correct": true
+        },
+        {
+          "text": "Long spear used in the Macedonian phalanx",
+          "is_correct": false
+        },
+        {
+          "text": "Greek traditions spreading and interacting with other cultures",
+          "is_correct": false
+        },
+        {
+          "text": "Center of scholarship that collected written works",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Lighthouse of Alexandria guided ships; the Library gathered learning.",
+      "source_cite": "(guide, p.20)",
+      "cefr_level": null,
+      "tags": []
+    }
+  ]
+}

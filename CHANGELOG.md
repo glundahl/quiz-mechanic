@@ -2,6 +2,11 @@
 
 Most recent changes at the top.
 
+## v0.7 — 2026-12-12
+- **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet
+- **2026 Fall World History** (100 Qs) — Cherry 2026 study guide practice → MC (kids group)
+- Picker titles/badges use `2026 Fall` so midterm cards stand out at the top of `?group=kids`
+
 ## v0.6 — 2026-09-12
 - Shuffle questions **within each section** on load and Reset (opt out via `disable_question_shuffle`)
 - Documented: visible `topic` eyebrow must not spoil answers; use section labels

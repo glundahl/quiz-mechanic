@@ -1,0 +1,1402 @@
+{
+  "id": "f2026c",
+  "filename": "2026-fall-chemistry",
+  "title": "2026 Fall Chemistry",
+  "subtitle": "Semester 1 Exam Review · Scientific Method through Ionic Bonds",
+  "subject": "Chemistry",
+  "badge": "2026 Fall",
+  "accent_color": "#58a6ff",
+  "disable_option_shuffle": false,
+  "sections": [
+    {
+      "key": "sci-method",
+      "label": "Scientific Method",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "atom",
+      "label": "Atomic Structure",
+      "color": "#3fb950"
+    },
+    {
+      "key": "periodic",
+      "label": "Periodic Table",
+      "color": "#e3b341"
+    },
+    {
+      "key": "econfig",
+      "label": "Electron Configuration",
+      "color": "#a371f7"
+    },
+    {
+      "key": "ionic",
+      "label": "Ionic & Metallic Bonds",
+      "color": "#f0883e"
+    }
+  ],
+  "questions": [
+    {
+      "id": "0a7f58",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "Which step comes FIRST in the scientific method as ordered on the exam review? (review, p.1)",
+      "options": [
+        {
+          "text": "Use qualitative/quantitative data to determine the problem you want to solve.",
+          "is_correct": true
+        },
+        {
+          "text": "Develop a hypothesis based on observations.",
+          "is_correct": false
+        },
+        {
+          "text": "Plan experiments to test one variable at a time.",
+          "is_correct": false
+        },
+        {
+          "text": "Develop a theory or scientific law.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "On the keyed review the first step is identifying the problem from qualitative/quantitative data; hypothesis, experiment, and theory come later.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0a94b7",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "Which vocab word describes the variable that the experimenter plans to change? (review, p.1)",
+      "options": [
+        {
+          "text": "Independent variable",
+          "is_correct": true
+        },
+        {
+          "text": "Dependent variable",
+          "is_correct": false
+        },
+        {
+          "text": "Hypothesis",
+          "is_correct": false
+        },
+        {
+          "text": "Control",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The independent variable is what the experimenter deliberately changes.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4b14fb",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "The texture of a rock is best classified as which type of data? (review, p.1)",
+      "options": [
+        {
+          "text": "Qualitative",
+          "is_correct": true
+        },
+        {
+          "text": "Quantitative",
+          "is_correct": false
+        },
+        {
+          "text": "Both qualitative and quantitative",
+          "is_correct": false
+        },
+        {
+          "text": "Neither — it is an inference only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Texture is described with the senses (no measured number), so it is qualitative.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "b49cff",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "The speed at which a runner runs is best classified as which type of data? (review, p.1)",
+      "options": [
+        {
+          "text": "Quantitative",
+          "is_correct": true
+        },
+        {
+          "text": "Qualitative",
+          "is_correct": false
+        },
+        {
+          "text": "Both",
+          "is_correct": false
+        },
+        {
+          "text": "Neither",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Speed is numerical/measurable, so it is quantitative.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "454b59",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "The melting point and color change of a chemical is best classified as which type of data? (review, p.1)",
+      "options": [
+        {
+          "text": "Both qualitative and quantitative",
+          "is_correct": true
+        },
+        {
+          "text": "Qualitative only",
+          "is_correct": false
+        },
+        {
+          "text": "Quantitative only",
+          "is_correct": false
+        },
+        {
+          "text": "Neither",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Melting point is measurable (quantitative) and color change uses the senses (qualitative).",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "9882dd",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "In an experiment on how salt amount affects plants living in water, what is the independent variable? (review, p.1)",
+      "options": [
+        {
+          "text": "The amount of salt in the water",
+          "is_correct": true
+        },
+        {
+          "text": "The temperature of the water",
+          "is_correct": false
+        },
+        {
+          "text": "The water",
+          "is_correct": false
+        },
+        {
+          "text": "The number of plants in the water",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Salt amount is what the experimenter changes.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "63cff5",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "In that same salt/plants experiment, what is the dependent variable? (review, p.1)",
+      "options": [
+        {
+          "text": "The number of plants in the water",
+          "is_correct": true
+        },
+        {
+          "text": "The amount of salt in the water",
+          "is_correct": false
+        },
+        {
+          "text": "The temperature of the water",
+          "is_correct": false
+        },
+        {
+          "text": "The water",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Plant count is the data collected in response to the salt change.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "c5b49c",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "Which choice best describes a control group for the salt/plants experiment? (review, p.1)",
+      "options": [
+        {
+          "text": "A body of water with no salt added, used for comparison",
+          "is_correct": true
+        },
+        {
+          "text": "A tank with the highest salt amount",
+          "is_correct": false
+        },
+        {
+          "text": "A tank where plant number is fixed in advance",
+          "is_correct": false
+        },
+        {
+          "text": "A tank heated to a different temperature",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The control is left unchanged so results can be compared.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4f1d00",
+      "type": "multiple-choice",
+      "section": "sci-method",
+      "topic": "Scientific Method",
+      "prompt": "Which statement correctly distinguishes qualitative and quantitative data? (review, p.1)",
+      "options": [
+        {
+          "text": "Qualitative uses the senses; quantitative is numerical/measurable.",
+          "is_correct": true
+        },
+        {
+          "text": "Qualitative is always more accurate than quantitative.",
+          "is_correct": false
+        },
+        {
+          "text": "Quantitative data never uses numbers.",
+          "is_correct": false
+        },
+        {
+          "text": "Qualitative data is only used in chemistry labs.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Key notes: qualitative = 5 senses; quantitative = numerical/measurable.",
+      "source_cite": "(review, p.1)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4a16a4",
+      "type": "multiple-choice",
+      "section": "atom",
+      "topic": "Atomic Structure",
+      "prompt": "What are the three parts of an atom? (review, p.2)",
+      "options": [
+        {
+          "text": "Proton, electron, and neutron",
+          "is_correct": true
+        },
+        {
+          "text": "Proton, photon, and neutron",
+          "is_correct": false
+        },
+        {
+          "text": "Electron, ion, and isotope",
+          "is_correct": false
+        },
+        {
+          "text": "Nucleus, orbital, and molecule only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Atoms contain protons (+), electrons (−), and neutrons (neutral).",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "adb5d2",
+      "type": "multiple-choice",
+      "section": "atom",
+      "topic": "Atomic Structure",
+      "prompt": "Why do elements on the periodic table have an overall neutral charge? (review, p.2)",
+      "options": [
+        {
+          "text": "They have equal numbers of protons and electrons, so charges cancel.",
+          "is_correct": true
+        },
+        {
+          "text": "Neutrons cancel the proton charge.",
+          "is_correct": false
+        },
+        {
+          "text": "Electrons outweigh protons in every atom.",
+          "is_correct": false
+        },
+        {
+          "text": "Atomic mass balances atomic number.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Equal + and − charges cancel for a neutral atom.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "661075",
+      "type": "multiple-choice",
+      "section": "atom",
+      "topic": "Atomic Structure",
+      "prompt": "Which parts of the atom are used to determine its mass? (review, p.2)",
+      "options": [
+        {
+          "text": "Protons and neutrons",
+          "is_correct": true
+        },
+        {
+          "text": "Electrons only",
+          "is_correct": false
+        },
+        {
+          "text": "Protons and electrons",
+          "is_correct": false
+        },
+        {
+          "text": "Neutrons and electrons",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mass number comes from protons + neutrons; electrons contribute negligible mass.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "83cc48",
+      "type": "multiple-choice",
+      "section": "atom",
+      "topic": "Atomic Structure",
+      "prompt": "How many neutrons does titanium have if atomic mass is about 48 and atomic number is 22? (review, p.2)",
+      "options": [
+        {
+          "text": "26",
+          "is_correct": true
+        },
+        {
+          "text": "22",
+          "is_correct": false
+        },
+        {
+          "text": "48",
+          "is_correct": false
+        },
+        {
+          "text": "70",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Neutrons = atomic mass − atomic number → 48 − 22 = 26.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "6f1b18",
+      "type": "multiple-choice",
+      "section": "atom",
+      "topic": "Atomic Structure",
+      "prompt": "Atomic number tells you which of the following? (review, p.2)",
+      "options": [
+        {
+          "text": "The number of protons (and electrons in a neutral atom)",
+          "is_correct": true
+        },
+        {
+          "text": "Only the number of neutrons",
+          "is_correct": false
+        },
+        {
+          "text": "Protons + neutrons",
+          "is_correct": false
+        },
+        {
+          "text": "Only the number of valence electrons",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Atomic number = protons; in a neutral atom it also equals electrons.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "011f64",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "The periodic table is organized into rows and columns called ________ and ________. (review, p.2)",
+      "options": [
+        {
+          "text": "Periods and groups",
+          "is_correct": true
+        },
+        {
+          "text": "Categories and families",
+          "is_correct": false
+        },
+        {
+          "text": "States and colonies",
+          "is_correct": false
+        },
+        {
+          "text": "Blocks and shells only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Horizontal rows = periods; vertical columns = groups.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "81b4f9",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "How many periods are on the periodic table? (review, p.2)",
+      "options": [
+        {
+          "text": "7",
+          "is_correct": true
+        },
+        {
+          "text": "6",
+          "is_correct": false
+        },
+        {
+          "text": "5",
+          "is_correct": false
+        },
+        {
+          "text": "4",
+          "is_correct": false
+        }
+      ],
+      "explanation": "There are 7 periods.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "04590d",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Alkaline earth metals are found in which group? (review, p.2)",
+      "options": [
+        {
+          "text": "Group 2",
+          "is_correct": true
+        },
+        {
+          "text": "Group 1",
+          "is_correct": false
+        },
+        {
+          "text": "Group 3",
+          "is_correct": false
+        },
+        {
+          "text": "Group 4",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Alkaline earth metals are Group 2.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "d74d96",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Which term describes how many protons and neutrons are in an atom? (review, p.2)",
+      "options": [
+        {
+          "text": "Atomic mass",
+          "is_correct": true
+        },
+        {
+          "text": "Atomic number",
+          "is_correct": false
+        },
+        {
+          "text": "Ionic number",
+          "is_correct": false
+        },
+        {
+          "text": "Atomic symbol",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Atomic mass (mass-number context on the review) counts protons + neutrons.",
+      "source_cite": "(review, p.2)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "3fec0c",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Electrons in the highest energy level used for bonding are called ________ electrons. (review, p.3)",
+      "options": [
+        {
+          "text": "Valence",
+          "is_correct": true
+        },
+        {
+          "text": "Premier",
+          "is_correct": false
+        },
+        {
+          "text": "Block",
+          "is_correct": false
+        },
+        {
+          "text": "Top",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Valence electrons are the outer electrons used in bonding.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ccd79c",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Why are noble gases different from other groups? (review, p.3)",
+      "options": [
+        {
+          "text": "They have a full outer shell of valence electrons and are generally nonreactive.",
+          "is_correct": true
+        },
+        {
+          "text": "They have no electrons at all.",
+          "is_correct": false
+        },
+        {
+          "text": "They only form cations.",
+          "is_correct": false
+        },
+        {
+          "text": "They are all radioactive metals.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Full valence shells make noble gases nonreactive; He is the exception to the '8 valence' rule.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1c8e13",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Which trend generally increases as you move left to right and up the periodic table? (review, p.3)",
+      "options": [
+        {
+          "text": "Electronegativity",
+          "is_correct": true
+        },
+        {
+          "text": "Atomic radius",
+          "is_correct": false
+        },
+        {
+          "text": "Metallic character",
+          "is_correct": false
+        },
+        {
+          "text": "Number of electron shells",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Electronegativity increases left→right and up; F is highest.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "919012",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Atomic radius generally increases in which directions? (review, p.3)",
+      "options": [
+        {
+          "text": "Right to left and down a group",
+          "is_correct": true
+        },
+        {
+          "text": "Left to right and up a group",
+          "is_correct": false
+        },
+        {
+          "text": "Only toward the noble gases",
+          "is_correct": false
+        },
+        {
+          "text": "Only toward hydrogen",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Radius increases going left and down; Fr is among the largest.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "6c9fb7",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "How many electrons does krypton have? (review, p.3)",
+      "options": [
+        {
+          "text": "36",
+          "is_correct": true
+        },
+        {
+          "text": "18",
+          "is_correct": false
+        },
+        {
+          "text": "54",
+          "is_correct": false
+        },
+        {
+          "text": "8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Atomic number of Kr is 36, so a neutral Kr atom has 36 electrons.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ac1741",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Which groups represent the transition metals? (review, p.3)",
+      "options": [
+        {
+          "text": "Groups 3–12",
+          "is_correct": true
+        },
+        {
+          "text": "Groups 1–2",
+          "is_correct": false
+        },
+        {
+          "text": "Groups 13–15",
+          "is_correct": false
+        },
+        {
+          "text": "Groups 16–18",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Transition metals occupy groups 3–12.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "46a901",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Holmium is in which block of the periodic table? (review, p.3)",
+      "options": [
+        {
+          "text": "F block",
+          "is_correct": true
+        },
+        {
+          "text": "S block",
+          "is_correct": false
+        },
+        {
+          "text": "D block",
+          "is_correct": false
+        },
+        {
+          "text": "P block",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Holmium is a lanthanide in the f-block.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0ac984",
+      "type": "multiple-choice",
+      "section": "periodic",
+      "topic": "Periodic Table",
+      "prompt": "Which element has the highest electronegativity among common references on the review? (review, p.3)",
+      "options": [
+        {
+          "text": "Fluorine (F)",
+          "is_correct": true
+        },
+        {
+          "text": "Francium (Fr)",
+          "is_correct": false
+        },
+        {
+          "text": "Helium (He)",
+          "is_correct": false
+        },
+        {
+          "text": "Sodium (Na)",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Electronegativity peaks at F; ionization energy note cites He as highest IE.",
+      "source_cite": "(review, p.3)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "b203ba",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "What does an electron configuration show? (review, p.4)",
+      "options": [
+        {
+          "text": "The arrangement of electrons in an element",
+          "is_correct": true
+        },
+        {
+          "text": "Only the number of protons",
+          "is_correct": false
+        },
+        {
+          "text": "Only the electron-dot diagram",
+          "is_correct": false
+        },
+        {
+          "text": "The highest possible energy form of an element",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Configuration maps how electrons fill orbitals.",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0f138e",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "How many electrons can the s, p, d, and f sublevels hold, respectively? (review, p.4)",
+      "options": [
+        {
+          "text": "2, 6, 10, 14",
+          "is_correct": true
+        },
+        {
+          "text": "2, 4, 6, 8",
+          "is_correct": false
+        },
+        {
+          "text": "1, 3, 5, 7",
+          "is_correct": false
+        },
+        {
+          "text": "2, 8, 18, 32",
+          "is_correct": false
+        }
+      ],
+      "explanation": "s=2, p=6, d=10, f=14.",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "3dc37f",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "In the configuration 1s2 2s2 2p3, what does the leading coefficient 1 represent? (review, p.4)",
+      "options": [
+        {
+          "text": "Energy level / period",
+          "is_correct": true
+        },
+        {
+          "text": "Number of valence electrons",
+          "is_correct": false
+        },
+        {
+          "text": "Orbital block letter",
+          "is_correct": false
+        },
+        {
+          "text": "Atomic mass",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The coefficient is the energy level (period).",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "581764",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "Selenium's electron-dot (Lewis) diagram should show how many dots? (review, p.4)",
+      "options": [
+        {
+          "text": "6",
+          "is_correct": true
+        },
+        {
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "text": "8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Se has 6 valence electrons, so 6 dots around Se.",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1ff993",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "The configuration [Kr] 5s2 4d10 5p4 belongs to which element? (review, p.4)",
+      "options": [
+        {
+          "text": "Tellurium",
+          "is_correct": true
+        },
+        {
+          "text": "Selenium",
+          "is_correct": false
+        },
+        {
+          "text": "Iodine",
+          "is_correct": false
+        },
+        {
+          "text": "Krypton",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ends in 5p4 → Group 16, Period 5 → Te.",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "8c7a61",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "For [Kr] 5s2 4d10 5p4, what are the group and period? (review, p.4)",
+      "options": [
+        {
+          "text": "Group 16, Period 5",
+          "is_correct": true
+        },
+        {
+          "text": "Group 15, Period 4",
+          "is_correct": false
+        },
+        {
+          "text": "Group 17, Period 5",
+          "is_correct": false
+        },
+        {
+          "text": "Group 16, Period 4",
+          "is_correct": false
+        }
+      ],
+      "explanation": "5p4 places it in Group 16; principal level 5 → Period 5.",
+      "source_cite": "(review, p.4)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "0d1504",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "Which element has the configuration [Xe] 6s2 4f14 5d10 6p2? (review, p.5)",
+      "options": [
+        {
+          "text": "Pb (lead)",
+          "is_correct": true
+        },
+        {
+          "text": "Xe",
+          "is_correct": false
+        },
+        {
+          "text": "Po",
+          "is_correct": false
+        },
+        {
+          "text": "Te",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ends in 6p2 → Group 14 Period 6 → Pb.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ff76c8",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "Which is the complete electron configuration for palladium on the keyed review? (review, p.5)",
+      "options": [
+        {
+          "text": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d8",
+          "is_correct": true
+        },
+        {
+          "text": "[Kr] 5s2 4d10",
+          "is_correct": false
+        },
+        {
+          "text": "1s2 2s2 2p6 3s2 3p6 4s2 3d10",
+          "is_correct": false
+        },
+        {
+          "text": "[Xe] 6s2 4f14 5d10 6p2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Keyed review lists Pd as ending 5s2 4d8 (textbook sequence used in class).",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1adc9d",
+      "type": "multiple-choice",
+      "section": "econfig",
+      "topic": "Electron Configuration",
+      "prompt": "What is the noble-gas notation for astatine on the keyed review? (review, p.5)",
+      "options": [
+        {
+          "text": "[Xe] 6s2 4f14 5d10 6p5",
+          "is_correct": true
+        },
+        {
+          "text": "[Xe] 6s2 4f14 5d10 6p2",
+          "is_correct": false
+        },
+        {
+          "text": "[Kr] 5s2 4d10 5p5",
+          "is_correct": false
+        },
+        {
+          "text": "[Rn] 7s2 5f14 6d10 7p5",
+          "is_correct": false
+        }
+      ],
+      "explanation": "At is [Xe] … 6p5 per the TE key.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5221a9",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "How is an ion formed? (review, p.5)",
+      "options": [
+        {
+          "text": "By losing or gaining electrons",
+          "is_correct": true
+        },
+        {
+          "text": "By gaining or losing protons only",
+          "is_correct": false
+        },
+        {
+          "text": "By splitting the nucleus",
+          "is_correct": false
+        },
+        {
+          "text": "By sharing neutrons with another atom",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ions form when atoms lose or gain electrons.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "ce5a44",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "Which pair forms an ionic bond? (review, p.5)",
+      "options": [
+        {
+          "text": "A metal and a nonmetal",
+          "is_correct": true
+        },
+        {
+          "text": "Two metals",
+          "is_correct": false
+        },
+        {
+          "text": "Two nonmetals",
+          "is_correct": false
+        },
+        {
+          "text": "Two noble gases",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ionic bonding is metal + nonmetal (electron transfer).",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "f869a7",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "When an atom loses one or more electrons, it becomes a(n) ________. (review, p.5)",
+      "options": [
+        {
+          "text": "Cation",
+          "is_correct": true
+        },
+        {
+          "text": "Anion",
+          "is_correct": false
+        },
+        {
+          "text": "Isotope",
+          "is_correct": false
+        },
+        {
+          "text": "Neutralized atom",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Losing electrons → positive cation.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "1038fe",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "Elements in which groups are most likely to become cations? (review, p.5)",
+      "options": [
+        {
+          "text": "Groups 1 and 2",
+          "is_correct": true
+        },
+        {
+          "text": "Groups 13 and 14",
+          "is_correct": false
+        },
+        {
+          "text": "Groups 15 and 16",
+          "is_correct": false
+        },
+        {
+          "text": "Groups 16 and 17",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Alkali and alkaline earth metals readily lose electrons.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "df9a30",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "A bond formed by attraction between anions and cations is a(n) ________ bond. (review, p.5)",
+      "options": [
+        {
+          "text": "Ionic",
+          "is_correct": true
+        },
+        {
+          "text": "Covalent",
+          "is_correct": false
+        },
+        {
+          "text": "Metallic",
+          "is_correct": false
+        },
+        {
+          "text": "Hydrogen",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Opposite ion charges attract in ionic bonds.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "403421",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "A binary compound contains how many different elements? (review, p.5)",
+      "options": [
+        {
+          "text": "2",
+          "is_correct": true
+        },
+        {
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "text": "3",
+          "is_correct": false
+        },
+        {
+          "text": "4",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Binary = two different elements.",
+      "source_cite": "(review, p.5)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "86bfea",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "What is the formula when combining beryllium and phosphorus? (review, p.6)",
+      "options": [
+        {
+          "text": "Be3P2",
+          "is_correct": true
+        },
+        {
+          "text": "BeP",
+          "is_correct": false
+        },
+        {
+          "text": "Be2P3",
+          "is_correct": false
+        },
+        {
+          "text": "BeP2",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Be2+ and P3− criss-cross to Be3P2.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "a00841",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "Why do ionic compounds generally have high melting and boiling points? (review, p.6)",
+      "options": [
+        {
+          "text": "Large amounts of energy are required to break the ionic bonds",
+          "is_correct": true
+        },
+        {
+          "text": "They are held only by weak London forces",
+          "is_correct": false
+        },
+        {
+          "text": "Their electrons are freely shared like metals",
+          "is_correct": false
+        },
+        {
+          "text": "They are always gases at room temperature",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Strong ionic attractions need lots of energy to separate.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "24dc14",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "Which statement about electrical conductivity of ionic compounds is correct? (review, p.6)",
+      "options": [
+        {
+          "text": "Ionic solids are not conductive; ionic liquids (melted/dissolved) are conductive electrolytes",
+          "is_correct": true
+        },
+        {
+          "text": "Ionic solids conduct; liquids never do",
+          "is_correct": false
+        },
+        {
+          "text": "Neither solids nor liquids ever conduct",
+          "is_correct": false
+        },
+        {
+          "text": "Only noble-gas compounds conduct",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mobile ions in liquid/solution carry current; locked lattice ions do not.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "e311da",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "________ is the amount of energy required to break ionic compounds apart. (review, p.6)",
+      "options": [
+        {
+          "text": "Lattice energy",
+          "is_correct": true
+        },
+        {
+          "text": "Melting point",
+          "is_correct": false
+        },
+        {
+          "text": "Exothermic energy",
+          "is_correct": false
+        },
+        {
+          "text": "Endothermic energy",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Lattice energy measures energy to separate the ionic lattice.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "4da352",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "An exothermic reaction is one that ________ energy. (review, p.6)",
+      "options": [
+        {
+          "text": "Releases",
+          "is_correct": true
+        },
+        {
+          "text": "Absorbs",
+          "is_correct": false
+        },
+        {
+          "text": "Creates matter",
+          "is_correct": false
+        },
+        {
+          "text": "Destroys electrons",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Exothermic = releases energy.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    },
+    {
+      "id": "5d6a16",
+      "type": "multiple-choice",
+      "section": "ionic",
+      "topic": "Ionic & Metallic Bonds",
+      "prompt": "Ionic solids are generally described as which of the following? (review, p.6)",
+      "options": [
+        {
+          "text": "Hard, brittle, rigid solids with repeating crystal lattices",
+          "is_correct": true
+        },
+        {
+          "text": "Soft malleable metals",
+          "is_correct": false
+        },
+        {
+          "text": "Gases at room temperature",
+          "is_correct": false
+        },
+        {
+          "text": "Amorphous liquids only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Crystal lattices → hard, brittle, rigid ionic solids.",
+      "source_cite": "(review, p.6)",
+      "cefr_level": null,
+      "tags": []
+    }
+  ]
+}

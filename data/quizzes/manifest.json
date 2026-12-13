@@ -1,6 +1,22 @@
 {
   "quizzes": [
     {
+      "filename": "2026-fall-chemistry",
+      "title": "2026 Fall Chemistry",
+      "subtitle": "Semester 1 Exam Review \u00b7 Scientific Method through Ionic Bonds",
+      "badge": "2026 Fall",
+      "accent_color": "#58a6ff",
+      "group": "kids"
+    },
+    {
+      "filename": "2026-fall-world-history",
+      "title": "2026 Fall World History",
+      "subtitle": "Semester 1 Exam Review \u00b7 Cherry 2026 \u00b7 Early Humans through Alexander",
+      "badge": "2026 Fall",
+      "accent_color": "#e3b341",
+      "group": "kids"
+    },
+    {
       "filename": "math-exam",
       "title": "Math Exam Review",
       "subtitle": "Geometry \u00b7 Trig \u00b7 Coordinate Geometry",
