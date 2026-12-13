@@ -3,31 +3,31 @@
     {
       "filename": "2026-fall-chemistry",
       "title": "2026 Fall Chemistry",
-      "subtitle": "Semester 1 Exam Review \u00b7 Scientific Method through Ionic Bonds",
+      "subtitle": "Semester 1 Exam Review · Scientific Method through Ionic Bonds",
       "badge": "2026 Fall",
       "accent_color": "#58a6ff",
-      "group": "2026-boys"
+      "group": "boys-2026-fall"
     },
     {
       "filename": "2026-fall-world-history",
       "title": "2026 Fall World History",
-      "subtitle": "Semester 1 Exam Review \u00b7 Cherry 2026 \u00b7 Early Humans through Alexander",
+      "subtitle": "Semester 1 Exam Review · Cherry 2026 · Early Humans through Alexander",
       "badge": "2026 Fall",
       "accent_color": "#e3b341",
-      "group": "2026-boys"
+      "group": "boys-2026-fall"
     },
     {
       "filename": "math-exam",
       "title": "Math Exam Review",
-      "subtitle": "Geometry \u00b7 Trig \u00b7 Coordinate Geometry",
+      "subtitle": "Geometry · Trig · Coordinate Geometry",
       "badge": "Exam Review",
       "accent_color": "#f0883e",
-      "group": "2026-boys"
+      "group": "boys-2025-spring"
     },
     {
       "filename": "ava-biology-chapter-9",
-      "title": "AP Biology \u2014 Cellular Respiration",
-      "subtitle": "Campbell Biology AP 12e \u00b7 Chapter 9",
+      "title": "AP Biology — Cellular Respiration",
+      "subtitle": "Campbell Biology AP 12e · Chapter 9",
       "badge": "Ch. 9",
       "accent_color": "#3fb950",
       "group": "ava-10th-grade"
@@ -35,15 +35,15 @@
     {
       "filename": "ava-biology-exam1-form-b",
       "title": "AP Biology Exam 1, Form B",
-      "subtitle": "Circled-answer practice \u00b7 Chapters 1\u20135 & 8 topics",
+      "subtitle": "Circled-answer practice · Chapters 1–5 & 8 topics",
       "badge": "Exam 1",
       "accent_color": "#58a6ff",
       "group": "ava-10th-grade"
     },
     {
       "filename": "ava-biology-q1-notes",
-      "title": "AP Biology \u2014 Q1 Class Notes",
-      "subtitle": "Handwritten notes practice \u00b7 Themes through respiration",
+      "title": "AP Biology — Q1 Class Notes",
+      "subtitle": "Handwritten notes practice · Themes through respiration",
       "badge": "Q1 Notes",
       "accent_color": "#e3b341",
       "group": "ava-10th-grade"
@@ -51,7 +51,7 @@
     {
       "filename": "deanna-accounting-exam",
       "title": "Governmental Accounting Practice Exam",
-      "subtitle": "Comprehensive Review \u2014 Chapters 1-47",
+      "subtitle": "Comprehensive Review — Chapters 1-47",
       "badge": "CPFO",
       "accent_color": "#3fb950",
       "group": "cpfo"
@@ -59,7 +59,7 @@
     {
       "filename": "deanna-debt-management-exam",
       "title": "CPFO Debt Management Practice Exam",
-      "subtitle": "GFOA Best Practices Seminar \u2014 April 2023",
+      "subtitle": "GFOA Best Practices Seminar — April 2023",
       "badge": "CPFO",
       "accent_color": "#58a6ff",
       "group": "cpfo"
@@ -67,7 +67,7 @@
     {
       "filename": "deanna-treasury-investment-exam",
       "title": "CPFO Treasury & Investment Management Practice Exam",
-      "subtitle": "GFOA Treasury Best Practices \u2014 Study Guide Expanded Final",
+      "subtitle": "GFOA Treasury Best Practices — Study Guide Expanded Final",
       "badge": "CPFO",
       "accent_color": "#a371f7",
       "group": "cpfo"

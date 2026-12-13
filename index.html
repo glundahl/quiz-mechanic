@@ -465,17 +465,28 @@
     font-size: 13px;
     color: var(--text-muted);
   }
-  .picker-back {
-    display: inline-block;
+  .nav-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
     margin-top: 14px;
-    font-size: 13px;
-    color: var(--text-muted);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
   }
-  .picker-back:hover {
-    color: var(--accent2);
-    border-bottom-color: var(--accent2);
+  .nav-btn {
+    display: inline-block;
+    border: 1px solid var(--border);
+    background: var(--surface2);
+    color: var(--text-muted);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .nav-btn:hover {
+    color: var(--text);
+    border-color: var(--accent2);
   }
   .picker-card .count {
     margin-top: 12px;
@@ -535,7 +546,9 @@
     <div class="header-label" id="picker-label">Quiz Mechanic</div>
     <h1 id="picker-title">Choose a <span>Quiz</span></h1>
     <div class="header-sub" id="picker-sub">Select a quiz to begin.</div>
-    <a class="picker-back" id="picker-back" href="./" style="display:none">← All groups</a>
+    <div class="nav-row" id="picker-nav" style="display:none">
+      <a class="nav-btn" href="./">← Home</a>
+    </div>
   </div>
   <div class="update-bar">
     <button type="button" class="reload-latest" title="Clear cache and fetch the newest site build">Reload latest</button>
@@ -557,6 +570,10 @@
     <span class="pill" id="pill-count">— Questions</span>
     <span class="pill">Multiple Choice</span>
     <span class="pill">Instant Feedback</span>
+  </div>
+  <div class="nav-row" id="quiz-nav">
+    <a class="nav-btn" id="quiz-nav-home" href="./">← Home</a>
+    <a class="nav-btn" id="quiz-nav-group" href="./" style="display:none">← Group</a>
   </div>
 </div>
 
@@ -614,7 +631,7 @@ let answers    = {};     // { questionId: true|false }
 let activeSection = 'all';
 
 // Bump on each deploy so home-screen Safari can confirm Reload latest worked
-const APP_BUILD = '2026-12-12c';
+const APP_BUILD = '2026-12-12d';
 
 async function clearSiteCaches() {
   if (!('caches' in window)) return;
@@ -650,17 +667,27 @@ function wireUpdateBar() {
 }
 
 // Home page shows these groups (order = card order). Quiz cards live under ?group=.
-// `kids` is a legacy alias for `2026-boys` so old share links keep working.
+// Legacy aliases keep old share links working.
 const GROUP_META = {
-  '2026-boys': {
-    label: '2026 Boys',
-    titleHtml: '2026 Boys · <span>Midterms</span>',
+  'boys-2026-fall': {
+    label: 'Boys 2026 Fall',
+    titleHtml: 'Boys 2026 · <span>Fall</span>',
     sub: 'Tim & Theo · Fall semester exam practice.',
-    docTitle: 'Quiz Mechanic — 2026 Boys',
+    docTitle: 'Quiz Mechanic — Boys 2026 Fall',
     accent: '#58a6ff',
-    homeBadge: 'Boys',
-    homeTitle: '2026 Boys',
-    homeSub: 'Chemistry, World History, and math review.',
+    homeBadge: '2026 Fall',
+    homeTitle: 'Boys 2026 Fall',
+    homeSub: 'Chemistry and World History midterms.',
+  },
+  'boys-2025-spring': {
+    label: 'Boys 2025 Spring',
+    titleHtml: 'Boys 2025 · <span>Spring</span>',
+    sub: 'Tim & Theo · Spring exam review.',
+    docTitle: 'Quiz Mechanic — Boys 2025 Spring',
+    accent: '#f0883e',
+    homeBadge: '2025 Spring',
+    homeTitle: 'Boys 2025 Spring',
+    homeSub: 'Math exam review.',
   },
   'ava-10th-grade': {
     label: 'Ava',
@@ -687,7 +714,7 @@ const GROUP_META = {
     titleHtml: 'All <span>Quizzes</span>',
     sub: 'Every practice set in one list.',
     docTitle: 'Quiz Mechanic — All',
-    accent: '#f0883e',
+    accent: '#8b949e',
     homeBadge: 'All',
     homeTitle: 'All Quizzes',
     homeSub: 'Browse every quiz across groups.',
@@ -695,12 +722,47 @@ const GROUP_META = {
   },
 };
 
-const GROUP_ALIASES = { kids: '2026-boys' };
-const HOME_GROUP_ORDER = ['2026-boys', 'ava-10th-grade', 'cpfo', 'all'];
+const GROUP_ALIASES = {
+  kids: 'boys-2026-fall',
+  '2026-boys': 'boys-2026-fall',
+};
+const HOME_GROUP_ORDER = [
+  'boys-2026-fall',
+  'boys-2025-spring',
+  'ava-10th-grade',
+  'cpfo',
+  'all',
+];
 
 function resolveGroup(raw) {
   const key = (raw || '').toLowerCase();
   return GROUP_ALIASES[key] || key;
+}
+
+function groupHref(groupKey) {
+  const url = new URL(location.href);
+  url.searchParams.delete('quiz');
+  url.searchParams.delete('_');
+  url.searchParams.delete('build');
+  if (groupKey && groupKey !== 'all') url.searchParams.set('group', groupKey);
+  else if (groupKey === 'all') url.searchParams.set('group', 'all');
+  else url.searchParams.delete('group');
+  return url.pathname + url.search;
+}
+
+function homeHref() {
+  const url = new URL(location.href);
+  url.searchParams.delete('quiz');
+  url.searchParams.delete('group');
+  url.searchParams.delete('_');
+  url.searchParams.delete('build');
+  return url.pathname + (url.search || '');
+}
+
+async function fetchManifest() {
+  const res = await fetch(`data/quizzes/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
 }
 
 async function showPicker() {
@@ -709,14 +771,11 @@ async function showPicker() {
 
   const params = new URLSearchParams(location.search);
   const group  = resolveGroup(params.get('group'));
-  const back   = document.getElementById('picker-back');
+  const nav    = document.getElementById('picker-nav');
 
   let manifest;
   try {
-    // Bust CDN/browser cache so new picker cards show up right after a Pages deploy
-    const res = await fetch(`data/quizzes/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    manifest = await res.json();
+    manifest = await fetchManifest();
   } catch (e) {
     document.getElementById('picker-grid').innerHTML =
       `<div class="state-msg"><strong>Could not load quiz list</strong>${e.message}</div>`;
@@ -733,7 +792,7 @@ async function showPicker() {
     document.getElementById('picker-title').innerHTML   = 'Choose a <span>Group</span>';
     document.getElementById('picker-sub').textContent   = 'Pick whose practice set to open.';
     document.title = 'Quiz Mechanic';
-    back.style.display = 'none';
+    nav.style.display = 'none';
 
     HOME_GROUP_ORDER.forEach(key => {
       const meta = GROUP_META[key];
@@ -751,10 +810,7 @@ async function showPicker() {
         <div class="count">${count} quiz${count === 1 ? '' : 'zes'}</div>
       `;
       card.onclick = () => {
-        const url = new URL(location.href);
-        url.searchParams.set('group', key);
-        url.searchParams.delete('quiz');
-        location.href = url.toString();
+        location.href = groupHref(key);
       };
       grid.appendChild(card);
     });
@@ -773,14 +829,15 @@ async function showPicker() {
     document.getElementById('picker-sub').textContent   = 'Select a quiz to begin.';
     document.title = 'Quiz Mechanic';
   }
-  back.style.display = '';
+  nav.style.display = '';
+  nav.querySelector('a').href = homeHref();
 
   const quizzes = (meta && meta.showAll)
     ? allQuizzes
     : allQuizzes.filter(q => resolveGroup(q.group) === group);
   if (!quizzes.length) {
     grid.innerHTML =
-      `<div class="state-msg"><strong>No quizzes in this group</strong><a class="picker-back" href="./">← All groups</a></div>`;
+      `<div class="state-msg"><strong>No quizzes in this group</strong></div>`;
     return;
   }
 
@@ -797,10 +854,38 @@ async function showPicker() {
       const url = new URL(location.href);
       url.searchParams.set('quiz', q.filename);
       url.searchParams.set('group', group);
+      url.searchParams.delete('_');
+      url.searchParams.delete('build');
       location.href = url.toString();
     };
     grid.appendChild(card);
   });
+}
+
+async function wireQuizNav(filename) {
+  const homeBtn  = document.getElementById('quiz-nav-home');
+  const groupBtn = document.getElementById('quiz-nav-group');
+  homeBtn.href = homeHref();
+
+  const params = new URLSearchParams(location.search);
+  let group = resolveGroup(params.get('group'));
+
+  if (!group || group === 'all') {
+    try {
+      const manifest = await fetchManifest();
+      const row = (manifest.quizzes || []).find(q => q.filename === filename);
+      if (row) group = resolveGroup(row.group);
+    } catch (_) { /* ignore */ }
+  }
+
+  if (group && group !== 'all' && GROUP_META[group]) {
+    const meta = GROUP_META[group];
+    groupBtn.style.display = '';
+    groupBtn.href = groupHref(group);
+    groupBtn.textContent = `← ${meta.label}`;
+  } else {
+    groupBtn.style.display = 'none';
+  }
 }
 
 async function loadQuiz(filename) {
@@ -836,6 +921,8 @@ async function loadQuiz(filename) {
   document.getElementById('hdr-title').innerHTML    = titleHTML(QUIZ.title);
   document.getElementById('hdr-sub').textContent    = QUIZ.subtitle || '';
   document.getElementById('pill-count').textContent = `${QUIZ.questions.length} Questions`;
+
+  await wireQuizNav(filename);
 
   buildTabs();
   filterSection('all', document.querySelector('.tab-btn'));
