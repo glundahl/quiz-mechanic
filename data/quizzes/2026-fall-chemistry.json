@@ -185,7 +185,7 @@
       "type": "multiple-choice",
       "section": "sci-method",
       "topic": "Scientific Method",
-      "prompt": "In an experiment on how salt amount affects plants living in water, what is the independent variable? (review, p.1)",
+      "prompt": "A scientist tests how different amounts of salt in a body of water affect the number of plants that can live in the water. In this experiment, what is the independent variable? (review, p.1)",
       "options": [
         {
           "text": "The amount of salt in the water",
@@ -214,7 +214,7 @@
       "type": "multiple-choice",
       "section": "sci-method",
       "topic": "Scientific Method",
-      "prompt": "In that same salt/plants experiment, what is the dependent variable? (review, p.1)",
+      "prompt": "A scientist tests how different amounts of salt in a body of water affect the number of plants that can live in the water. In this experiment, what is the dependent variable? (review, p.1)",
       "options": [
         {
           "text": "The number of plants in the water",
@@ -243,7 +243,7 @@
       "type": "multiple-choice",
       "section": "sci-method",
       "topic": "Scientific Method",
-      "prompt": "Which choice best describes a control group for the salt/plants experiment? (review, p.1)",
+      "prompt": "A scientist tests how different amounts of salt in a body of water affect the number of plants that can live in the water. Which choice best describes a control group for this experiment? (review, p.1)",
       "options": [
         {
           "text": "A body of water with no salt added, used for comparison",
