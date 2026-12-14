@@ -1,0 +1,2291 @@
+{
+  "id": "f2026sp",
+  "filename": "2026-fall-spanish",
+  "title": "2026 Fall Spanish",
+  "subtitle": "Español 2 Midterm · Travel, present tense, routine",
+  "subject": "Spanish",
+  "badge": "2026 Fall",
+  "accent_color": "#f0883e",
+  "disable_option_shuffle": false,
+  "sections": [
+    {
+      "key": "travel-vocab",
+      "label": "Travel Vocabulary",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "present-tense",
+      "label": "Present Tense",
+      "color": "#3fb950"
+    },
+    {
+      "key": "routine-vocab",
+      "label": "Daily Routine Vocab",
+      "color": "#e3b341"
+    },
+    {
+      "key": "reflexives",
+      "label": "Reflexive Verbs",
+      "color": "#a371f7"
+    },
+    {
+      "key": "progressive",
+      "label": "Present Progressive",
+      "color": "#f0883e"
+    },
+    {
+      "key": "reading",
+      "label": "Reading — Cierto/Falso",
+      "color": "#79c0ff"
+    },
+    {
+      "key": "practice-mc",
+      "label": "Practice Multiple Choice",
+      "color": "#ff7b72"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sp-b-01",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "El agente trabaja en el _____ de la línea aérea en el aeropuerto. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "vuelo",
+          "is_correct": false
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "asiento",
+          "is_correct": false
+        },
+        {
+          "text": "mostrador",
+          "is_correct": true
+        }
+      ],
+      "explanation": "El mostrador is the (check-in) counter where the airline agent works.",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "airport",
+        "B-1"
+      ]
+    },
+    {
+      "id": "sp-b-02",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "El agente trabaja en el mostrador de la línea aérea en el _____. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "asiento",
+          "is_correct": false
+        },
+        {
+          "text": "aeropuerto",
+          "is_correct": true
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "equipaje",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The airline counter is located in the aeropuerto (airport).",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "airport",
+        "B-2"
+      ]
+    },
+    {
+      "id": "sp-b-03",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "La tarjeta de embarque indica el número del _____ y el número del asiento del pasajero. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "retraso",
+          "is_correct": false
+        },
+        {
+          "text": "vuelo",
+          "is_correct": true
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "compartimiento",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A boarding pass shows the flight number (vuelo) and seat number.",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "boarding-pass",
+        "B-3"
+      ]
+    },
+    {
+      "id": "sp-b-04",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "Antes de ir a la puerta de salida, los pasajeros tienen que pasar por el _____, donde inspeccionan su equipaje de mano. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "compartimiento superior",
+          "is_correct": false
+        },
+        {
+          "text": "distribuidor automático",
+          "is_correct": false
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "control de seguridad",
+          "is_correct": true
+        }
+      ],
+      "explanation": "El control de seguridad is the security checkpoint where carry-on bags are inspected.",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "security",
+        "B-4"
+      ]
+    },
+    {
+      "id": "sp-b-05",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "El avión no sale a tiempo. Sale _____. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "a bordo",
+          "is_correct": false
+        },
+        {
+          "text": "seguro",
+          "is_correct": false
+        },
+        {
+          "text": "tarde",
+          "is_correct": true
+        },
+        {
+          "text": "superior",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sale tarde = leaves late (also acceptable: con retraso / con demora).",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "delay",
+        "B-5"
+      ]
+    },
+    {
+      "id": "sp-b-06",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "Los pasajeros tienen que _____ una forma de identidad. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "facturar",
+          "is_correct": false
+        },
+        {
+          "text": "abordar",
+          "is_correct": false
+        },
+        {
+          "text": "esperar",
+          "is_correct": false
+        },
+        {
+          "text": "mostrar",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Mostrar = to show (an ID); facturar = to check in (bags).",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "identification",
+        "B-6"
+      ]
+    },
+    {
+      "id": "sp-b-07",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "A bordo del avión, hay que poner el equipaje en el _____. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "mostrador",
+          "is_correct": false
+        },
+        {
+          "text": "control de seguridad",
+          "is_correct": false
+        },
+        {
+          "text": "compartimiento superior",
+          "is_correct": true
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The overhead compartment (compartimiento superior) holds carry-on luggage on the plane; el baúl is a car/taxi trunk.",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "luggage",
+        "B-7"
+      ]
+    },
+    {
+      "id": "sp-b-08",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "Estamos esperando nuestro vuelo en la _____. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "tarjeta de embarque",
+          "is_correct": false
+        },
+        {
+          "text": "puerta de salida",
+          "is_correct": true
+        },
+        {
+          "text": "línea aérea",
+          "is_correct": false
+        },
+        {
+          "text": "maleta",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Passengers wait at the departure gate (puerta de salida).",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "gate",
+        "B-8"
+      ]
+    },
+    {
+      "id": "sp-b-09",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "Antes de facturar mi equipaje, tomo mi tarjeta de embarque del _____. (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "control de seguridad",
+          "is_correct": false
+        },
+        {
+          "text": "compartimiento superior",
+          "is_correct": false
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "distribuidor automático",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The distribuidor automático is the self-service kiosk that prints boarding passes.",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "kiosk",
+        "B-9"
+      ]
+    },
+    {
+      "id": "sp-b-10",
+      "type": "multiple-choice",
+      "section": "travel-vocab",
+      "topic": "Travel Vocabulary",
+      "prompt": "Estás a bordo del avión. ¿Sabes el número de tu _____? (study guide, p.1 / §B)",
+      "options": [
+        {
+          "text": "retraso",
+          "is_correct": false
+        },
+        {
+          "text": "baúl",
+          "is_correct": false
+        },
+        {
+          "text": "aeropuerto",
+          "is_correct": false
+        },
+        {
+          "text": "asiento",
+          "is_correct": true
+        }
+      ],
+      "explanation": "On board you look for your seat number (asiento).",
+      "source_cite": "(study guide, p.1 / §B)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "seat",
+        "B-10"
+      ]
+    },
+    {
+      "id": "sp-g-01",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Una persona que siempre está lista a las 5:30 de la mañana es muy _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "espalda",
+          "is_correct": false
+        },
+        {
+          "text": "madrugadora",
+          "is_correct": true
+        },
+        {
+          "text": "cabeza",
+          "is_correct": false
+        },
+        {
+          "text": "rutina diaria",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Madrugador(a) = early riser; agrees with 'una persona' (feminine).",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "G-1"
+      ]
+    },
+    {
+      "id": "sp-g-02",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Cuando hace mucho viento o nieve, necesito _____ para estar cómodo. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "un espejo",
+          "is_correct": false
+        },
+        {
+          "text": "la espalda",
+          "is_correct": false
+        },
+        {
+          "text": "los dientes",
+          "is_correct": false
+        },
+        {
+          "text": "un suéter",
+          "is_correct": true
+        }
+      ],
+      "explanation": "El suéter (sweater) keeps you warm in cold, windy weather.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "clothing",
+        "G-2"
+      ]
+    },
+    {
+      "id": "sp-g-03",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "En la clase de biología, estudiamos las partes del _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "suéter",
+          "is_correct": false
+        },
+        {
+          "text": "cuerpo humano",
+          "is_correct": true
+        },
+        {
+          "text": "espejo",
+          "is_correct": false
+        },
+        {
+          "text": "rutina diaria",
+          "is_correct": false
+        }
+      ],
+      "explanation": "El cuerpo humano = the human body; biology studies its parts.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "G-3"
+      ]
+    },
+    {
+      "id": "sp-g-04",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Todas las mañanas, mi _____ es igual: desayuno, café y escuela. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "espejo",
+          "is_correct": false
+        },
+        {
+          "text": "cabeza",
+          "is_correct": false
+        },
+        {
+          "text": "rutina diaria",
+          "is_correct": true
+        },
+        {
+          "text": "espalda",
+          "is_correct": false
+        }
+      ],
+      "explanation": "La rutina diaria = daily routine.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "routine",
+        "G-4"
+      ]
+    },
+    {
+      "id": "sp-g-05",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Para ver si mi pelo está bien, uso _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "un suéter",
+          "is_correct": false
+        },
+        {
+          "text": "la espalda",
+          "is_correct": false
+        },
+        {
+          "text": "la rutina diaria",
+          "is_correct": false
+        },
+        {
+          "text": "un espejo",
+          "is_correct": true
+        }
+      ],
+      "explanation": "El espejo = mirror, used to check your hair.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "mirror",
+        "G-5"
+      ]
+    },
+    {
+      "id": "sp-g-06",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Si llevas una mochila muy pesada, te puede doler _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "la espalda",
+          "is_correct": true
+        },
+        {
+          "text": "el espejo",
+          "is_correct": false
+        },
+        {
+          "text": "el suéter",
+          "is_correct": false
+        },
+        {
+          "text": "la rutina diaria",
+          "is_correct": false
+        }
+      ],
+      "explanation": "La espalda = back; a heavy backpack can hurt your back.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "G-6"
+      ]
+    },
+    {
+      "id": "sp-g-07",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "El sombrero va en _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "la espalda",
+          "is_correct": false
+        },
+        {
+          "text": "los dientes",
+          "is_correct": false
+        },
+        {
+          "text": "el espejo",
+          "is_correct": false
+        },
+        {
+          "text": "la cabeza",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A hat goes on the head (la cabeza).",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "G-7"
+      ]
+    },
+    {
+      "id": "sp-g-08",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Es importante visitar al dentista para cuidar _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "los dientes",
+          "is_correct": true
+        },
+        {
+          "text": "el suéter",
+          "is_correct": false
+        },
+        {
+          "text": "el espejo",
+          "is_correct": false
+        },
+        {
+          "text": "la rutina diaria",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Los dientes = teeth; the dentist cares for them.",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "G-8"
+      ]
+    },
+    {
+      "id": "sp-g-09",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "La mayoría de las personas escriben con la mano _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "izquierda",
+          "is_correct": false
+        },
+        {
+          "text": "madrugadora",
+          "is_correct": false
+        },
+        {
+          "text": "derecha",
+          "is_correct": true
+        },
+        {
+          "text": "humana",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Most people write with the right hand (la mano derecha).",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "direction",
+        "G-9"
+      ]
+    },
+    {
+      "id": "sp-g-10",
+      "type": "multiple-choice",
+      "section": "routine-vocab",
+      "topic": "Daily Routine Vocab",
+      "prompt": "Si tu mano derecha está ocupada, usa la mano _____. (study guide, p.4 / §G)",
+      "options": [
+        {
+          "text": "derecha",
+          "is_correct": false
+        },
+        {
+          "text": "izquierda",
+          "is_correct": true
+        },
+        {
+          "text": "madrugadora",
+          "is_correct": false
+        },
+        {
+          "text": "humana",
+          "is_correct": false
+        }
+      ],
+      "explanation": "If the right hand is busy, use the left hand (la mano izquierda).",
+      "source_cite": "(study guide, p.4 / §G)",
+      "cefr_level": null,
+      "tags": [
+        "spanish",
+        "midterm",
+        "body",
+        "direction",
+        "G-10"
+      ]
+    },
+    {
+      "id": "sp-c-01",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Agente: ¡Buenos días! ¿Adónde viaja hoy?\nPasajero: Buenos días. Yo _____ (hacer) un viaje a Bogotá. — Which form completes the sentence? (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "hace",
+          "is_correct": false
+        },
+        {
+          "text": "hago",
+          "is_correct": true
+        },
+        {
+          "text": "hacemos",
+          "is_correct": false
+        },
+        {
+          "text": "hazo",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hacer is irregular in the yo form: yo hago.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "hacer",
+        "yo-go"
+      ]
+    },
+    {
+      "id": "sp-c-02",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Pasajero: Aquí _____ (tener) mi pasaporte y mi billete electrónico. (yo) — Which form completes the sentence? (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "tengo",
+          "is_correct": true
+        },
+        {
+          "text": "tiengo",
+          "is_correct": false
+        },
+        {
+          "text": "tiene",
+          "is_correct": false
+        },
+        {
+          "text": "tenemos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tener has a yo-go form: yo tengo.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "tener",
+        "yo-go"
+      ]
+    },
+    {
+      "id": "sp-c-03",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Agente: Perfecto. ¿_____ usted (traer) una maleta para facturar? — Which form completes the sentence? (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "Traigo",
+          "is_correct": false
+        },
+        {
+          "text": "Traes",
+          "is_correct": false
+        },
+        {
+          "text": "Traen",
+          "is_correct": false
+        },
+        {
+          "text": "Trae",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Usted takes the regular él/ella form: trae. Only yo has -ig-.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "traer",
+        "usted"
+      ]
+    },
+    {
+      "id": "sp-c-04",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Pasajero: Sí, aquí está mi maleta. Además, yo _____ (traer) este equipaje de mano conmigo a bordo. — Which form completes the sentence? (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "trae",
+          "is_correct": false
+        },
+        {
+          "text": "traio",
+          "is_correct": false
+        },
+        {
+          "text": "traigo",
+          "is_correct": true
+        },
+        {
+          "text": "traes",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Traer is irregular in the yo form: yo traigo.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "traer",
+        "yo-go"
+      ]
+    },
+    {
+      "id": "sp-c-05",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Agente: Muy bien. Su vuelo _____ (salir) a tiempo, a las 10:30. — Which form completes the sentence? (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "salgo",
+          "is_correct": false
+        },
+        {
+          "text": "sale",
+          "is_correct": true
+        },
+        {
+          "text": "sala",
+          "is_correct": false
+        },
+        {
+          "text": "salen",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Su vuelo is third person singular: sale. (Yo salgo is the irregular form.)",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "salir"
+      ]
+    },
+    {
+      "id": "sp-c-06",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Yo _____ (salir) de casa a las ocho para ir al aeropuerto. — Which form completes the sentence? [extra drill: yo-go pattern from §C] (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "salgo",
+          "is_correct": true
+        },
+        {
+          "text": "sale",
+          "is_correct": false
+        },
+        {
+          "text": "salo",
+          "is_correct": false
+        },
+        {
+          "text": "salimos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Salir is irregular in the yo form: yo salgo.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "salir",
+        "yo-go",
+        "derived"
+      ]
+    },
+    {
+      "id": "sp-c-07",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Nosotros _____ (tener) los billetes en la mano. — Which form completes the sentence? [extra drill: tener, nosotros] (study guide, p.1-2 / §C)",
+      "options": [
+        {
+          "text": "tengo",
+          "is_correct": false
+        },
+        {
+          "text": "tienemos",
+          "is_correct": false
+        },
+        {
+          "text": "tienen",
+          "is_correct": false
+        },
+        {
+          "text": "tenemos",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Nosotros of tener is regular and has no stem change: tenemos.",
+      "source_cite": "(study guide, p.1-2 / §C)",
+      "cefr_level": null,
+      "tags": [
+        "c",
+        "tener",
+        "derived"
+      ]
+    },
+    {
+      "id": "sp-e-01",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Ellos _____ mañana. (venir) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "venen",
+          "is_correct": false
+        },
+        {
+          "text": "viene",
+          "is_correct": false
+        },
+        {
+          "text": "vienen",
+          "is_correct": true
+        },
+        {
+          "text": "venimos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Venir is e→ie in boot forms: ellos vienen.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "venir"
+      ]
+    },
+    {
+      "id": "sp-e-02",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Nosotros _____ mucho trabajo. (hacer) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "hago",
+          "is_correct": false
+        },
+        {
+          "text": "hacemos",
+          "is_correct": true
+        },
+        {
+          "text": "hacen",
+          "is_correct": false
+        },
+        {
+          "text": "hagamos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Nosotros of hacer is regular: hacemos.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "hacer"
+      ]
+    },
+    {
+      "id": "sp-e-03",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "José _____ su mochila debajo del asiento. (poner) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "pone",
+          "is_correct": true
+        },
+        {
+          "text": "pongo",
+          "is_correct": false
+        },
+        {
+          "text": "ponen",
+          "is_correct": false
+        },
+        {
+          "text": "pono",
+          "is_correct": false
+        }
+      ],
+      "explanation": "José = él: pone. Only yo has -g- (pongo).",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "poner"
+      ]
+    },
+    {
+      "id": "sp-e-04",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Yo lo _____. (oír) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "oyo",
+          "is_correct": false
+        },
+        {
+          "text": "oye",
+          "is_correct": false
+        },
+        {
+          "text": "oímos",
+          "is_correct": false
+        },
+        {
+          "text": "oigo",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Oír has an irregular yo form: oigo.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "oir",
+        "yo-go"
+      ]
+    },
+    {
+      "id": "sp-e-05",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "¿Tú _____ tu equipaje de mano? (traer) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "traigo",
+          "is_correct": false
+        },
+        {
+          "text": "trae",
+          "is_correct": false
+        },
+        {
+          "text": "traes",
+          "is_correct": true
+        },
+        {
+          "text": "trayes",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tú form of traer is regular: traes.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "traer"
+      ]
+    },
+    {
+      "id": "sp-e-06",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Señor, ¿usted _____ esta mañana o esta tarde? (salir) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "salgo",
+          "is_correct": false
+        },
+        {
+          "text": "sale",
+          "is_correct": true
+        },
+        {
+          "text": "sales",
+          "is_correct": false
+        },
+        {
+          "text": "salen",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Usted takes the él/ella form: sale.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "salir",
+        "usted"
+      ]
+    },
+    {
+      "id": "sp-e-07",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Nosotros _____ al aeropuerto con nuestros padres. (venir) — Which form completes the sentence? (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "venimos",
+          "is_correct": true
+        },
+        {
+          "text": "vienimos",
+          "is_correct": false
+        },
+        {
+          "text": "vienen",
+          "is_correct": false
+        },
+        {
+          "text": "vengo",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Nosotros of venir has no stem change: venimos.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "venir"
+      ]
+    },
+    {
+      "id": "sp-e-08",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Yo _____ mi mochila debajo del asiento. (poner) — Which form completes the sentence? [extra drill: yo-go] (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "pono",
+          "is_correct": false
+        },
+        {
+          "text": "pone",
+          "is_correct": false
+        },
+        {
+          "text": "pones",
+          "is_correct": false
+        },
+        {
+          "text": "pongo",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Poner is irregular in the yo form: pongo.",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "poner",
+        "yo-go",
+        "derived"
+      ]
+    },
+    {
+      "id": "sp-e-09",
+      "type": "multiple-choice",
+      "section": "present-tense",
+      "topic": "Present Tense",
+      "prompt": "Tú _____ el anuncio del piloto. (oír) — Which form completes the sentence? [extra drill: oír, tú] (study guide, p.2-3 / §E)",
+      "options": [
+        {
+          "text": "oigo",
+          "is_correct": false
+        },
+        {
+          "text": "oyas",
+          "is_correct": false
+        },
+        {
+          "text": "oyes",
+          "is_correct": true
+        },
+        {
+          "text": "oye",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Oír tú form: oyes (i→y between vowels).",
+      "source_cite": "(study guide, p.2-3 / §E)",
+      "cefr_level": null,
+      "tags": [
+        "e",
+        "oir",
+        "derived"
+      ]
+    },
+    {
+      "id": "sp-h-01",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Mi hermano no es madrugador, pero los lunes _____ (despertarse) a las seis y media de la mañana. — Which form completes the sentence? (study guide, p.4 / §H)",
+      "options": [
+        {
+          "text": "se despierto",
+          "is_correct": false
+        },
+        {
+          "text": "se despierta",
+          "is_correct": true
+        },
+        {
+          "text": "despierta",
+          "is_correct": false
+        },
+        {
+          "text": "se despiertan",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Despertarse: e→ie; él = se despierta.",
+      "source_cite": "(study guide, p.4 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "despertarse"
+      ]
+    },
+    {
+      "id": "sp-h-02",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Después de abrir los ojos, él _____ (estirarse) en la cama antes de salir. — Which form completes the sentence? (study guide, p.4 / §H)",
+      "options": [
+        {
+          "text": "se estira",
+          "is_correct": true
+        },
+        {
+          "text": "se estiro",
+          "is_correct": false
+        },
+        {
+          "text": "estira",
+          "is_correct": false
+        },
+        {
+          "text": "se estiran",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Estirarse is regular; él = se estira.",
+      "source_cite": "(study guide, p.4 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "estirarse"
+      ]
+    },
+    {
+      "id": "sp-h-03",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "¿A qué hora _____ (levantarse) usted para tomar una ducha? — Which form completes the sentence? (study guide, p.4 / §H)",
+      "options": [
+        {
+          "text": "te levantas",
+          "is_correct": false
+        },
+        {
+          "text": "me levanto",
+          "is_correct": false
+        },
+        {
+          "text": "levanta",
+          "is_correct": false
+        },
+        {
+          "text": "se levanta",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Usted pairs with se: se levanta.",
+      "source_cite": "(study guide, p.4 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "levantarse",
+        "usted"
+      ]
+    },
+    {
+      "id": "sp-h-04",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Lucía _____ (lavarse) la cara y se cepilla los dientes todos los días. — Which form completes the blank for lavarse? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "me lavo",
+          "is_correct": false
+        },
+        {
+          "text": "se lavan",
+          "is_correct": false
+        },
+        {
+          "text": "se lava",
+          "is_correct": true
+        },
+        {
+          "text": "lava",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Lucía = ella: se lava.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "lavarse"
+      ]
+    },
+    {
+      "id": "sp-h-05",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Lucía se lava la cara y _____ (cepillarse) los dientes todos los días. — Which form completes the blank for cepillarse? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se cepillan",
+          "is_correct": false
+        },
+        {
+          "text": "se cepilla",
+          "is_correct": true
+        },
+        {
+          "text": "te cepillas",
+          "is_correct": false
+        },
+        {
+          "text": "cepilla",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Lucía = ella: se cepilla.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "cepillarse"
+      ]
+    },
+    {
+      "id": "sp-h-06",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Ella _____ (mirarse) en el espejo mientras se peina el pelo. — Which form completes the blank for mirarse? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se mira",
+          "is_correct": true
+        },
+        {
+          "text": "me miro",
+          "is_correct": false
+        },
+        {
+          "text": "se miran",
+          "is_correct": false
+        },
+        {
+          "text": "mira",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ella takes se: se mira.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "mirarse"
+      ]
+    },
+    {
+      "id": "sp-h-07",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Ella se mira en el espejo mientras _____ (peinarse) el pelo. — Which form completes the blank for peinarse? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se peinan",
+          "is_correct": false
+        },
+        {
+          "text": "te peinas",
+          "is_correct": false
+        },
+        {
+          "text": "peina",
+          "is_correct": false
+        },
+        {
+          "text": "se peina",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Ella takes se: se peina.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "peinarse"
+      ]
+    },
+    {
+      "id": "sp-h-08",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Cuando mi abuelo tiene frío por la mañana, él _____ (ponerse) un suéter muy cómodo. — Which form completes the sentence? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se pongo",
+          "is_correct": false
+        },
+        {
+          "text": "se ponen",
+          "is_correct": false
+        },
+        {
+          "text": "se pone",
+          "is_correct": true
+        },
+        {
+          "text": "pone",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Él: se pone. (Yo me pongo is the -g form.)",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "ponerse"
+      ]
+    },
+    {
+      "id": "sp-h-09",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "El estudiante _____ (sentarse) en su silla cuando empieza la clase. — Which form completes the sentence? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se senta",
+          "is_correct": false
+        },
+        {
+          "text": "se sienta",
+          "is_correct": true
+        },
+        {
+          "text": "se sientan",
+          "is_correct": false
+        },
+        {
+          "text": "sienta",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sentarse: e→ie; él = se sienta.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "sentarse"
+      ]
+    },
+    {
+      "id": "sp-h-10",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "Al llegar a casa por la noche, usted _____ (quitarse) la ropa del trabajo. — Which form completes the sentence? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se quita",
+          "is_correct": true
+        },
+        {
+          "text": "te quitas",
+          "is_correct": false
+        },
+        {
+          "text": "se quitan",
+          "is_correct": false
+        },
+        {
+          "text": "quita",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Usted pairs with se: se quita.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "quitarse",
+        "usted"
+      ]
+    },
+    {
+      "id": "sp-h-11",
+      "type": "multiple-choice",
+      "section": "reflexives",
+      "topic": "Reflexive Verbs",
+      "prompt": "¿A qué hora _____ (acostarse) tu mejor amigo normalmente durante la semana? — Which form completes the sentence? (study guide, p.5 / §H)",
+      "options": [
+        {
+          "text": "se acosta",
+          "is_correct": false
+        },
+        {
+          "text": "se acuestan",
+          "is_correct": false
+        },
+        {
+          "text": "acuesta",
+          "is_correct": false
+        },
+        {
+          "text": "se acuesta",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Acostarse: o→ue; él = se acuesta.",
+      "source_cite": "(study guide, p.5 / §H)",
+      "cefr_level": null,
+      "tags": [
+        "h",
+        "acostarse"
+      ]
+    },
+    {
+      "id": "sp-i-01",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "Yo _____ (facturar) mi maleta en el mostrador de la línea aérea. — Which estar + gerund completes the sentence? (study guide, p.5 / §I)",
+      "options": [
+        {
+          "text": "estoy facturado",
+          "is_correct": false
+        },
+        {
+          "text": "estás facturando",
+          "is_correct": false
+        },
+        {
+          "text": "estoy facturando",
+          "is_correct": true
+        },
+        {
+          "text": "estoy facturar",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Yo → estoy; -ar verbs take -ando.",
+      "source_cite": "(study guide, p.5 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "facturar"
+      ]
+    },
+    {
+      "id": "sp-i-02",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "Los pasajeros _____ (hacer) cola para pasar por el control de seguridad. — Which estar + gerund completes the sentence? (study guide, p.5 / §I)",
+      "options": [
+        {
+          "text": "está haciendo",
+          "is_correct": false
+        },
+        {
+          "text": "están haciendo",
+          "is_correct": true
+        },
+        {
+          "text": "están hacendo",
+          "is_correct": false
+        },
+        {
+          "text": "están hecho",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Plural → están; hacer → haciendo.",
+      "source_cite": "(study guide, p.5 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "hacer"
+      ]
+    },
+    {
+      "id": "sp-i-03",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "El taxista _____ (poner) el equipaje de mano en el baúl del taxi. — Which estar + gerund completes the sentence? (study guide, p.5 / §I)",
+      "options": [
+        {
+          "text": "está poniendo",
+          "is_correct": true
+        },
+        {
+          "text": "están poniendo",
+          "is_correct": false
+        },
+        {
+          "text": "está ponendo",
+          "is_correct": false
+        },
+        {
+          "text": "está puesto",
+          "is_correct": false
+        }
+      ],
+      "explanation": "El taxista is singular → está; poner → poniendo.",
+      "source_cite": "(study guide, p.5 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "poner"
+      ]
+    },
+    {
+      "id": "sp-i-04",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "Nosotros _____ (esperar) el número del vuelo en la puerta de salida. — Which estar + gerund completes the sentence? (study guide, p.5 / §I)",
+      "options": [
+        {
+          "text": "estoy esperando",
+          "is_correct": false
+        },
+        {
+          "text": "estamos esperamos",
+          "is_correct": false
+        },
+        {
+          "text": "estamos esperado",
+          "is_correct": false
+        },
+        {
+          "text": "estamos esperando",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Nosotros → estamos; esperar → esperando.",
+      "source_cite": "(study guide, p.5 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "esperar"
+      ]
+    },
+    {
+      "id": "sp-i-05",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "¿Por qué _____ (salir) tú tarde hacia el aeropuerto? — Which estar + gerund completes the sentence? (study guide, p.5 / §I)",
+      "options": [
+        {
+          "text": "estoy saliendo",
+          "is_correct": false
+        },
+        {
+          "text": "estás salendo",
+          "is_correct": false
+        },
+        {
+          "text": "estás saliendo",
+          "is_correct": true
+        },
+        {
+          "text": "estás salido",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tú → estás; -ir verbs take -iendo: saliendo.",
+      "source_cite": "(study guide, p.5 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "salir"
+      ]
+    },
+    {
+      "id": "sp-i-06",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "La agente _____ (mostrar) la tarjeta de embarque y el pasaporte al pasajero. — Which estar + gerund completes the sentence? (study guide, p.6 / §I)",
+      "options": [
+        {
+          "text": "están mostrando",
+          "is_correct": false
+        },
+        {
+          "text": "está mostrando",
+          "is_correct": true
+        },
+        {
+          "text": "está mostrado",
+          "is_correct": false
+        },
+        {
+          "text": "está mostrar",
+          "is_correct": false
+        }
+      ],
+      "explanation": "La agente is singular → está; mostrar → mostrando.",
+      "source_cite": "(study guide, p.6 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "mostrar"
+      ]
+    },
+    {
+      "id": "sp-i-07",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "¡Mira por la ventanilla! El avión _____ (despegar) de la pista ahora mismo. — Which estar + gerund completes the sentence? (study guide, p.6 / §I)",
+      "options": [
+        {
+          "text": "está despegando",
+          "is_correct": true
+        },
+        {
+          "text": "están despegando",
+          "is_correct": false
+        },
+        {
+          "text": "está despegado",
+          "is_correct": false
+        },
+        {
+          "text": "está despegar",
+          "is_correct": false
+        }
+      ],
+      "explanation": "El avión is singular → está; despegar → despegando.",
+      "source_cite": "(study guide, p.6 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "despegar"
+      ]
+    },
+    {
+      "id": "sp-i-08",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "Yo _____ (traer) mi billete electrónico en el teléfono. — Which estar + gerund completes the sentence? (study guide, p.6 / §I)",
+      "options": [
+        {
+          "text": "estoy traendo",
+          "is_correct": false
+        },
+        {
+          "text": "estás trayendo",
+          "is_correct": false
+        },
+        {
+          "text": "estoy traído",
+          "is_correct": false
+        },
+        {
+          "text": "estoy trayendo",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Traer → trayendo (i→y between vowels).",
+      "source_cite": "(study guide, p.6 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "traer"
+      ]
+    },
+    {
+      "id": "sp-i-09",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "Los asistentes de vuelo _____ (pasar) por el pasillo para dar el servicio. — Which estar + gerund completes the sentence? (study guide, p.6 / §I)",
+      "options": [
+        {
+          "text": "está pasando",
+          "is_correct": false
+        },
+        {
+          "text": "están pasado",
+          "is_correct": false
+        },
+        {
+          "text": "están pasando",
+          "is_correct": true
+        },
+        {
+          "text": "están pasan",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Plural → están; pasar → pasando.",
+      "source_cite": "(study guide, p.6 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "pasar"
+      ]
+    },
+    {
+      "id": "sp-i-10",
+      "type": "multiple-choice",
+      "section": "progressive",
+      "topic": "Present Progressive",
+      "prompt": "El vuelo internacional procedente de Quito _____ (venir) con un retraso de veinte minutos. — Which estar + gerund completes the sentence? (study guide, p.6 / §I)",
+      "options": [
+        {
+          "text": "están viniendo",
+          "is_correct": false
+        },
+        {
+          "text": "está viniendo",
+          "is_correct": true
+        },
+        {
+          "text": "está vieniendo",
+          "is_correct": false
+        },
+        {
+          "text": "está venido",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Venir → viniendo (stem e→i in the gerund); El vuelo is singular → está.",
+      "source_cite": "(study guide, p.6 / §I)",
+      "cefr_level": null,
+      "tags": [
+        "i",
+        "venir"
+      ]
+    },
+    {
+      "id": "sp-j-01",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: \"Todos los lunes, ella se despierta a las cinco y media, se estira en la cama y se levanta rápidamente.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"Sofía no es madrugadora y se levanta muy tarde.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": false
+        },
+        {
+          "text": "Falso",
+          "is_correct": true
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Falso. The reading says Sofía es muy madrugadora (an early riser): she wakes at 5:30 and gets up quickly.",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "reflexives",
+        "routine"
+      ]
+    },
+    {
+      "id": "sp-j-02",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: \"Como hoy tiene frío, se pone un suéter cómodo antes de salir de casa.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"Ella se pone un suéter porque tiene calor.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": false
+        },
+        {
+          "text": "Falso",
+          "is_correct": true
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Falso. She puts on a sweater because she is cold (tiene frío), not hot (tiene calor).",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "tener-expressions",
+        "clothing"
+      ]
+    },
+    {
+      "id": "sp-j-03",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: \"En este momento, Sofía está viniendo al aeropuerto en taxi. El taxista pone la maleta grande en el baúl y Sofía trae su equipaje de mano consigo.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"El taxista pone la maleta grande en el baúl del taxi.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": true
+        },
+        {
+          "text": "Falso",
+          "is_correct": false
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cierto. The reading states the taxi driver puts the big suitcase in the baúl (trunk).",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "travel-vocab"
+      ]
+    },
+    {
+      "id": "sp-j-04",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: \"Al llegar, ella hace cola en el mostrador de la línea aérea para facturar su maleta y mostrar su pasaporte y su billete electrónico.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"En el mostrador, Sofía muestra su pasaporte y su billete electrónico.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": true
+        },
+        {
+          "text": "Falso",
+          "is_correct": false
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cierto. At the check-in counter she checks her bag and shows her passport and e-ticket.",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "airport"
+      ]
+    },
+    {
+      "id": "sp-j-05",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: La agente le dice: \"Su vuelo internacional con destino a Madrid sale de la puerta de salida 9 a tiempo.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"El vuelo de Sofía tiene un retraso en la pista.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": false
+        },
+        {
+          "text": "Falso",
+          "is_correct": true
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Falso. The agent says the flight leaves from gate 9 a tiempo (on time); there is no delay.",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "airport",
+        "a-tiempo"
+      ]
+    },
+    {
+      "id": "sp-j-06",
+      "type": "multiple-choice",
+      "section": "reading",
+      "topic": "Reading — Cierto/Falso",
+      "prompt": "Lectura «El viaje de Sofía»: \"Ahora mismo, los pasajeros están abordando el avión. Sofía se sienta en su asiento al lado de la ventanilla y pone su equipaje de mano debajo del asiento.\" Según la lectura, ¿la siguiente oración es cierta o falsa? \"A bordo del avión, Sofía se sienta en el pasillo.\" (study guide, pp.6–7 / §J)",
+      "options": [
+        {
+          "text": "Cierto",
+          "is_correct": false
+        },
+        {
+          "text": "Falso",
+          "is_correct": true
+        },
+        {
+          "text": "Parcialmente cierto",
+          "is_correct": false
+        },
+        {
+          "text": "No se puede saber",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Falso. Sofía sits in her seat by the window (al lado de la ventanilla), not in the aisle (el pasillo).",
+      "source_cite": "(study guide, pp.6–7 / §J)",
+      "cefr_level": null,
+      "tags": [
+        "reading",
+        "cierto-falso",
+        "airplane",
+        "reflexives"
+      ]
+    },
+    {
+      "id": "sp-k-01",
+      "type": "multiple-choice",
+      "section": "practice-mc",
+      "topic": "Practice Multiple Choice",
+      "prompt": "Choose the word that correctly completes the sentence: Para entrar a otro país, siempre necesitas mostrar tu _____. (study guide, p.7 / §K)",
+      "options": [
+        {
+          "text": "maleta",
+          "is_correct": false
+        },
+        {
+          "text": "pasaporte",
+          "is_correct": true
+        },
+        {
+          "text": "señal de no fumar",
+          "is_correct": false
+        },
+        {
+          "text": "pista",
+          "is_correct": false
+        }
+      ],
+      "explanation": "To enter another country you must show your passport (pasaporte).",
+      "source_cite": "(study guide, p.7 / §K)",
+      "cefr_level": null,
+      "tags": [
+        "travel-vocab",
+        "airport"
+      ]
+    },
+    {
+      "id": "sp-k-02",
+      "type": "multiple-choice",
+      "section": "practice-mc",
+      "topic": "Practice Multiple Choice",
+      "prompt": "Choose the word that correctly completes the sentence: El taxista abre _____ del taxi para poner nuestras maletas. (study guide, p.7 / §K)",
+      "options": [
+        {
+          "text": "el mostrador",
+          "is_correct": false
+        },
+        {
+          "text": "la puerta de salida",
+          "is_correct": false
+        },
+        {
+          "text": "el baúl",
+          "is_correct": true
+        },
+        {
+          "text": "el compartimiento superior",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The taxi driver opens the baúl (trunk) to put the suitcases in.",
+      "source_cite": "(study guide, p.7 / §K)",
+      "cefr_level": null,
+      "tags": [
+        "travel-vocab",
+        "taxi"
+      ]
+    },
+    {
+      "id": "sp-k-03",
+      "type": "multiple-choice",
+      "section": "practice-mc",
+      "topic": "Practice Multiple Choice",
+      "prompt": "Choose the word that correctly completes the sentence: Cuando el avión llega al final del viaje, el piloto _____ con mucho cuidado. (study guide, p.7 / §K)",
+      "options": [
+        {
+          "text": "aterriza",
+          "is_correct": true
+        },
+        {
+          "text": "despega",
+          "is_correct": false
+        },
+        {
+          "text": "aborda",
+          "is_correct": false
+        },
+        {
+          "text": "factura",
+          "is_correct": false
+        }
+      ],
+      "explanation": "At the end of the trip the pilot lands the plane (aterriza); despega = takes off.",
+      "source_cite": "(study guide, p.7 / §K)",
+      "cefr_level": null,
+      "tags": [
+        "travel-vocab",
+        "airplane",
+        "verbs"
+      ]
+    },
+    {
+      "id": "sp-k-04",
+      "type": "multiple-choice",
+      "section": "practice-mc",
+      "topic": "Practice Multiple Choice",
+      "prompt": "Choose the word that correctly completes the sentence: Si llegas al aeropuerto a la hora correcta, llegas _____. (study guide, p.8 / §K)",
+      "options": [
+        {
+          "text": "tarde",
+          "is_correct": false
+        },
+        {
+          "text": "a tiempo",
+          "is_correct": true
+        },
+        {
+          "text": "debajo de",
+          "is_correct": false
+        },
+        {
+          "text": "con destino a",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Arriving at the correct time means arriving a tiempo (on time).",
+      "source_cite": "(study guide, p.8 / §K)",
+      "cefr_level": null,
+      "tags": [
+        "travel-vocab",
+        "a-tiempo"
+      ]
+    },
+    {
+      "id": "sp-k-05",
+      "type": "multiple-choice",
+      "section": "practice-mc",
+      "topic": "Practice Multiple Choice",
+      "prompt": "Choose the word that correctly completes the sentence: Si hay veinte personas delante de ti en el mostrador, tienes que _____. (study guide, p.8 / §K)",
+      "options": [
+        {
+          "text": "hacer cola",
+          "is_correct": true
+        },
+        {
+          "text": "despegar",
+          "is_correct": false
+        },
+        {
+          "text": "poner el suéter",
+          "is_correct": false
+        },
+        {
+          "text": "abrochar el cinturón",
+          "is_correct": false
+        }
+      ],
+      "explanation": "With people ahead of you at the counter you have to hacer cola (wait in line).",
+      "source_cite": "(study guide, p.8 / §K)",
+      "cefr_level": null,
+      "tags": [
+        "travel-vocab",
+        "airport"
+      ]
+    }
+  ]
+}

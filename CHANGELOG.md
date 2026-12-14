@@ -11,6 +11,7 @@ Most recent changes at the top.
 - Algebra 2: add **xy coordinate-plane** graph-match cards for Q48–49 (lines) and Q53–54 (systems)
 - Drill: **After answer** Wait / 2s / 3s / 5s / 7s auto-advance (remembers choice; Next still skips wait)
 - **2026 Fall English** (159 Qs) — Crucible & Animal Farm; guide + expanded factual character/plot; Part IV practice MC
+- **2026 Fall Spanish** — Español 2 midterm first pass (vocab, present/reflexive/progressive, reading T/F, practice MC; picture ID deferred)
 
 ## v0.7 — 2026-12-12
 - **2026 Fall Chemistry** (47 Qs) — Semester 1 exam review from Kami TE keyed worksheet
