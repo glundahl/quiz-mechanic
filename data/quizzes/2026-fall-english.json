@@ -1,0 +1,5260 @@
+{
+  "id": "f2026en",
+  "filename": "2026-fall-english",
+  "title": "2026 Fall English",
+  "subtitle": "Grade 11 Midterm · The Crucible & Animal Farm",
+  "subject": "English",
+  "badge": "2026 Fall",
+  "accent_color": "#a371f7",
+  "disable_option_shuffle": false,
+  "sections": [
+    {
+      "key": "crucible-context",
+      "label": "Crucible — Context",
+      "color": "#58a6ff"
+    },
+    {
+      "key": "crucible-characters",
+      "label": "Crucible — Characters",
+      "color": "#79c0ff"
+    },
+    {
+      "key": "crucible-plot",
+      "label": "Crucible — Plot & Actions",
+      "color": "#a371f7"
+    },
+    {
+      "key": "crucible-practice",
+      "label": "Crucible — Practice MC",
+      "color": "#d2a8ff"
+    },
+    {
+      "key": "af-allegory",
+      "label": "Animal Farm — Allegory (as labeled)",
+      "color": "#3fb950"
+    },
+    {
+      "key": "af-characters",
+      "label": "Animal Farm — Characters",
+      "color": "#7ee787"
+    },
+    {
+      "key": "af-plot",
+      "label": "Animal Farm — Plot & Actions",
+      "color": "#e3b341"
+    },
+    {
+      "key": "af-practice",
+      "label": "Animal Farm — Practice MC",
+      "color": "#f0883e"
+    },
+    {
+      "key": "compare",
+      "label": "Comparing the Works",
+      "color": "#ff7b72"
+    }
+  ],
+  "questions": [
+    {
+      "id": "en-cc-01",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, where and when is The Crucible set? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Boston, Massachusetts, in 1776",
+          "is_correct": false
+        },
+        {
+          "text": "Salem, Massachusetts, in 1692",
+          "is_correct": true
+        },
+        {
+          "text": "Salem, Massachusetts, in 1950",
+          "is_correct": false
+        },
+        {
+          "text": "Plymouth, Massachusetts, in 1620",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the play is set in Salem, Massachusetts, in 1692, during a period of intense religious belief, social tension, fear, and suspicion.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "setting"
+      ]
+    },
+    {
+      "id": "en-cc-02",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what did Puritan society emphasize and believe about the Devil? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Religious conformity, and that the Devil could work through people",
+          "is_correct": true
+        },
+        {
+          "text": "Free speech, and that the Devil was only a story",
+          "is_correct": false
+        },
+        {
+          "text": "Scientific reasoning, and that the Devil could not exist",
+          "is_correct": false
+        },
+        {
+          "text": "Trade and farming, and that the Devil lived in the forest only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide states Puritan society emphasized religious conformity and believed the Devil could work through people, which made accusations especially dangerous.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "puritan"
+      ]
+    },
+    {
+      "id": "en-cc-03",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, when a group of girls in Salem is questioned about their strange behavior and some accuse others of witchcraft, what kind of evidence does the court treat as proof? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Only signed legal documents",
+          "is_correct": false
+        },
+        {
+          "text": "Only testimony from Reverend Hale",
+          "is_correct": false
+        },
+        {
+          "text": "Spectral or invisible evidence",
+          "is_correct": true
+        },
+        {
+          "text": "Only physical objects found in the forest",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the court treats spectral (invisible) evidence as proof, which is why the accusations spread.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "spectral-evidence"
+      ]
+    },
+    {
+      "id": "en-cc-04",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, which fear marked the Second Red Scare of the 1940s–1950s that The Crucible connects to? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Fear of foreign invasion by sea",
+          "is_correct": false
+        },
+        {
+          "text": "Fear of a witch cult in New England",
+          "is_correct": false
+        },
+        {
+          "text": "Fear of an economic collapse of farms",
+          "is_correct": false
+        },
+        {
+          "text": "Fear of the spread of communism and Soviet influence",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says that during the Cold War many Americans feared the spread of communism and Soviet influence; this period is the Second Red Scare.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "mccarthyism"
+      ]
+    },
+    {
+      "id": "en-cc-05",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what was Senator Joseph McCarthy known for? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Public accusations that people in government and other institutions were communists or communist sympathizers, many poorly supported",
+          "is_correct": true
+        },
+        {
+          "text": "Leading the Salem court during the witch trials",
+          "is_correct": false
+        },
+        {
+          "text": "Writing The Crucible as an allegory",
+          "is_correct": false
+        },
+        {
+          "text": "Defending accused people by proving their evidence was false",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says McCarthy became known for public accusations that people were communists or sympathizers, and many accusations were poorly supported or unsubstantiated.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "mccarthyism"
+      ]
+    },
+    {
+      "id": "en-cc-06",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what did investigations and hearings such as those of the House Un-American Activities Committee (HUAC) do to people? (study guide, p.1)",
+      "options": [
+        {
+          "text": "They protected people from losing their jobs",
+          "is_correct": false
+        },
+        {
+          "text": "They pressured people to answer questions about political beliefs and associations and sometimes to name others",
+          "is_correct": true
+        },
+        {
+          "text": "They ended the Cold War",
+          "is_correct": false
+        },
+        {
+          "text": "They awarded people for loyalty to Salem",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says HUAC-style hearings pressured people to answer questions about political beliefs and associations and sometimes name others.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "huac"
+      ]
+    },
+    {
+      "id": "en-cc-07",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, who wrote The Crucible, and when? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Joseph McCarthy, in the late 1600s",
+          "is_correct": false
+        },
+        {
+          "text": "George Orwell, in the 1940s",
+          "is_correct": false
+        },
+        {
+          "text": "Arthur Miller, in the early 1950s",
+          "is_correct": true
+        },
+        {
+          "text": "Arthur Miller, in 1692",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide states Arthur Miller wrote The Crucible in the early 1950s.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "author"
+      ]
+    },
+    {
+      "id": "en-cc-08",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what is an allegory? (study guide, p.1)",
+      "options": [
+        {
+          "text": "A true, word-for-word record of a real historical event",
+          "is_correct": false
+        },
+        {
+          "text": "A speech given by a judge in a court",
+          "is_correct": false
+        },
+        {
+          "text": "A poem about nature and the forest",
+          "is_correct": false
+        },
+        {
+          "text": "A story in which characters and events represent broader ideas or real-world situations",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide defines an allegory as a story in which characters and events represent broader ideas or real-world situations; it adds that Salem is not a one-to-one recreation of 1950s America.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "allegory"
+      ]
+    },
+    {
+      "id": "en-cc-09",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, which of the following contribute to the escalation of accusations in Salem? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Personal grudges, land disputes, jealousy, and the desire to protect one's reputation",
+          "is_correct": true
+        },
+        {
+          "text": "A shortage of ministers, a harsh winter, and a lost shipment",
+          "is_correct": false
+        },
+        {
+          "text": "Foreign invasion, new taxes, and a royal decree",
+          "is_correct": false
+        },
+        {
+          "text": "A printing-press dispute and a disagreement over school lessons",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide lists fear, personal grudges, land disputes, jealousy, and the desire to protect one's reputation as contributing to escalation.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "salem"
+      ]
+    },
+    {
+      "id": "en-cc-10",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what were the historical results of the Salem witch trials? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Only fines for the accused",
+          "is_correct": false
+        },
+        {
+          "text": "Executions and imprisonment",
+          "is_correct": true
+        },
+        {
+          "text": "A new court was founded by Miller",
+          "is_correct": false
+        },
+        {
+          "text": "The trials ended before anyone was punished",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the historical trials led to executions and imprisonment.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "salem"
+      ]
+    },
+    {
+      "id": "en-cc-11",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, how does Miller treat the real events of the Salem witch trials in the play? (study guide, p.1)",
+      "options": [
+        {
+          "text": "He copies every date and detail exactly",
+          "is_correct": false
+        },
+        {
+          "text": "He leaves out all real people",
+          "is_correct": false
+        },
+        {
+          "text": "He changes some details, compresses timelines, and creates dramatic scenes",
+          "is_correct": true
+        },
+        {
+          "text": "He sets the play in the 1950s",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the play is based on real events, but Miller changes some details, compresses timelines, and creates dramatic scenes.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "miller"
+      ]
+    },
+    {
+      "id": "en-cc-12",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, what could happen to people during McCarthyism even without proof of wrongdoing? (study guide, p.1)",
+      "options": [
+        {
+          "text": "They were given official honors",
+          "is_correct": false
+        },
+        {
+          "text": "They were automatically hanged",
+          "is_correct": false
+        },
+        {
+          "text": "They were elected to HUAC",
+          "is_correct": false
+        },
+        {
+          "text": "They could lose jobs, be blacklisted, or face public humiliation and damaged reputations",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says people could lose jobs, be blacklisted, face public humiliation, or have their reputations damaged even without proof.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "mccarthyism"
+      ]
+    },
+    {
+      "id": "en-cc-13",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide's list of symbols in The Crucible, what does the forest represent? (study guide, p.3)",
+      "options": [
+        {
+          "text": "A space outside strict Puritan control",
+          "is_correct": true
+        },
+        {
+          "text": "The court's power",
+          "is_correct": false
+        },
+        {
+          "text": "The poppet's owner",
+          "is_correct": false
+        },
+        {
+          "text": "The jail where the accused are held",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide's symbols list says the forest represents a space outside strict Puritan control.",
+      "source_cite": "(study guide, p.3)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-cc-14",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide's list of symbols, what does Proctor's signed confession represent? (study guide, p.3)",
+      "options": [
+        {
+          "text": "The court's authority",
+          "is_correct": false
+        },
+        {
+          "text": "The conflict between survival and integrity",
+          "is_correct": true
+        },
+        {
+          "text": "Abigail's victory",
+          "is_correct": false
+        },
+        {
+          "text": "Elizabeth's protective lie",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the signed confession represents the conflict between survival and integrity.",
+      "source_cite": "(study guide, p.3)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-cc-15",
+      "type": "multiple-choice",
+      "section": "crucible-context",
+      "topic": "Crucible — Context",
+      "prompt": "According to the study guide, which example illustrates situational irony in The Crucible? (study guide, p.3)",
+      "options": [
+        {
+          "text": "Abigail dances in the forest",
+          "is_correct": false
+        },
+        {
+          "text": "Danforth refuses to postpone executions",
+          "is_correct": false
+        },
+        {
+          "text": "Elizabeth's lie, meant to defend Proctor, harms him",
+          "is_correct": true
+        },
+        {
+          "text": "Hale arrives to investigate",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide gives Elizabeth's lie harming Proctor as its example of situational irony (efforts to defend truth producing the opposite result).",
+      "source_cite": "(study guide, p.3)",
+      "cefr_level": null,
+      "tags": [
+        "context",
+        "literary-techniques"
+      ]
+    },
+    {
+      "id": "en-ch-01",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is a farmer whose affair with Abigail fuels the conflict? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Giles Corey",
+          "is_correct": false
+        },
+        {
+          "text": "John Proctor",
+          "is_correct": true
+        },
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Thomas Putnam",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes John Proctor as the farmer whose affair with Abigail fuels the conflict.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "proctor"
+      ]
+    },
+    {
+      "id": "en-ch-02",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Elizabeth Proctor in relation to John Proctor? (study guide, p.2)",
+      "options": [
+        {
+          "text": "His wife",
+          "is_correct": true
+        },
+        {
+          "text": "His servant",
+          "is_correct": false
+        },
+        {
+          "text": "His niece",
+          "is_correct": false
+        },
+        {
+          "text": "His judge",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Elizabeth as John's wife.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "elizabeth",
+        "relationship"
+      ]
+    },
+    {
+      "id": "en-ch-03",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which young woman had an affair with John Proctor? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Betty Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail Williams",
+          "is_correct": true
+        },
+        {
+          "text": "Ann Putnam",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Abigail Williams is the manipulative young woman who had an affair with John.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "abigail",
+        "relationship"
+      ]
+    },
+    {
+      "id": "en-ch-04",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, how is Abigail Williams related to Reverend Parris? (study guide, p.1)",
+      "options": [
+        {
+          "text": "She is his wife",
+          "is_correct": false
+        },
+        {
+          "text": "She is his daughter",
+          "is_correct": false
+        },
+        {
+          "text": "She is his servant",
+          "is_correct": false
+        },
+        {
+          "text": "She is his niece",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The study guide calls Abigail 'Parris's niece' (Act I summary). Betty is his daughter.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "abigail",
+        "parris",
+        "relationship"
+      ]
+    },
+    {
+      "id": "en-ch-05",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, how does Abigail use fear and accusations, according to the guide? (study guide, p.2)",
+      "options": [
+        {
+          "text": "To gain power and remove Elizabeth",
+          "is_correct": true
+        },
+        {
+          "text": "To protect Rebecca Nurse",
+          "is_correct": false
+        },
+        {
+          "text": "To help Hale end the trials",
+          "is_correct": false
+        },
+        {
+          "text": "To clear Giles Corey's name",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Abigail uses fear and accusations to gain power and remove Elizabeth.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "abigail",
+        "elizabeth"
+      ]
+    },
+    {
+      "id": "en-ch-06",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is Salem's minister, deeply concerned with his reputation, position, and authority? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Reverend Hale",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris",
+          "is_correct": true
+        },
+        {
+          "text": "Deputy Governor Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "John Proctor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Reverend Parris as Salem's minister who is deeply concerned with his reputation, position, and authority.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "parris"
+      ]
+    },
+    {
+      "id": "en-ch-07",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is a minister and witchcraft expert who arrives confident in the court but later recognizes the injustice? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey",
+          "is_correct": false
+        },
+        {
+          "text": "Deputy Governor Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Hale",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide describes Reverend Hale this way.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "hale"
+      ]
+    },
+    {
+      "id": "en-ch-08",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is the powerful judge who prioritizes the court's authority and refuses to admit it may be wrong? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Deputy Governor Danforth",
+          "is_correct": true
+        },
+        {
+          "text": "Reverend Hale",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Thomas Putnam",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Deputy Governor Danforth this way.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "danforth"
+      ]
+    },
+    {
+      "id": "en-ch-09",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Mary Warren? (study guide, p.2)",
+      "options": [
+        {
+          "text": "A member of the Putnam family",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris's daughter",
+          "is_correct": false
+        },
+        {
+          "text": "The Proctor family's servant who joins the court proceedings",
+          "is_correct": true
+        },
+        {
+          "text": "A judge on the court",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Mary Warren as the Proctor family's servant who joins the court proceedings but cannot withstand the girls' pressure.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "mary-warren"
+      ]
+    },
+    {
+      "id": "en-ch-10",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is a respected, wise woman whose goodness does not protect her from accusation? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Ann Putnam",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail Williams",
+          "is_correct": false
+        },
+        {
+          "text": "Elizabeth Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide describes Rebecca Nurse as respected and wise, but her goodness does not protect her from accusation.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "rebecca-nurse"
+      ]
+    },
+    {
+      "id": "en-ch-11",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who are Thomas and Ann Putnam, according to the guide? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Characters who use the crisis in ways connected to grief, resentment, status, and personal interests",
+          "is_correct": true
+        },
+        {
+          "text": "The judges who run the court",
+          "is_correct": false
+        },
+        {
+          "text": "Servants in the Proctor household",
+          "is_correct": false
+        },
+        {
+          "text": "Two girls accused of witchcraft in the forest",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Thomas and Ann Putnam use the crisis in ways connected to grief, resentment, status, and personal interests.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "putnams"
+      ]
+    },
+    {
+      "id": "en-ch-12",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which outspoken farmer challenges the court and is pressed to reveal the source of evidence against another person? (study guide, p.2)",
+      "options": [
+        {
+          "text": "John Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey",
+          "is_correct": true
+        },
+        {
+          "text": "Thomas Putnam",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Giles Corey as an outspoken farmer who challenges the court and is pressed to reveal the source of evidence against another person.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "giles-corey"
+      ]
+    },
+    {
+      "id": "en-ch-13",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character confesses under pressure in Act I and names others? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Betty",
+          "is_correct": false
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Tituba",
+          "is_correct": true
+        },
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Act I summary says that under pressure, Tituba confesses and names others.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "tituba"
+      ]
+    },
+    {
+      "id": "en-ch-14",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is the character Betty, according to the guide? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Proctor's wife",
+          "is_correct": false
+        },
+        {
+          "text": "A servant of Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "A member of the court",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris's daughter",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The Act I summary says Reverend Parris discovers 'his daughter Betty' and other girls behaving strangely after dancing in the forest.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "betty",
+        "parris"
+      ]
+    },
+    {
+      "id": "en-ch-15",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, whose household does Tituba serve? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Reverend Parris's",
+          "is_correct": true
+        },
+        {
+          "text": "John Proctor's",
+          "is_correct": false
+        },
+        {
+          "text": "Thomas Putnam's",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey's",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Tituba is the enslaved woman from Barbados in Reverend Parris's household.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "tituba",
+        "parris",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-16",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which girl is the Putnams' servant and one of Abigail's friends among the accusers? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Mercy Lewis",
+          "is_correct": true
+        },
+        {
+          "text": "Betty Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Susanna Walcott",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mercy Lewis is the Putnams' servant and one of the girls who accuse others.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "mercy-lewis",
+        "putnams",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-17",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Ezekiel Cheever? (The Crucible, Act II — beyond study guide)",
+      "options": [
+        {
+          "text": "A judge on the court",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail's uncle",
+          "is_correct": false
+        },
+        {
+          "text": "A clerk of the court who arrives to arrest Elizabeth",
+          "is_correct": true
+        },
+        {
+          "text": "Rebecca Nurse's husband",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Cheever is the clerk of the court who arrives at the Proctor home with a warrant for Elizabeth.",
+      "source_cite": "(The Crucible, Act II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "cheever",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-18",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Marshal Herrick? (The Crucible, Acts II and IV — beyond study guide)",
+      "options": [
+        {
+          "text": "Reverend Parris's brother",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey's neighbor",
+          "is_correct": false
+        },
+        {
+          "text": "A girl who accuses others",
+          "is_correct": false
+        },
+        {
+          "text": "An officer of the court who carries out arrests and watches the prisoners",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Herrick is the marshal who accompanies Cheever to the Proctor home and later guards the prisoners.",
+      "source_cite": "(The Crucible, Acts II and IV — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "herrick",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-19",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which judge sits with Deputy Governor Danforth on the court? (The Crucible, Act III — beyond study guide)",
+      "options": [
+        {
+          "text": "Judge Hathorne",
+          "is_correct": true
+        },
+        {
+          "text": "Judge Sewall",
+          "is_correct": false
+        },
+        {
+          "text": "Judge Cheever",
+          "is_correct": false
+        },
+        {
+          "text": "Judge Herrick",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Judge Hathorne sits alongside Danforth in the court scenes.",
+      "source_cite": "(The Crucible, Act III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "hathorne",
+        "danforth",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-20",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Martha Corey in relation to Giles Corey? (The Crucible, Acts I–II — beyond study guide)",
+      "options": [
+        {
+          "text": "His daughter",
+          "is_correct": false
+        },
+        {
+          "text": "His wife",
+          "is_correct": true
+        },
+        {
+          "text": "His servant",
+          "is_correct": false
+        },
+        {
+          "text": "His sister",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Martha Corey is Giles Corey's wife; she is accused of witchcraft and arrested.",
+      "source_cite": "(The Crucible, Acts I–II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "martha-corey",
+        "giles-corey",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-21",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Francis Nurse in relation to Rebecca Nurse? (The Crucible, Acts II–III — beyond study guide)",
+      "options": [
+        {
+          "text": "Her brother",
+          "is_correct": false
+        },
+        {
+          "text": "Her son",
+          "is_correct": false
+        },
+        {
+          "text": "Her husband",
+          "is_correct": true
+        },
+        {
+          "text": "Her judge",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Francis Nurse is Rebecca Nurse's husband.",
+      "source_cite": "(The Crucible, Acts II–III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "francis-nurse",
+        "rebecca-nurse",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-22",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, who is Ruth Putnam in relation to Thomas and Ann Putnam? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Their servant",
+          "is_correct": false
+        },
+        {
+          "text": "Their niece",
+          "is_correct": false
+        },
+        {
+          "text": "Their sister",
+          "is_correct": false
+        },
+        {
+          "text": "Their daughter",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Ruth Putnam is the Putnams' daughter, one of the girls affected in Act I.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "ruth-putnam",
+        "putnams",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-23",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character has lost seven infant children? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Ann Putnam",
+          "is_correct": true
+        },
+        {
+          "text": "Elizabeth Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": false
+        },
+        {
+          "text": "Martha Corey",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ann Putnam has lost seven babies; the guide notes the Putnams use the crisis in ways connected to grief and personal interests.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "ann-putnam",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-24",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, what was Abigail Williams's earlier connection to the Proctor household? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "She was Elizabeth's sister",
+          "is_correct": false
+        },
+        {
+          "text": "She worked in the Proctor household as a servant before Elizabeth dismissed her",
+          "is_correct": true
+        },
+        {
+          "text": "She was Proctor's cousin",
+          "is_correct": false
+        },
+        {
+          "text": "She was the Proctors' landlord",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Abigail had worked in the Proctor household; Elizabeth dismissed her after suspecting the affair.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "abigail",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-25",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, what is Reverend Hale's role when he first arrives in Salem? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "A farmer and neighbor of Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "The jailer of Salem",
+          "is_correct": false
+        },
+        {
+          "text": "A clerk who keeps the court records",
+          "is_correct": false
+        },
+        {
+          "text": "A minister from Beverly, called to examine for witchcraft",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Reverend John Hale is a minister from Beverly, known as an expert in witchcraft, called to Salem.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "hale",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ch-26",
+      "type": "multiple-choice",
+      "section": "crucible-characters",
+      "topic": "Crucible — Characters",
+      "prompt": "In The Crucible, which character is arrested for contempt of court after refusing to name the person who gave him information? (The Crucible, Act III — beyond study guide)",
+      "options": [
+        {
+          "text": "Thomas Putnam",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey",
+          "is_correct": true
+        },
+        {
+          "text": "John Proctor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Giles Corey refuses to name who gave him information, and is arrested for contempt of court.",
+      "source_cite": "(The Crucible, Act III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "giles-corey",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-01",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I of The Crucible, what does Reverend Parris discover about his daughter Betty and other girls? (study guide, p.1)",
+      "options": [
+        {
+          "text": "They were dancing in the forest and are behaving strangely afterward",
+          "is_correct": true
+        },
+        {
+          "text": "They were stealing from the court",
+          "is_correct": false
+        },
+        {
+          "text": "They were hiding Rebecca Nurse",
+          "is_correct": false
+        },
+        {
+          "text": "They were testifying against Proctor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The Act I summary says Parris discovers Betty and other girls behaving strangely after they were found dancing in the forest.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "forest"
+      ]
+    },
+    {
+      "id": "en-cp-02",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I, which character tries to control the other girls and conceal what happened? (study guide, p.1)",
+      "options": [
+        {
+          "text": "Betty",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail Williams",
+          "is_correct": true
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Ann Putnam",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Abigail Williams, Parris's niece, tries to control the other girls and conceal what happened.",
+      "source_cite": "(study guide, p.1)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "abigail"
+      ]
+    },
+    {
+      "id": "en-cp-03",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I, who arrives to investigate the possibility of witchcraft? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Deputy Governor Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "Cheever",
+          "is_correct": false
+        },
+        {
+          "text": "Reverend Hale",
+          "is_correct": true
+        },
+        {
+          "text": "Giles Corey",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the Putnams encourage the witchcraft explanation while Reverend Hale arrives to investigate.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "hale"
+      ]
+    },
+    {
+      "id": "en-cp-04",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I, who confesses under pressure and names others, helping set the trials in motion? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Tituba",
+          "is_correct": true
+        },
+        {
+          "text": "Elizabeth Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": false
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says that under pressure, Tituba confesses and names others; Abigail and Betty then begin accusing people.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "tituba"
+      ]
+    },
+    {
+      "id": "en-cp-05",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, which character returns from court and gives Elizabeth Proctor a poppet (doll)? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Abigail Williams",
+          "is_correct": false
+        },
+        {
+          "text": "Betty Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": true
+        },
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Mary Warren returns from court and gives Elizabeth a poppet.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "poppet"
+      ]
+    },
+    {
+      "id": "en-cp-06",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, who arrives to arrest Elizabeth Proctor? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Cheever",
+          "is_correct": true
+        },
+        {
+          "text": "Reverend Hale alone",
+          "is_correct": false
+        },
+        {
+          "text": "Giles Corey",
+          "is_correct": false
+        },
+        {
+          "text": "Thomas Putnam",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Cheever arrives to arrest Elizabeth.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "arrest"
+      ]
+    },
+    {
+      "id": "en-cp-07",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, the poppet is used as evidence against Elizabeth after Abigail makes what claim? (study guide, p.2)",
+      "options": [
+        {
+          "text": "That Elizabeth hid the poppet in the forest",
+          "is_correct": false
+        },
+        {
+          "text": "That Elizabeth stabbed her with a needle",
+          "is_correct": true
+        },
+        {
+          "text": "That Elizabeth took her money",
+          "is_correct": false
+        },
+        {
+          "text": "That Elizabeth signed a false confession",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the poppet is used as evidence after Abigail claims she was stabbed by a needle.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "poppet",
+        "abigail"
+      ]
+    },
+    {
+      "id": "en-cp-08",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, what does John Proctor bring Mary Warren to the court to say? (study guide, p.2)",
+      "options": [
+        {
+          "text": "That Abigail is innocent",
+          "is_correct": false
+        },
+        {
+          "text": "That Elizabeth is a witch",
+          "is_correct": false
+        },
+        {
+          "text": "That Hale is lying",
+          "is_correct": false
+        },
+        {
+          "text": "That the girls have been pretending",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Proctor brings Mary Warren to testify that the girls have been pretending.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "mary-warren"
+      ]
+    },
+    {
+      "id": "en-cp-09",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, after Abigail and the girls turn against Mary Warren, what does Mary do? (study guide, p.2)",
+      "options": [
+        {
+          "text": "She becomes frightened and accuses Proctor of serving the Devil",
+          "is_correct": true
+        },
+        {
+          "text": "She confesses she is a witch and leaves",
+          "is_correct": false
+        },
+        {
+          "text": "She stabs Abigail with a needle",
+          "is_correct": false
+        },
+        {
+          "text": "She gives Elizabeth another poppet",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Mary becomes frightened and accuses Proctor of serving the Devil.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "mary-warren"
+      ]
+    },
+    {
+      "id": "en-cp-10",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, why does John Proctor admit his adultery to the court? (study guide, p.2)",
+      "options": [
+        {
+          "text": "To help Danforth end the trials",
+          "is_correct": false
+        },
+        {
+          "text": "To protect Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "To expose Abigail's motive",
+          "is_correct": true
+        },
+        {
+          "text": "To confess to witchcraft",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Proctor admits his adultery to expose Abigail's motive.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "proctor"
+      ]
+    },
+    {
+      "id": "en-cp-11",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, what does Elizabeth do when she is questioned, and what is the unintended result? (study guide, p.2)",
+      "options": [
+        {
+          "text": "She tells the truth and Proctor is freed",
+          "is_correct": false
+        },
+        {
+          "text": "She refuses to speak and Abigail is arrested",
+          "is_correct": false
+        },
+        {
+          "text": "She accuses Abigail and Mary is freed",
+          "is_correct": false
+        },
+        {
+          "text": "She lies to protect John's reputation, unknowingly damaging his case",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Elizabeth lies to protect his reputation, unknowingly damaging his case; Proctor is then arrested.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "elizabeth"
+      ]
+    },
+    {
+      "id": "en-cp-12",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, what does Danforth refuse to do, and why? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Postpone the executions, because doing so would undermine the court's authority",
+          "is_correct": true
+        },
+        {
+          "text": "Hold more trials, because the jail is empty",
+          "is_correct": false
+        },
+        {
+          "text": "Free Proctor, because Hale asked him not to",
+          "is_correct": false
+        },
+        {
+          "text": "Hear Mary Warren, because she is a servant",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Danforth refuses to postpone the executions because doing so would undermine the court's authority.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "danforth"
+      ]
+    },
+    {
+      "id": "en-cp-13",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, what does Reverend Hale urge the accused to do in order to save their lives? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Escape into the forest",
+          "is_correct": false
+        },
+        {
+          "text": "Confess falsely",
+          "is_correct": true
+        },
+        {
+          "text": "Accuse Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "Take back their accusations of Abigail",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Hale urges the accused to confess falsely in order to save their lives.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "hale"
+      ]
+    },
+    {
+      "id": "en-cp-14",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, what does Proctor do with his signed confession? (study guide, p.2)",
+      "options": [
+        {
+          "text": "He hands it to Danforth to be displayed",
+          "is_correct": false
+        },
+        {
+          "text": "He gives it to Elizabeth",
+          "is_correct": false
+        },
+        {
+          "text": "He tears it up",
+          "is_correct": true
+        },
+        {
+          "text": "He gives it to Hale to hide",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Proctor initially agrees to confess but refuses to let the court display his signed confession as public proof, so he tears it up.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "proctor",
+        "confession"
+      ]
+    },
+    {
+      "id": "en-cp-15",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, who is led to execution with Rebecca Nurse and others? (study guide, p.2)",
+      "options": [
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Deputy Governor Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail Williams",
+          "is_correct": false
+        },
+        {
+          "text": "John Proctor",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Proctor is led to execution with Rebecca Nurse and others.",
+      "source_cite": "(study guide, p.2)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "proctor",
+        "rebecca-nurse"
+      ]
+    },
+    {
+      "id": "en-cp-16",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I of The Crucible, what is Betty Parris's condition when the act opens? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "She lies in bed and will not wake",
+          "is_correct": true
+        },
+        {
+          "text": "She has run away to the forest",
+          "is_correct": false
+        },
+        {
+          "text": "She is on trial",
+          "is_correct": false
+        },
+        {
+          "text": "She is in jail",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Betty is lying unresponsive in bed at the start of the play, which prompts talk of witchcraft.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "betty",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-17",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I, when Abigail threatens the other girls, what does she tell them they may admit to — and nothing more? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Conjuring spirits",
+          "is_correct": false
+        },
+        {
+          "text": "Dancing",
+          "is_correct": true
+        },
+        {
+          "text": "Signing the Devil's book",
+          "is_correct": false
+        },
+        {
+          "text": "Naming Elizabeth Proctor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Abigail threatens the girls and insists they admit only to dancing.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "abigail",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-18",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act I, which two characters are alone together when John Proctor tells Abigail their affair is over? (The Crucible, Act I — beyond study guide)",
+      "options": [
+        {
+          "text": "Proctor and Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Proctor and Hale",
+          "is_correct": false
+        },
+        {
+          "text": "Proctor and Abigail",
+          "is_correct": true
+        },
+        {
+          "text": "Proctor and Elizabeth",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Proctor and Abigail talk alone; he tells her the affair is finished.",
+      "source_cite": "(The Crucible, Act I — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-1",
+        "proctor",
+        "abigail",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-19",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, which commandment does Proctor fail to recall when Reverend Hale tests him? (The Crucible, Act II — beyond study guide)",
+      "options": [
+        {
+          "text": "Thou shalt not steal",
+          "is_correct": false
+        },
+        {
+          "text": "Thou shalt not kill",
+          "is_correct": false
+        },
+        {
+          "text": "Honor thy father and mother",
+          "is_correct": false
+        },
+        {
+          "text": "Thou shalt not commit adultery",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Proctor forgets the adultery commandment when Hale tests him in the Proctor home.",
+      "source_cite": "(The Crucible, Act II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "hale",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-20",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, what does Elizabeth urge John to do about Abigail? (The Crucible, Act II — beyond study guide)",
+      "options": [
+        {
+          "text": "Go to Salem and expose Abigail as a fraud",
+          "is_correct": true
+        },
+        {
+          "text": "Join Abigail's accusers",
+          "is_correct": false
+        },
+        {
+          "text": "Leave the farm and never return",
+          "is_correct": false
+        },
+        {
+          "text": "Ask Reverend Parris to forgive her",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Elizabeth urges John to go to court and expose Abigail's pretense.",
+      "source_cite": "(The Crucible, Act II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "elizabeth",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-21",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, who made the poppet that is later used as evidence against Elizabeth? (The Crucible, Act II — beyond study guide)",
+      "options": [
+        {
+          "text": "Abigail Williams",
+          "is_correct": false
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": true
+        },
+        {
+          "text": "Elizabeth Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "Tituba",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mary Warren sewed the poppet while in court and gave it to Elizabeth; a needle is found inside it.",
+      "source_cite": "(The Crucible, Act II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "poppet",
+        "mary-warren",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-22",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act II, what does Proctor do to the warrant when Cheever and Herrick come to arrest Elizabeth? (The Crucible, Act II — beyond study guide)",
+      "options": [
+        {
+          "text": "He signs it",
+          "is_correct": false
+        },
+        {
+          "text": "He hides it in the poppet",
+          "is_correct": false
+        },
+        {
+          "text": "He tears it up",
+          "is_correct": true
+        },
+        {
+          "text": "He delivers it to Hale",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Proctor tears up the arrest warrant in anger, but Elizabeth is still taken away.",
+      "source_cite": "(The Crucible, Act II — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-2",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-23",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, what does Giles Corey say about Thomas Putnam and land? (The Crucible, Act III — beyond study guide)",
+      "options": [
+        {
+          "text": "That Putnam sold his land to Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "That Putnam is a witch",
+          "is_correct": false
+        },
+        {
+          "text": "That Putnam had his daughter accuse a neighbor so he could buy the neighbor's land",
+          "is_correct": true
+        },
+        {
+          "text": "That Putnam donated land to Salem",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Giles claims Putnam used an accusation to acquire a neighbor's land; Giles refuses to name his source and is arrested.",
+      "source_cite": "(The Crucible, Act III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "giles-corey",
+        "putnams",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-24",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act III, after Mary Warren testifies that the girls pretended, what does Abigail claim Mary is doing to them? (The Crucible, Act III — beyond study guide)",
+      "options": [
+        {
+          "text": "Sending her spirit as a yellow bird",
+          "is_correct": true
+        },
+        {
+          "text": "Stealing from the court",
+          "is_correct": false
+        },
+        {
+          "text": "Hiding in the forest",
+          "is_correct": false
+        },
+        {
+          "text": "Writing letters to Proctor",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Abigail and the girls claim Mary is sending her spirit as a yellow bird, and Mary breaks down.",
+      "source_cite": "(The Crucible, Act III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "mary-warren",
+        "abigail",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-25",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "At the end of Act III, what does Reverend Hale do in reaction to the court's decision? (The Crucible, Act III — beyond study guide)",
+      "options": [
+        {
+          "text": "He joins Abigail",
+          "is_correct": false
+        },
+        {
+          "text": "He denounces the proceedings and quits the court",
+          "is_correct": true
+        },
+        {
+          "text": "He asks Danforth to hang Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "He becomes the court's chief clerk",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Hale denounces the proceedings and quits the court after Proctor is arrested.",
+      "source_cite": "(The Crucible, Act III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-3",
+        "hale",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-26",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, what has Abigail done that alarms Reverend Parris? (The Crucible, Act IV — beyond study guide)",
+      "options": [
+        {
+          "text": "She has confessed to witchcraft",
+          "is_correct": false
+        },
+        {
+          "text": "She has returned to marry Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "She has robbed him and fled Salem, with Mercy Lewis",
+          "is_correct": true
+        },
+        {
+          "text": "She has taken Elizabeth's place in jail",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Parris reports that Abigail and Mercy Lewis robbed him and left Salem on a ship.",
+      "source_cite": "(The Crucible, Act IV — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "parris",
+        "abigail",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-27",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, who is allowed to speak with Proctor in his cell, hoping to persuade him to confess? (The Crucible, Act IV — beyond study guide)",
+      "options": [
+        {
+          "text": "Reverend Parris",
+          "is_correct": false
+        },
+        {
+          "text": "Elizabeth",
+          "is_correct": true
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Elizabeth is brought to see Proctor; Hale hopes she will persuade him to confess.",
+      "source_cite": "(The Crucible, Act IV — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "elizabeth",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-28",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, besides refusing to give up his signed confession, what else does Proctor refuse to do? (The Crucible, Act IV — beyond study guide)",
+      "options": [
+        {
+          "text": "Speak to Elizabeth",
+          "is_correct": false
+        },
+        {
+          "text": "Name other people as witches",
+          "is_correct": true
+        },
+        {
+          "text": "Sign anything at all",
+          "is_correct": false
+        },
+        {
+          "text": "Meet Hale",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Proctor will confess his own sins but refuses to name others.",
+      "source_cite": "(The Crucible, Act IV — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "proctor",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-29",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In The Crucible, how does Giles Corey die? (The Crucible, Act IV, as reported — beyond study guide)",
+      "options": [
+        {
+          "text": "He is hanged with Proctor",
+          "is_correct": false
+        },
+        {
+          "text": "He dies in the forest",
+          "is_correct": false
+        },
+        {
+          "text": "He escapes from Salem",
+          "is_correct": false
+        },
+        {
+          "text": "He is pressed to death with stones for refusing to plead",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Giles refuses to enter a plea and is pressed to death with heavy stones.",
+      "source_cite": "(The Crucible, Act IV, as reported — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "giles-corey",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-30",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In Act IV, which accused character refuses to confess falsely even though she will be executed? (The Crucible, Act IV — beyond study guide)",
+      "options": [
+        {
+          "text": "Rebecca Nurse",
+          "is_correct": true
+        },
+        {
+          "text": "Tituba",
+          "is_correct": false
+        },
+        {
+          "text": "Mary Warren",
+          "is_correct": false
+        },
+        {
+          "text": "Abigail Williams",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Rebecca Nurse refuses to confess, and is led to execution with Proctor.",
+      "source_cite": "(The Crucible, Act IV — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "act-4",
+        "rebecca-nurse",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cp-31",
+      "type": "multiple-choice",
+      "section": "crucible-plot",
+      "topic": "Crucible — Plot & Actions",
+      "prompt": "In The Crucible, what is true of Elizabeth Proctor that leads the court to delay her punishment? (The Crucible, Acts II–III — beyond study guide)",
+      "options": [
+        {
+          "text": "She has escaped",
+          "is_correct": false
+        },
+        {
+          "text": "She is pregnant",
+          "is_correct": true
+        },
+        {
+          "text": "She has confessed",
+          "is_correct": false
+        },
+        {
+          "text": "She has been pardoned by Parris",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Elizabeth is pregnant, so her punishment is delayed.",
+      "source_cite": "(The Crucible, Acts II–III — beyond study guide)",
+      "cefr_level": null,
+      "tags": [
+        "elizabeth",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-cpr-01",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "What event begins the crisis in Salem? (study guide, p.7)",
+      "options": [
+        {
+          "text": "The arrival of soldiers",
+          "is_correct": false
+        },
+        {
+          "text": "The girls are discovered behaving strangely after being in the forest",
+          "is_correct": true
+        },
+        {
+          "text": "Proctor is elected minister",
+          "is_correct": false
+        },
+        {
+          "text": "The court closes",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The girls are discovered behaving strangely after being in the forest. (Parris discovers Betty and the girls; Act I.)",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "act-1"
+      ]
+    },
+    {
+      "id": "en-cpr-02",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "Why does Abigail accuse others? (study guide, p.7)",
+      "options": [
+        {
+          "text": "She wants to protect her reputation and gain power",
+          "is_correct": true
+        },
+        {
+          "text": "She wants to leave Salem",
+          "is_correct": false
+        },
+        {
+          "text": "She is ordered by Elizabeth",
+          "is_correct": false
+        },
+        {
+          "text": "She wants to end the trials",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Abigail wants to protect her reputation and gain power; she uses fear and accusations to gain power and remove Elizabeth.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "abigail"
+      ]
+    },
+    {
+      "id": "en-cpr-03",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "What does the poppet become? (study guide, p.7)",
+      "options": [
+        {
+          "text": "A symbol of peace",
+          "is_correct": false
+        },
+        {
+          "text": "False evidence used against Elizabeth",
+          "is_correct": true
+        },
+        {
+          "text": "A court record",
+          "is_correct": false
+        },
+        {
+          "text": "A gift to Hale",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The poppet is used as evidence against Elizabeth after Abigail claims she was stabbed by a needle.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "poppet"
+      ]
+    },
+    {
+      "id": "en-cpr-04",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "Why does Proctor admit his affair? (study guide, p.7)",
+      "options": [
+        {
+          "text": "To gain land",
+          "is_correct": false
+        },
+        {
+          "text": "To reveal Abigail's motive and challenge her credibility",
+          "is_correct": true
+        },
+        {
+          "text": "To protect Parris",
+          "is_correct": false
+        },
+        {
+          "text": "To accuse Mary Warren",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Proctor admits his adultery to expose Abigail's motive.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "proctor"
+      ]
+    },
+    {
+      "id": "en-cpr-05",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "Why does Elizabeth lie in court? (study guide, p.7)",
+      "options": [
+        {
+          "text": "To protect John's reputation",
+          "is_correct": true
+        },
+        {
+          "text": "To help Abigail",
+          "is_correct": false
+        },
+        {
+          "text": "To protect Danforth",
+          "is_correct": false
+        },
+        {
+          "text": "To avoid speaking to Hale",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Elizabeth lies to protect John's reputation, unknowingly damaging his case.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "elizabeth"
+      ]
+    },
+    {
+      "id": "en-cpr-06",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "What is Danforth's central concern in Act III and IV? (study guide, p.7)",
+      "options": [
+        {
+          "text": "The health of the girls",
+          "is_correct": false
+        },
+        {
+          "text": "Protecting the authority of the court",
+          "is_correct": true
+        },
+        {
+          "text": "Finding the forest",
+          "is_correct": false
+        },
+        {
+          "text": "Ending all conflict",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Danforth prioritizes the court's authority; in Act IV he refuses to postpone the executions because it would undermine that authority.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "danforth"
+      ]
+    },
+    {
+      "id": "en-cpr-07",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "What does Proctor's refusal to sign the confession show? (study guide, p.7)",
+      "options": [
+        {
+          "text": "He has no fear",
+          "is_correct": false
+        },
+        {
+          "text": "He values integrity and his name over survival through a public lie",
+          "is_correct": true
+        },
+        {
+          "text": "He agrees with the court",
+          "is_correct": false
+        },
+        {
+          "text": "He wants Abigail to win",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Proctor refuses to let the court display his signed confession as public proof, choosing to preserve his name and integrity.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "proctor",
+        "confession"
+      ]
+    },
+    {
+      "id": "en-cpr-08",
+      "type": "multiple-choice",
+      "section": "crucible-practice",
+      "topic": "Crucible — Practice MC",
+      "prompt": "How does McCarthyism relate to The Crucible? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Both involve fear-driven accusations and pressure to identify alleged enemies",
+          "is_correct": true
+        },
+        {
+          "text": "Both occur in the same century",
+          "is_correct": false
+        },
+        {
+          "text": "Both focus on farming",
+          "is_correct": false
+        },
+        {
+          "text": "Both reject public testimony",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Miller wrote The Crucible as an allegory using the Salem witch trials to reflect the atmosphere of accusation, fear, coercion, and ideological conformity during McCarthyism.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "practice",
+        "mccarthyism",
+        "allegory"
+      ]
+    },
+    {
+      "id": "en-aa-01",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "In the Animal Farm allegory, Mr. Jones is associated with which historical figure? (study guide, pp.3, 5)",
+      "options": [
+        {
+          "text": "Tsar Nicholas II, the last Russian emperor",
+          "is_correct": true
+        },
+        {
+          "text": "Vladimir Lenin",
+          "is_correct": false
+        },
+        {
+          "text": "Leon Trotsky",
+          "is_correct": false
+        },
+        {
+          "text": "Adolf Hitler",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide associates Mr. Jones, the neglectful farmer expelled by the animals, with Tsar Nicholas II / the old ruling order.",
+      "source_cite": "(study guide, pp.3, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-02",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "In the guide's allegory mapping, which historical figure does Napoleon represent? (study guide, pp.4, 5)",
+      "options": [
+        {
+          "text": "Leon Trotsky",
+          "is_correct": false
+        },
+        {
+          "text": "Joseph Stalin",
+          "is_correct": true
+        },
+        {
+          "text": "Vladimir Lenin",
+          "is_correct": false
+        },
+        {
+          "text": "Tsar Nicholas II",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Napoleon represents Stalin, who consolidated power, eliminated rivals and ruled through propaganda, purges and state control.",
+      "source_cite": "(study guide, pp.4, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-03",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "In the guide's allegory mapping, which historical figure does Snowball strongly parallel? (study guide, pp.3, 5)",
+      "options": [
+        {
+          "text": "Joseph Stalin",
+          "is_correct": false
+        },
+        {
+          "text": "Karl Marx",
+          "is_correct": false
+        },
+        {
+          "text": "Leon Trotsky",
+          "is_correct": true
+        },
+        {
+          "text": "Adolf Hitler",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Snowball parallels Trotsky through his intelligence, planning and eventual expulsion.",
+      "source_cite": "(study guide, pp.3, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-04",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Squealer represents which of the following? (study guide, pp.4, 5)",
+      "options": [
+        {
+          "text": "Stalin's secret police",
+          "is_correct": false
+        },
+        {
+          "text": "The Russian Orthodox Church",
+          "is_correct": false
+        },
+        {
+          "text": "The exploited working class",
+          "is_correct": false
+        },
+        {
+          "text": "Soviet propaganda apparatus and officials who justify the regime's actions",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Squealer is not a single historical person; he represents state propaganda and officials who justify the regime.",
+      "source_cite": "(study guide, pp.4, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-05",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Napoleon's dogs represent what? (study guide, pp.4, 5)",
+      "options": [
+        {
+          "text": "The coercive force of Stalin's secret police",
+          "is_correct": true
+        },
+        {
+          "text": "Soviet propaganda officials",
+          "is_correct": false
+        },
+        {
+          "text": "Western capitalist powers",
+          "is_correct": false
+        },
+        {
+          "text": "The privileged who resisted change",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The dogs, as a group, represent coercive state security forces used to intimidate, silence and eliminate opposition.",
+      "source_cite": "(study guide, pp.4, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-06",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Boxer represents which group? (study guide, pp.4, 5)",
+      "options": [
+        {
+          "text": "The Tsarist ruling order",
+          "is_correct": false
+        },
+        {
+          "text": "The loyal, exploited working class",
+          "is_correct": true
+        },
+        {
+          "text": "Soviet propaganda officials",
+          "is_correct": false
+        },
+        {
+          "text": "Organized religion",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Boxer represents the loyal working class whose labor sustains the regime but who are exploited and discarded when no longer useful.",
+      "source_cite": "(study guide, pp.4, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-07",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Mollie represents which group? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Skeptical observers who do not act",
+          "is_correct": false
+        },
+        {
+          "text": "The loyal working class",
+          "is_correct": false
+        },
+        {
+          "text": "Members of the privileged class who resist giving up comfort and status and leave after the revolution",
+          "is_correct": true
+        },
+        {
+          "text": "Nazi Germany",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide connects Mollie to privileged people who resist giving up comfort and status and leave after the revolution.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-08",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Benjamin is often read as representing whom? (study guide, p.4)",
+      "options": [
+        {
+          "text": "The loyal working class",
+          "is_correct": false
+        },
+        {
+          "text": "Stalin's secret police",
+          "is_correct": false
+        },
+        {
+          "text": "Soviet propaganda officials",
+          "is_correct": false
+        },
+        {
+          "text": "Skeptical or politically disengaged observers who recognize wrongdoing but do not act decisively",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Benjamin is often read as a skeptical or politically disengaged observer.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-09",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Moses the raven is often interpreted as representing what? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Organized religion, often the Russian Orthodox Church, and promises of reward beyond earthly suffering",
+          "is_correct": true
+        },
+        {
+          "text": "Nazi Germany",
+          "is_correct": false
+        },
+        {
+          "text": "Western capitalist powers",
+          "is_correct": false
+        },
+        {
+          "text": "Soviet propaganda officials",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide connects Moses with organized religion / the Russian Orthodox Church.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-10",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Mr. Frederick is connected to which historical power? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Western capitalist powers such as Britain",
+          "is_correct": false
+        },
+        {
+          "text": "Adolf Hitler / Nazi Germany",
+          "is_correct": true
+        },
+        {
+          "text": "Tsarist Russia",
+          "is_correct": false
+        },
+        {
+          "text": "Stalin's secret police",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide links Mr. Frederick to Hitler / Nazi Germany, particularly through the non-aggression pact and betrayal; it notes the parallel is not exact.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-11",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, Mr. Pilkington is connected to which historical group? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Nazi Germany",
+          "is_correct": false
+        },
+        {
+          "text": "Tsarist Russia",
+          "is_correct": false
+        },
+        {
+          "text": "Western capitalist powers, often associated with Britain and the Allies",
+          "is_correct": true
+        },
+        {
+          "text": "The Russian Orthodox Church",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Pilkington represents Western capitalist powers, though the allegory is broad rather than one-to-one.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-12",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, which figures' ideas does Old Major draw on, so that he is best understood as a composite figure? (study guide, pp.3, 5)",
+      "options": [
+        {
+          "text": "Joseph Stalin and Leon Trotsky",
+          "is_correct": false
+        },
+        {
+          "text": "Tsar Nicholas II and Adolf Hitler",
+          "is_correct": false
+        },
+        {
+          "text": "Vyacheslav Molotov and Leon Trotsky",
+          "is_correct": false
+        },
+        {
+          "text": "Karl Marx and, in some interpretations, Lenin",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Old Major combines traits associated with Karl Marx and, in some readings, Lenin; the guide says he is not a direct portrait of one person.",
+      "source_cite": "(study guide, pp.3, 5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-13",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, which pair of historical developments is Animal Farm an allegory of? (study guide, p.3)",
+      "options": [
+        {
+          "text": "The Russian Revolution of 1917 and the rise of the Soviet dictatorship under Joseph Stalin",
+          "is_correct": true
+        },
+        {
+          "text": "The French Revolution and the rule of Napoleon Bonaparte",
+          "is_correct": false
+        },
+        {
+          "text": "The Salem witch trials and McCarthyism",
+          "is_correct": false
+        },
+        {
+          "text": "The American Revolution and the Civil War",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Animal Farm is an allegory and political satire of the Russian Revolution of 1917 and Stalin's Soviet dictatorship.",
+      "source_cite": "(study guide, p.3)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-14",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, which historical figure was the leader of the Bolsheviks and a central figure in the October Revolution? (study guide, p.3)",
+      "options": [
+        {
+          "text": "Joseph Stalin",
+          "is_correct": false
+        },
+        {
+          "text": "Vladimir Lenin",
+          "is_correct": true
+        },
+        {
+          "text": "Tsar Nicholas II",
+          "is_correct": false
+        },
+        {
+          "text": "Vyacheslav Molotov",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide describes Lenin as leader of the Bolsheviks and a central figure in the October Revolution.",
+      "source_cite": "(study guide, p.3)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-15",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "Snowball being driven off the farm and later blamed for problems parallels which historical event, according to the guide? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Lenin's leadership of the Bolsheviks",
+          "is_correct": false
+        },
+        {
+          "text": "The overthrow of Tsar Nicholas II",
+          "is_correct": false
+        },
+        {
+          "text": "Stalin's campaign against Trotsky and the rewriting of political history",
+          "is_correct": true
+        },
+        {
+          "text": "The collapse of the Soviet Union",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Snowball's expulsion and later blame parallel Stalin's campaign against Trotsky and the rewriting of political history.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-16",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the study guide, where was Leon Trotsky assassinated in 1940? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Russia",
+          "is_correct": false
+        },
+        {
+          "text": "Germany",
+          "is_correct": false
+        },
+        {
+          "text": "Britain",
+          "is_correct": false
+        },
+        {
+          "text": "Mexico",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide notes that Trotsky was assassinated in Mexico in 1940.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-17",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "The windmill and the repeated promises of progress echo which historical development, according to the guide? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Soviet modernization campaigns and the Five-Year Plans",
+          "is_correct": true
+        },
+        {
+          "text": "The Stalinist show trials",
+          "is_correct": false
+        },
+        {
+          "text": "The October Revolution",
+          "is_correct": false
+        },
+        {
+          "text": "The overthrow of the Tsar",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide lists 'Five-Year Plans and industrialization' as the parallel for the windmill and repeated promises of progress.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-18",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "The forced delivery of produce, shortages and suffering on the farm evoke which historical events, according to the guide? (study guide, p.4)",
+      "options": [
+        {
+          "text": "The Five-Year Plans only",
+          "is_correct": false
+        },
+        {
+          "text": "Collectivization of agriculture and famine under Stalin",
+          "is_correct": true
+        },
+        {
+          "text": "The October Revolution",
+          "is_correct": false
+        },
+        {
+          "text": "The expulsion of Trotsky",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says these events evoke the coercive collectivization of agriculture and famine under Stalin (the novel simplifies complex history).",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-19",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "Public confessions and executions of accused animals in the novel parallel which historical events, according to the guide? (study guide, p.4)",
+      "options": [
+        {
+          "text": "The October Revolution",
+          "is_correct": false
+        },
+        {
+          "text": "The Five-Year Plans",
+          "is_correct": false
+        },
+        {
+          "text": "Stalinist purges and show trials",
+          "is_correct": true
+        },
+        {
+          "text": "The Russian Orthodox Church",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the public confessions and executions parallel Stalinist purges and show trials.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-20",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "Changing the commandments and revising the story of the Battle of the Cowshed represent which idea, according to the guide? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Five-Year Plans and industrialization",
+          "is_correct": false
+        },
+        {
+          "text": "Collectivization and famine",
+          "is_correct": false
+        },
+        {
+          "text": "Show trials and purges",
+          "is_correct": false
+        },
+        {
+          "text": "Propaganda and censorship — the manipulation of political memory and truth",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide labels this parallel 'Propaganda and censorship'.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-aa-21",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the guide's list of symbols in Animal Farm, what does the farmhouse stand for? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Privilege",
+          "is_correct": true
+        },
+        {
+          "text": "Revolutionary identity",
+          "is_correct": false
+        },
+        {
+          "text": "Violence and intimidation",
+          "is_correct": false
+        },
+        {
+          "text": "Promised progress",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide's symbol list: farmhouse = privilege.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-aa-22",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the guide's list of symbols in Animal Farm, what do the milk and apples stand for? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Revolutionary identity",
+          "is_correct": false
+        },
+        {
+          "text": "Unequal distribution of resources",
+          "is_correct": true
+        },
+        {
+          "text": "Ideals corrupted by those in power",
+          "is_correct": false
+        },
+        {
+          "text": "Violence and intimidation",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide's symbol list: milk and apples = unequal distribution of resources.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-aa-23",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the guide's list of symbols in Animal Farm, what does the flag stand for? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Privilege",
+          "is_correct": false
+        },
+        {
+          "text": "Violence and intimidation",
+          "is_correct": false
+        },
+        {
+          "text": "Revolutionary identity",
+          "is_correct": true
+        },
+        {
+          "text": "Unequal distribution of resources",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide's symbol list: flag = revolutionary identity.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-aa-24",
+      "type": "multiple-choice",
+      "section": "af-allegory",
+      "topic": "Animal Farm — Allegory (as labeled)",
+      "prompt": "According to the guide's list of symbols in Animal Farm, what do the Seven Commandments stand for? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Promised progress and exploited labor",
+          "is_correct": false
+        },
+        {
+          "text": "Violence and intimidation",
+          "is_correct": false
+        },
+        {
+          "text": "Revolutionary identity",
+          "is_correct": false
+        },
+        {
+          "text": "Ideals corrupted by those in power",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide's symbol list: the Seven Commandments = ideals corrupted by those in power.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "allegory",
+        "guide-stated",
+        "symbols"
+      ]
+    },
+    {
+      "id": "en-ach-01",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character gathers the animals at the start of Animal Farm, describes a dream of a world without human oppression, and teaches 'Beasts of England'? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Old Major",
+          "is_correct": true
+        },
+        {
+          "text": "Snowball",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Old Major, an old boar, calls the animals together in Chapter 1 and teaches them 'Beasts of England'.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-02",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "What kind of animal is Old Major? (Animal Farm — standard plot fact; guide context p.4)",
+      "options": [
+        {
+          "text": "A horse",
+          "is_correct": false
+        },
+        {
+          "text": "A boar (a pig)",
+          "is_correct": true
+        },
+        {
+          "text": "A donkey",
+          "is_correct": false
+        },
+        {
+          "text": "A raven",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Old Major is the elderly prize boar whose ideas inspire the rebellion.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ach-03",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character is the neglectful human farmer who owns the farm before the rebellion? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Mr. Frederick",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Pilkington",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Jones",
+          "is_correct": true
+        },
+        {
+          "text": "Mr. Whymper",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mr. Jones neglects the animals and is driven off in the rebellion; the farm is renamed Animal Farm.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-04",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which two pigs argue over the windmill in Chapter 5? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Napoleon and Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball and Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Old Major and Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball and Napoleon",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Snowball and Napoleon argue about the windmill; Napoleon then drives Snowball away with his dogs.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-05",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which of these characters is NOT a pig? (Animal Farm — standard plot fact; guide context pp.4–5)",
+      "options": [
+        {
+          "text": "Boxer",
+          "is_correct": true
+        },
+        {
+          "text": "Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Boxer is a cart-horse; Napoleon, Snowball and Squealer are all pigs.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context pp.4–5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ach-06",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which pig serves as Napoleon's spokesman, changing facts and using confusing statistics to justify the pigs' actions? (study guide, pp.4, 6)",
+      "options": [
+        {
+          "text": "Snowball",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": true
+        },
+        {
+          "text": "Old Major",
+          "is_correct": false
+        },
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Squealer manipulates information for the pigs; the guide describes him as using propaganda.",
+      "source_cite": "(study guide, pp.4, 6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-07",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character is the hard-working cart-horse who believes Napoleon is always right and collapses from exhaustion in Chapter 9? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        },
+        {
+          "text": "Mollie",
+          "is_correct": false
+        },
+        {
+          "text": "Boxer",
+          "is_correct": true
+        },
+        {
+          "text": "Clover",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Boxer works despite injury, believing Napoleon is always right, and is sent away to the knacker when he collapses.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-08",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which animal is the cynical donkey who rarely speaks up about the farm's problems? (study guide, p.4; Animal Farm — standard plot fact)",
+      "options": [
+        {
+          "text": "Boxer",
+          "is_correct": false
+        },
+        {
+          "text": "Moses",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Benjamin",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Benjamin is the donkey; the guide describes him as a skeptical observer who recognizes wrongdoing but does not act decisively.",
+      "source_cite": "(study guide, p.4; Animal Farm — standard plot fact)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-09",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character is the vain mare who loves ribbons and sugar and leaves the farm in Chapter 5? (study guide, p.5; Animal Farm — standard plot fact)",
+      "options": [
+        {
+          "text": "Mollie",
+          "is_correct": true
+        },
+        {
+          "text": "Clover",
+          "is_correct": false
+        },
+        {
+          "text": "Jessie",
+          "is_correct": false
+        },
+        {
+          "text": "Bluebell",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mollie leaves the farm in Chapter 5; the guide connects her to privileged people who leave after the revolution.",
+      "source_cite": "(study guide, p.5; Animal Farm — standard plot fact)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-10",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character is the tame raven who tells the animals about a heaven-like place called Sugarcandy Mountain? (Animal Farm — standard plot fact; guide context p.5)",
+      "options": [
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        },
+        {
+          "text": "Moses",
+          "is_correct": true
+        },
+        {
+          "text": "Old Major",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Moses the raven tells of Sugarcandy Mountain; the guide connects him to organized religion.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ach-11",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which two dogs' puppies does Napoleon take away and raise to become his enforcers? (study guide, p.5; Animal Farm — standard plot fact)",
+      "options": [
+        {
+          "text": "Clover and Mollie",
+          "is_correct": false
+        },
+        {
+          "text": "Boxer and Benjamin",
+          "is_correct": false
+        },
+        {
+          "text": "Jessie and Bluebell",
+          "is_correct": true
+        },
+        {
+          "text": "Snowball and Squealer",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Napoleon takes Jessie and Bluebell's puppies; the guide lists Bluebell, Jessie and the dogs as enforcing Napoleon's rule.",
+      "source_cite": "(study guide, p.5; Animal Farm — standard plot fact)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-12",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which character is Boxer's close friend, a kind mare who often worries about him? (Animal Farm — standard plot fact)",
+      "options": [
+        {
+          "text": "Mollie",
+          "is_correct": false
+        },
+        {
+          "text": "Jessie",
+          "is_correct": false
+        },
+        {
+          "text": "Muriel",
+          "is_correct": false
+        },
+        {
+          "text": "Clover",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Clover is the motherly mare who is Boxer's close friend.",
+      "source_cite": "(Animal Farm — standard plot fact)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ach-13",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which neighbouring farmer is named in the guide as the one who tricks Napoleon with counterfeit money? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Mr. Frederick",
+          "is_correct": true
+        },
+        {
+          "text": "Mr. Pilkington",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Jones",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Whymper",
+          "is_correct": false
+        }
+      ],
+      "explanation": "In Chapter 8 Frederick tricks Napoleon with counterfeit money and attacks the farm.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ach-14",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "Which human is the solicitor who acts as the go-between for Animal Farm in its dealings with neighbouring farmers? (Animal Farm — standard plot fact; guide context p.5)",
+      "options": [
+        {
+          "text": "Mr. Jones",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Whymper",
+          "is_correct": true
+        },
+        {
+          "text": "Mr. Pilkington",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Frederick",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mr. Whymper is the human solicitor who carries out trade on the farm's behalf.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ach-15",
+      "type": "multiple-choice",
+      "section": "af-characters",
+      "topic": "Animal Farm — Characters",
+      "prompt": "On which farm does Mr. Pilkington live? (Animal Farm — standard plot fact; guide context p.6)",
+      "options": [
+        {
+          "text": "Pinchfield",
+          "is_correct": false
+        },
+        {
+          "text": "Manor Farm",
+          "is_correct": false
+        },
+        {
+          "text": "Foxwood",
+          "is_correct": true
+        },
+        {
+          "text": "Sunnybrook",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Pilkington owns Foxwood; Frederick owns Pinchfield.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "characters",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ap-01",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 1 of Animal Farm, what does Old Major argue about humans? (study guide, p.4)",
+      "options": [
+        {
+          "text": "That humans are the animals' friends",
+          "is_correct": false
+        },
+        {
+          "text": "That animals should obey Mr. Jones",
+          "is_correct": false
+        },
+        {
+          "text": "That the pigs should rule alone",
+          "is_correct": false
+        },
+        {
+          "text": "That humans exploit animals",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Old Major teaches 'Beasts of England' and argues that humans exploit animals; his ideas inspire rebellion.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-02",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What name do the pigs give to the system of ideas they develop from Old Major's teachings? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Animalism",
+          "is_correct": true
+        },
+        {
+          "text": "Communism",
+          "is_correct": false
+        },
+        {
+          "text": "Windmillism",
+          "is_correct": false
+        },
+        {
+          "text": "Cowshedism",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After Old Major dies, the pigs develop his ideas into Animalism.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-03",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What causes the animals to revolt and drive the humans off the farm in Chapter 2? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Snowball steals the harvest",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Jones neglects the animals",
+          "is_correct": true
+        },
+        {
+          "text": "Napoleon builds a windmill",
+          "is_correct": false
+        },
+        {
+          "text": "Frederick attacks the farm",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After Mr. Jones neglects the animals they revolt, drive the humans off, and rename the farm Animal Farm.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-04",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What is the farm renamed after the rebellion? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Manor Farm",
+          "is_correct": false
+        },
+        {
+          "text": "Pinchfield",
+          "is_correct": false
+        },
+        {
+          "text": "Animal Farm",
+          "is_correct": true
+        },
+        {
+          "text": "Foxwood",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After driving off the humans, the animals rename the farm Animal Farm and write the Seven Commandments.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-05",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "How many commandments are written after the rebellion in Chapter 2? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Three",
+          "is_correct": false
+        },
+        {
+          "text": "Ten",
+          "is_correct": false
+        },
+        {
+          "text": "Twelve",
+          "is_correct": false
+        },
+        {
+          "text": "Seven",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The Seven Commandments are written after the animals rename the farm.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-06",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 3, what do the pigs reserve for themselves, claiming they need it to maintain their health and manage the farm? (study guide, p.4)",
+      "options": [
+        {
+          "text": "The milk and apples",
+          "is_correct": true
+        },
+        {
+          "text": "The windmill",
+          "is_correct": false
+        },
+        {
+          "text": "The farmhouse beds",
+          "is_correct": false
+        },
+        {
+          "text": "The harvested grain",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The pigs take leadership roles and reserve the milk and apples for themselves.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-07",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Which battle takes place in Chapter 4 when Mr. Jones and other farmers try to retake the farm? (study guide, p.4)",
+      "options": [
+        {
+          "text": "The Battle of the Windmill",
+          "is_correct": false
+        },
+        {
+          "text": "The Battle of the Cowshed",
+          "is_correct": true
+        },
+        {
+          "text": "The Battle of Pinchfield",
+          "is_correct": false
+        },
+        {
+          "text": "The Battle of Foxwood",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The animals defeat Jones and the other farmers in the Battle of the Cowshed; Snowball is praised for his role.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-08",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Who is praised for his role in the Battle of the Cowshed? (study guide, p.4)",
+      "options": [
+        {
+          "text": "Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball",
+          "is_correct": true
+        },
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide notes that Snowball is praised for his role in the Cowshed battle.",
+      "source_cite": "(study guide, p.4)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-09",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 5, how does Napoleon get rid of Snowball? (study guide, p.5)",
+      "options": [
+        {
+          "text": "He votes Snowball out at a meeting",
+          "is_correct": false
+        },
+        {
+          "text": "He sends Snowball to the knacker",
+          "is_correct": false
+        },
+        {
+          "text": "He sells Snowball to Mr. Frederick",
+          "is_correct": false
+        },
+        {
+          "text": "He uses his trained dogs to chase Snowball away",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Napoleon uses trained dogs to chase Snowball away, takes control, and ends open debate.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-10",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "After taking control in Chapter 5, what does Napoleon announce about decision-making? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Open debate ends and the pigs will make the decisions",
+          "is_correct": true
+        },
+        {
+          "text": "All animals will vote on every decision",
+          "is_correct": false
+        },
+        {
+          "text": "Boxer will make the decisions",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Whymper will make the decisions",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Napoleon ends open debate and announces that the pigs will make decisions.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-11",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Which pig originally proposes building the windmill? (Animal Farm — standard plot fact; guide context p.5)",
+      "options": [
+        {
+          "text": "Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball",
+          "is_correct": true
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Old Major",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Snowball plans the windmill; Napoleon opposes it, then takes over the project after chasing Snowball off.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ap-12",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Which of these happens in Chapter 6? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Boxer is sent to the knacker",
+          "is_correct": false
+        },
+        {
+          "text": "The animals defeat Mr. Jones at the Cowshed",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon begins trading with humans, and the pigs move into the farmhouse",
+          "is_correct": true
+        },
+        {
+          "text": "The pigs walk on two legs",
+          "is_correct": false
+        }
+      ],
+      "explanation": "In Chapter 6 the animals work harder on the windmill, Napoleon trades with humans despite earlier principles, and the pigs move into the farmhouse and sleep in beds.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-13",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "When the pigs begin sleeping in the farmhouse beds, what happens to the commandment about beds? (study guide, p.5)",
+      "options": [
+        {
+          "text": "It is erased completely",
+          "is_correct": false
+        },
+        {
+          "text": "It is strictly enforced against the pigs",
+          "is_correct": false
+        },
+        {
+          "text": "It is moved to the barn wall",
+          "is_correct": false
+        },
+        {
+          "text": "It is altered to allow it",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says the commandment is altered to allow the pigs to sleep in beds.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-14",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 7, how does Napoleon eliminate animals accused of disloyalty? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Through fear and staged confessions",
+          "is_correct": true
+        },
+        {
+          "text": "Through an open trial held by Boxer",
+          "is_correct": false
+        },
+        {
+          "text": "Through a vote of the animals",
+          "is_correct": false
+        },
+        {
+          "text": "By sending them to Mr. Pilkington",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Food shortages grow worse and Napoleon uses fear and staged confessions to eliminate animals accused of disloyalty.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-15",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 7, which group rebels against having their eggs taken, and is punished? (study guide, p.5)",
+      "options": [
+        {
+          "text": "The sheep",
+          "is_correct": false
+        },
+        {
+          "text": "The hens",
+          "is_correct": true
+        },
+        {
+          "text": "The dogs",
+          "is_correct": false
+        },
+        {
+          "text": "The horses",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The hens rebel against having their eggs taken and are punished.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-16",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "In Chapter 8, how does Mr. Frederick trick Napoleon? (study guide, p.5)",
+      "options": [
+        {
+          "text": "He sells him a broken windmill",
+          "is_correct": false
+        },
+        {
+          "text": "He pretends to be Mr. Jones",
+          "is_correct": false
+        },
+        {
+          "text": "He pays with counterfeit money",
+          "is_correct": true
+        },
+        {
+          "text": "He steals Boxer",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Frederick tricks Napoleon with counterfeit money and attacks the farm; the windmill is destroyed.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-17",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What happens to the windmill in Chapter 8? (study guide, p.5)",
+      "options": [
+        {
+          "text": "It is completed and starts generating power",
+          "is_correct": false
+        },
+        {
+          "text": "It is sold to Mr. Pilkington",
+          "is_correct": false
+        },
+        {
+          "text": "It is renamed after Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "It is destroyed, but the animals eventually drive the men away in the Battle of the Windmill",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The windmill is destroyed in Chapter 8, but the animals eventually drive the men away in the Battle of the Windmill.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-18",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What does Napoleon do with Boxer when Boxer collapses in Chapter 9? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Sends him away to the knacker while telling the animals he is going to a veterinarian",
+          "is_correct": true
+        },
+        {
+          "text": "Gives him a retirement pasture",
+          "is_correct": false
+        },
+        {
+          "text": "Has him cared for in the farmhouse",
+          "is_correct": false
+        },
+        {
+          "text": "Lets Benjamin nurse him back to health",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Napoleon sends Boxer to the knacker despite telling the animals he is going to a veterinarian.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-19",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What do the pigs do with the money from Boxer's sale? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Buy new windmill parts",
+          "is_correct": false
+        },
+        {
+          "text": "Buy alcohol",
+          "is_correct": true
+        },
+        {
+          "text": "Pay off Mr. Jones",
+          "is_correct": false
+        },
+        {
+          "text": "Buy food for the other animals",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The pigs use the money from Boxer's sale for alcohol.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-20",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Which of these happens in Chapter 10? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Old Major dies",
+          "is_correct": false
+        },
+        {
+          "text": "The animals defeat Jones at the Cowshed",
+          "is_correct": false
+        },
+        {
+          "text": "The pigs walk on two legs, carry whips, and socialize with humans",
+          "is_correct": true
+        },
+        {
+          "text": "Mollie leaves the farm",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Years pass; the pigs walk on two legs, carry whips, and socialize with humans.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-21",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What is the final single commandment by the end of Animal Farm? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Four legs good, two legs bad",
+          "is_correct": false
+        },
+        {
+          "text": "No animal shall kill any other animal",
+          "is_correct": false
+        },
+        {
+          "text": "All animals are equal",
+          "is_correct": false
+        },
+        {
+          "text": "All animals are equal, but some animals are more equal than others",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The commandments are reduced to one: all animals are equal, but some animals are more equal than others.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-22",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "At the end of Animal Farm, what can the other animals no longer do? (study guide, p.5)",
+      "options": [
+        {
+          "text": "Distinguish between the pigs and the humans",
+          "is_correct": true
+        },
+        {
+          "text": "Find the farmhouse",
+          "is_correct": false
+        },
+        {
+          "text": "Remember Old Major's name",
+          "is_correct": false
+        },
+        {
+          "text": "Count the Seven Commandments",
+          "is_correct": false
+        }
+      ],
+      "explanation": "In Chapter 10 the other animals look from pig to human and can no longer distinguish between them.",
+      "source_cite": "(study guide, p.5)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-ap-23",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "What is Boxer's personal motto for responding to problems on the farm? (Animal Farm — standard plot fact; guide context p.6)",
+      "options": [
+        {
+          "text": "\"Four legs good\"",
+          "is_correct": false
+        },
+        {
+          "text": "\"I will work harder\"",
+          "is_correct": true
+        },
+        {
+          "text": "\"Long live Old Major\"",
+          "is_correct": false
+        },
+        {
+          "text": "\"Napoleon must resign\"",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Boxer answers difficulties with 'I will work harder'; the guide notes Boxer's slogans show how obedience can be exploited.",
+      "source_cite": "(Animal Farm — standard plot fact; guide context p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-ap-24",
+      "type": "multiple-choice",
+      "section": "af-plot",
+      "topic": "Animal Farm — Plot & Actions",
+      "prompt": "Which slogan do the sheep repeatedly chant in the early days of the farm? (Animal Farm — standard plot fact)",
+      "options": [
+        {
+          "text": "\"All animals are equal\"",
+          "is_correct": false
+        },
+        {
+          "text": "\"I will work harder\"",
+          "is_correct": false
+        },
+        {
+          "text": "\"Four legs good, two legs bad\"",
+          "is_correct": true
+        },
+        {
+          "text": "\"Napoleon is always right\"",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The sheep chant 'Four legs good, two legs bad', later changed to 'four legs good, two legs better'.",
+      "source_cite": "(Animal Farm — standard plot fact)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "plot",
+        "beyond-guide"
+      ]
+    },
+    {
+      "id": "en-apr-01",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "What does Old Major teach the animals? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Humans are benevolent",
+          "is_correct": false
+        },
+        {
+          "text": "Animals are exploited and should seek freedom",
+          "is_correct": true
+        },
+        {
+          "text": "Pigs should rule",
+          "is_correct": false
+        },
+        {
+          "text": "The farm should close",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Old Major teaches that humans exploit animals and the animals should seek freedom (guide Part IV, Q9, answer B).",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q9"
+      ]
+    },
+    {
+      "id": "en-apr-02",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "Who most directly represents Stalin? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Snowball",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon",
+          "is_correct": true
+        },
+        {
+          "text": "Boxer",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Jones",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Napoleon = Stalin (guide Part IV, Q10, answer B).",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q10"
+      ]
+    },
+    {
+      "id": "en-apr-03",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "Who most directly represents Trotsky? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Snowball",
+          "is_correct": true
+        },
+        {
+          "text": "Squealer",
+          "is_correct": false
+        },
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        },
+        {
+          "text": "Moses",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Snowball = Trotsky (guide Part IV, Q11, answer A).",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q11"
+      ]
+    },
+    {
+      "id": "en-apr-04",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "What do Napoleon's dogs symbolize? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Education",
+          "is_correct": false
+        },
+        {
+          "text": "Secret police and coercive force",
+          "is_correct": true
+        },
+        {
+          "text": "Religious belief",
+          "is_correct": false
+        },
+        {
+          "text": "Foreign trade",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The dogs represent the coercive force of Stalin's secret police (guide Part IV, Q12, answer B).",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q12"
+      ]
+    },
+    {
+      "id": "en-apr-05",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "Why is Squealer important? (study guide, pp.4, 5, 8)",
+      "options": [
+        {
+          "text": "He organizes the harvest",
+          "is_correct": false
+        },
+        {
+          "text": "He uses propaganda to justify the pigs' actions",
+          "is_correct": true
+        },
+        {
+          "text": "He leads the rebellion against Napoleon",
+          "is_correct": false
+        },
+        {
+          "text": "He writes the original commandments",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Squealer represents state propaganda officials who justify the regime's actions (guide Part IV, Q13; the guide text supports option B).",
+      "source_cite": "(study guide, pp.4, 5, 8)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q13",
+        "answer-inferred-from-guide"
+      ]
+    },
+    {
+      "id": "en-apr-06",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "What does the windmill represent? (study guide, pp.6, 8)",
+      "options": [
+        {
+          "text": "The promised progress used to justify labor and sacrifice",
+          "is_correct": true
+        },
+        {
+          "text": "The end of all inequality",
+          "is_correct": false
+        },
+        {
+          "text": "The animals' literacy",
+          "is_correct": false
+        },
+        {
+          "text": "Mr. Jones's return",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide's symbol list reads: windmill = promised progress and exploited labor (guide Part IV, Q14; the guide text supports option A).",
+      "source_cite": "(study guide, pp.6, 8)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q14",
+        "answer-inferred-from-guide"
+      ]
+    },
+    {
+      "id": "en-apr-07",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "What happens to Boxer? (study guide, pp.5, 8)",
+      "options": [
+        {
+          "text": "He becomes leader",
+          "is_correct": false
+        },
+        {
+          "text": "He is sent away and exploited when he is no longer useful",
+          "is_correct": true
+        },
+        {
+          "text": "He escapes to another farm",
+          "is_correct": false
+        },
+        {
+          "text": "He defeats Napoleon",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Boxer collapses and is sent away to the knacker (guide Part IV, Q15; the guide text supports option B).",
+      "source_cite": "(study guide, pp.5, 8)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q15",
+        "answer-inferred-from-guide"
+      ]
+    },
+    {
+      "id": "en-apr-08",
+      "type": "multiple-choice",
+      "section": "af-practice",
+      "topic": "Animal Farm — Practice MC",
+      "prompt": "What is the effect of the final commandment? (study guide, pp.5, 6, 8)",
+      "options": [
+        {
+          "text": "It restores equality",
+          "is_correct": false
+        },
+        {
+          "text": "It exposes the complete corruption of the original ideals",
+          "is_correct": true
+        },
+        {
+          "text": "It ends the story happily",
+          "is_correct": false
+        },
+        {
+          "text": "It removes the pigs from power",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide lists the final commandment as verbal irony that contradicts the promised equality (guide Part IV, Q16; the guide text supports option B).",
+      "source_cite": "(study guide, pp.5, 6, 8)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "practice",
+        "guide-q16",
+        "answer-inferred-from-guide"
+      ]
+    },
+    {
+      "id": "en-cmp-01",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Under 'Fear as a tool of power', the guide pairs Abigail and the court in Salem with which Animal Farm characters? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Boxer and Benjamin",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball and Old Major",
+          "is_correct": false
+        },
+        {
+          "text": "Mollie and Moses",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon and Squealer",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Abigail and the court exploit fear in Salem; Napoleon and Squealer use fear and propaganda on the farm.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-02",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Under 'Manipulation of truth', how does the guide describe what the pigs do in Animal Farm? (study guide, p.6)",
+      "options": [
+        {
+          "text": "They rewrite commandments and history",
+          "is_correct": true
+        },
+        {
+          "text": "They reject all evidence in court",
+          "is_correct": false
+        },
+        {
+          "text": "They refuse to sign a confession",
+          "is_correct": false
+        },
+        {
+          "text": "They hold public elections",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says the court rejects evidence that challenges its authority; the pigs rewrite commandments and history.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-03",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Under 'Reputation and conformity', what do characters in Animal Farm fear, according to the guide? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Losing the harvest",
+          "is_correct": false
+        },
+        {
+          "text": "Punishment and isolation",
+          "is_correct": true
+        },
+        {
+          "text": "Mr. Jones's return only",
+          "is_correct": false
+        },
+        {
+          "text": "Losing their windmill plans",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Crucible characters fear being accused or publicly shamed; animals in Animal Farm fear punishment and isolation.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-04",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Under 'Power and corruption', which Animal Farm character does the guide compare to Danforth? (study guide, p.6)",
+      "options": [
+        {
+          "text": "Boxer",
+          "is_correct": false
+        },
+        {
+          "text": "Snowball",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon",
+          "is_correct": true
+        },
+        {
+          "text": "Benjamin",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Danforth protects the court's authority while Napoleon turns revolutionary leadership into dictatorship.",
+      "source_cite": "(study guide, p.6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-05",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Under 'Individual conscience', which Animal Farm character does the guide compare to Proctor, and why? (study guide, p.7)",
+      "options": [
+        {
+          "text": "Snowball, who is driven out of the farm",
+          "is_correct": false
+        },
+        {
+          "text": "Napoleon, who consolidates power",
+          "is_correct": false
+        },
+        {
+          "text": "Squealer, who justifies the pigs' actions",
+          "is_correct": false
+        },
+        {
+          "text": "Boxer, who remains loyal and is exploited",
+          "is_correct": true
+        }
+      ],
+      "explanation": "The guide says Proctor chooses integrity despite the consequences, while Boxer remains loyal and is exploited, though some animals recognize injustice but do not stop it.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-06",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "According to the guide's 'Historical criticism' comparison, what does Orwell use Animal Farm to criticize? (study guide, p.7)",
+      "options": [
+        {
+          "text": "The Russian Revolution's betrayal and Stalinist totalitarianism",
+          "is_correct": true
+        },
+        {
+          "text": "McCarthyism",
+          "is_correct": false
+        },
+        {
+          "text": "The Salem witch trials",
+          "is_correct": false
+        },
+        {
+          "text": "The French monarchy",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Orwell uses the farm to criticize the Russian Revolution's betrayal and Stalinist totalitarianism.",
+      "source_cite": "(study guide, p.7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-07",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "According to the guide's 'Historical criticism' comparison, which real-life events does Arthur Miller examine through the Salem trials? (study guide, pp.3, 7)",
+      "options": [
+        {
+          "text": "The Russian Revolution",
+          "is_correct": false
+        },
+        {
+          "text": "McCarthyism",
+          "is_correct": true
+        },
+        {
+          "text": "Stalinist purges",
+          "is_correct": false
+        },
+        {
+          "text": "The Battle of the Windmill",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide says Miller uses the Salem trials to examine McCarthyism, while Orwell uses the farm to criticize the Russian Revolution's betrayal.",
+      "source_cite": "(study guide, pp.3, 7)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    },
+    {
+      "id": "en-cmp-08",
+      "type": "multiple-choice",
+      "section": "compare",
+      "topic": "Comparing the Works",
+      "prompt": "Which literary technique does the guide list for both The Crucible and Animal Farm, with characters or events representing real-world people or events? (study guide, pp.3, 6)",
+      "options": [
+        {
+          "text": "Satire",
+          "is_correct": false
+        },
+        {
+          "text": "Fable",
+          "is_correct": false
+        },
+        {
+          "text": "Allegory",
+          "is_correct": true
+        },
+        {
+          "text": "Personification",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The guide lists allegory for The Crucible (Salem parallels McCarthyism) and for Animal Farm (characters and events represent historical people, groups and events).",
+      "source_cite": "(study guide, pp.3, 6)",
+      "cefr_level": null,
+      "tags": [
+        "animal-farm",
+        "compare",
+        "guide-stated"
+      ]
+    }
+  ]
+}
